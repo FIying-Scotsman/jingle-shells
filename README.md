@@ -2,6 +2,8 @@
 
 Cyber incident advent calendar. One door per day, 1–24 December; each door opens an advisory-style modal with the incident summary and sources.
 
+**Live:** <https://fiying-scotsman.github.io/jingle-shells/>
+
 ## Run locally
 
 ES modules + `fetch` need HTTP (not `file://`):
