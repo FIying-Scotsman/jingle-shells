@@ -14,6 +14,16 @@ Then open <http://localhost:8000>.
 
 Test a different date with `?date=YYYY-MM-DD`, e.g. `/?date=2026-12-24`. Deep link a door with `#day-09`.
 
+## Publish (GitHub Pages)
+
+Static site, relative paths, no build step.
+
+1. Push `main`.
+2. Repo **Settings → Pages → Build and deployment**: Source *Deploy from a branch*, branch `main`, folder `/ (root)`.
+3. Live at `https://<user>.github.io/jingle-shells/` after ~1 min.
+
+`.nojekyll` skips Jekyll processing.
+
 ## Layout
 
 ```

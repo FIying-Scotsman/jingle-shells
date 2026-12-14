@@ -28,13 +28,23 @@
 
 body {
   margin: 0;
-  padding: 2.5rem 1rem;
+  padding: 2.5rem max(1rem, env(safe-area-inset-right)) 2.5rem max(1rem, env(safe-area-inset-left));
   background: var(--bg);
   color: var(--fg);
   font: 400 15px/1.5 var(--font);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
-button { font: inherit; color: inherit; }
+/* lock page scroll behind open modal (iOS ignores dialog inertness for scroll) */
+html:has(dialog[open]) { overflow: hidden; }
+
+button {
+  font: inherit;
+  color: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
 a { color: var(--link); }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
@@ -227,7 +237,11 @@ h1 {
     linear-gradient(var(--bracket) 0 0) bottom right / var(--w) var(--l);
   background-repeat: no-repeat;
 }
-.door--ticket:hover,
+/* hover only on pointer devices; avoids sticky state after tap */
+@media (hover: hover) {
+  .door--ticket:hover { --bracket: var(--red); border-color: var(--red); }
+}
+.door--ticket:active,
 .door--ticket:focus-visible {
   --bracket: var(--red);
   border-color: var(--red);
@@ -321,7 +335,8 @@ h1 {
 }
 .modal__bar form { margin: 0; }
 .modal__close {
-  padding: 0.2rem;
+  min-height: 44px;
+  padding: 0 0.2rem;
   background: none;
   border: 0;
   color: var(--dim);
@@ -334,6 +349,7 @@ h1 {
 .modal__tabs { display: flex; overflow-x: auto; border-bottom: 1px solid var(--gold-dim); }
 .modal__tabs:empty { display: none; }
 .tab {
+  min-height: 44px;
   display: flex;
   align-items: center;
   gap: 0.4rem;
@@ -410,6 +426,18 @@ h1 {
 .section .refs { padding: 0; list-style: none; }
 .refs li { margin: 0.15rem 0; }
 .ref-type { margin-right: 0.4em; color: var(--dim); }
+
+/* ---------- small screens ---------- */
+@media (max-width: 480px) {
+  body { padding-block: 1.75rem; }
+  .prompt { font-size: 0.68rem; letter-spacing: 0.02em; white-space: nowrap; }
+  .tagline { font-size: 0.78rem; }
+  .modal { width: calc(100vw - 1rem); max-height: calc(100dvh - 1rem); }
+  .modal__bar { padding-block: 0; }
+  .modal__body { padding: 1rem; }
+  .incident__mark { width: 40px; height: 40px; font-size: 1.8rem; }
+  .incident__title { font-size: 1rem; }
+}
 
 /* ---------- motion ---------- */
 @media (prefers-reduced-motion: reduce) {
