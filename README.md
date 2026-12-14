@@ -50,6 +50,18 @@ python3 scripts/fetch_candidates.py --dry-run --since-hours 72
 python3 scripts/validate_calendar.py
 ```
 
+## Security
+
+In repo:
+- Actions pinned to commit SHAs; `.github/dependabot.yml` opens weekly bump PRs.
+- `validate.yml` is read-only (`contents: read`, no persisted credentials) and uses `pull_request`, never `pull_request_target`.
+- Site renders data via `textContent` and only links `http(s)` URLs.
+
+GitHub settings (manual):
+- **Rules → Rulesets** on `main`: require PR (0 approvals), require `validate` check, block force push/deletion, owner on bypass list.
+- **Actions → General**: require approval for workflows from all external contributors; allow only GitHub-created actions plus `peter-evans/create-pull-request@*`.
+- **Code security**: secret scanning + push protection on. Keep 2FA on.
+
 ## Layout
 
 ```
@@ -60,7 +72,7 @@ scripts/
   fetch_candidates.py  daily feed → draft entries
   validate_calendar.py schema + TODO check
   sources.json         feed list
-.github/workflows/   candidates (daily PR), validate
+.github/             workflows (candidates, validate), dependabot
 js/
   main.js           bootstrap, stats, countdown, deep links
   config.js         categories, statuses, glyphs
