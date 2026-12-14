@@ -1,11 +1,10 @@
 name: Validate calendar
 
+# no path filter: a required check must report on every PR, or it blocks merging
 on:
   pull_request:
-    paths: ["data/**", "scripts/**"]
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**"]
 
 # read-only: runs on untrusted fork PRs
 permissions:

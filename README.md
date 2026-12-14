@@ -34,7 +34,7 @@ Static site, relative paths, no build step.
 
 To review a PR: delete unwanted drafts; for keepers, verify against the source, fill every `TODO` (company, headline, teaser, impact), fix the category/status guess, add mitigations, then remove `"draft": true`. Merge to publish.
 
-`.github/workflows/validate.yml` runs `scripts/validate_calendar.py` on pushes and PRs touching `data/`; it fails if a published entry still contains `TODO`.
+`.github/workflows/validate.yml` runs `scripts/validate_calendar.py` on every push to `main` and every PR (required check, so no path filter); it fails if a published entry still contains `TODO`.
 
 One-time setup: **Settings → Actions → General → Workflow permissions** → *Read and write* + *Allow GitHub Actions to create and approve pull requests*.
 
