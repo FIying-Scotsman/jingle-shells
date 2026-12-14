@@ -2,7 +2,8 @@ import { DOORS } from "./config.js";
 
 // → { year, byDay: Map<day, incident[]> }
 export async function loadCalendar(url) {
-  const res = await fetch(url);
+  // revalidate via ETag: Pages caches for 10 min, new doors must show at once
+  const res = await fetch(url, { cache: "no-cache" });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
 
   const { year, incidents } = await res.json();
