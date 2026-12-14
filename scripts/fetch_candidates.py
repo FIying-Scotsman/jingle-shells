@@ -206,9 +206,11 @@ def recent_companies(calendar, today):
     for i in calendar:
         if i.get("draft") or (today - date.fromisoformat(i["date"])).days > FOLLOW_UP_DAYS:
             continue
-        name = re.sub(r"\s*\(.*?\)", "", i["company"]).strip().lower()
-        if len(name) >= 3:
-            names.add(name)
+        # "RadNet / DeepHealth", "Ryanair (APEXX)" → each part
+        for part in re.split(r"[/()]", i["company"]):
+            name = part.strip().lower()
+            if len(name) >= 3:
+                names.add(name)
     return names
 
 

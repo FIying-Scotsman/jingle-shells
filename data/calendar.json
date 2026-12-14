@@ -543,6 +543,34 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "company": "Fenris Creations (EVE Online)",
+      "headline": "Real names in New Eden",
+      "title": "EVE Online account data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "In space, everyone can hear your real name.",
+      "details": "Fenris Creations, formerly CCP Games, said someone used an exposed internal credential to access EVE Online account data on 5 December. It discovered the incident on 9 December, closed the vulnerability and replaced the credential across its systems.",
+      "impact": "Email addresses, account usernames and character names; for some accounts, mostly created before June 2019, full name and date of birth. Passwords, payment details and in-game assets were not exposed. Number affected not disclosed.",
+      "mitigations": [
+        "Keep credentials out of exposed code and config.",
+        "Rotate secrets everywhere after a leak.",
+        "Enable two-factor authentication."
+      ],
+      "references": [
+        {
+          "title": "EVE Online – Security update, 11 December 2026",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+          "type": "primary"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -596,6 +624,63 @@
       ]
     },
     {
+      "date": "2026-12-12",
+      "company": "LOT Polish Airlines",
+      "headline": "Claims desk cleared for take-off",
+      "title": "LOT Polish Airlines claims provider breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Your complaint has been received. By several parties.",
+      "details": "Polish Aviation Group said attackers used login credentials obtained from an external provider that handles LOT's claims, gaining access to some of the airline's data. Some data was downloaded before access was cut off. PGL said the recent Ryanair, Wizz Air and Jet2 incidents are not linked.",
+      "impact": "Number of people affected and data types not disclosed. Reported to Poland's data protection authority (UODO).",
+      "mitigations": [
+        "Require MFA for supplier accounts.",
+        "Limit third-party access to the data they need.",
+        "Monitor supplier logins for anomalies."
+      ],
+      "references": [
+        {
+          "title": "The Star / Reuters – 12 December 2026",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says",
+          "type": "press"
+        },
+        {
+          "title": "The Record",
+          "url": "https://therecord.media/poland-airline-cyberattack-europe",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "company": "US federal agencies",
+      "headline": "NemesIIS goes to Washington",
+      "title": "US government servers hacked via NemesIIS flaw",
+      "category": "vulnerability",
+      "status": "reported",
+      "cve": "CVE-2026-142748",
+      "teaser": "Patch-mas came early. Some agencies missed the delivery.",
+      "details": "US government servers were hacked through the NemesIIS ASP.NET vulnerability in attacks described as AI-driven. A Chinese-speaking actor likely used a tool dubbed Artex to plant webshells, while ransomware groups have also started exploiting the flaw.",
+      "impact": "Webshells planted on US government servers. The number of affected agencies has not been disclosed.",
+      "mitigations": [
+        "Apply the December .NET Framework updates.",
+        "Hunt for webshells on exposed IIS servers.",
+        "Prioritise internet-facing government systems."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek – 14 December 2026",
+          "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+          "type": "press"
+        },
+        {
+          "title": "Sophos – 13 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3pVTl9lLXBEZ21DZjVxM3IyYldzdTBIek04RW1PSlJwaVl3U1NleWZsUVZsVmZYVHU1X1JsY3ZtRkNWc0kxR3Vwak5BVVdKTFR3ZG9ET202emZYZFp6aXhOVTFid1NLaHEyUFNXRW1La0pzRk5XVmRHLVRsS2MyX1JSQXdJR3B5REE?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "company": "AJ Bell",
       "headline": "Second platform in a week",
@@ -614,6 +699,136 @@
         {
           "title": "ITV News – 14 December 2026",
           "url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Akira ransomware gang",
+      "headline": "Akira gets coal for Christmas",
+      "title": "Akira ransomware disrupted in international takedown",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "Naughty list: confirmed. Servers: confiscated.",
+      "details": "An international law enforcement operation against the Akira ransomware gang led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
+      "impact": "Disruption of Akira's infrastructure. The longer-term effect on the group is not yet known.",
+      "mitigations": [
+        "Enforce MFA on VPNs and remote access.",
+        "Keep tested offline backups.",
+        "Report ransomware incidents to law enforcement."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 14 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+          "type": "press"
+        },
+        {
+          "title": "The Record – 14 December 2026",
+          "url": "https://therecord.media/akira-ransomware-takedown",
+          "type": "press"
+        },
+        {
+          "title": "Help Net Security – 14 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "UK energy sector",
+      "headline": "Russia blamed for a June power play",
+      "title": "UK attributes June energy sector cyber attack to Russia",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "Ghost of cyber attacks past, now with attribution.",
+      "details": "The UK prime minister said Russia was almost certainly behind a cyber attack on the UK energy sector in June. The government gave no details of the attack, saying it had only a limited impact and did not threaten energy supply.",
+      "impact": "Limited impact; energy supply not threatened. Technical details not released.",
+      "mitigations": [
+        "Segment OT networks from corporate IT.",
+        "Follow NCSC critical infrastructure guidance.",
+        "Plan for state-backed threat scenarios."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek – 14 December 2026",
+          "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+          "type": "press"
+        },
+        {
+          "title": "BBC – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb05pakNra2tiOG93cHp6Sk5qck5EWk1RTmhZMW9DZzA4dzNQZ3NMTVF5YVFHbGZiZXBBMy1JaHJBZllnaVFiaF9lcFdlTFR6bHZUUnhLUFY0eWRqREJoMHhDcjA0RlpGX2x1MzNCcnFsRGV1dmVQMkxkWHBBZGVmaXUxM0hqM3pRZnhVeXhPSVA2YWJpbThsZjBuRm5MTzVQ?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "New Look",
+      "headline": "New Look, same old outage",
+      "title": "New Look pauses online trading after cyber incident",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "This weekend's only offer: 100% off the website.",
+      "details": "Fashion retailer New Look paused online trading after a cyber incident, taking its website and app offline while it works with cyber security specialists. Stores remained open.",
+      "impact": "Online orders paused in the run-up to Christmas. Impact on customer data is still being assessed; no date given for a return.",
+      "mitigations": [
+        "Rehearse running stores without online systems.",
+        "Isolate e-commerce from store systems.",
+        "Warn customers to avoid links in messages."
+      ],
+      "references": [
+        {
+          "title": "ITV News – 14 December 2026",
+          "url": "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "MedCom Solutions",
+      "headline": "500k patient files discharged",
+      "title": "MedCom Solutions data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Second opinion: yes, it's a breach.",
+      "details": "Hackers stole patient information from MedCom Solutions servers hosted and managed by a third-party service provider. The breach affects 500,000 people.",
+      "impact": "Patient information of 500,000 people.",
+      "mitigations": [
+        "Audit security at hosting providers.",
+        "Encrypt patient data at rest.",
+        "Monitor bulk data exports."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek – 14 December 2026",
+          "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Microsoft 365",
+      "headline": "Signed, sealed, spoofed",
+      "title": "Microsoft 365 SoftSeal email authentication flaw",
+      "category": "phishing",
+      "status": "reported",
+      "teaser": "Delivered with a fake bow on top.",
+      "details": "Attackers sent more than 10 million phishing emails impersonating more than 100 well-known brands that passed Microsoft 365 email authentication checks, by exploiting a flaw in the service dubbed SoftSeal.",
+      "impact": "Brand-impersonating phishing passed authentication checks, making it harder for users and filters to spot.",
+      "mitigations": [
+        "Don't trust sender authentication alone.",
+        "Train users to verify unexpected requests.",
+        "Report spoofed brand mail to the vendor."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 14 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
           "type": "press"
         }
       ]
