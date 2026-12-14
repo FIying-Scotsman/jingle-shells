@@ -543,6 +543,34 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "company": "Fenris Creations (EVE Online)",
+      "headline": "Real names in New Eden",
+      "title": "EVE Online account data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "In space, everyone can hear your real name.",
+      "details": "Fenris Creations, formerly CCP Games, said someone used an exposed internal credential to access EVE Online account data on 5 December. It discovered the incident on 9 December, closed the vulnerability and replaced the credential across its systems.",
+      "impact": "Email addresses, account usernames and character names; for some accounts, mostly created before June 2019, full name and date of birth. Passwords, payment details and in-game assets were not exposed. Number affected not disclosed.",
+      "mitigations": [
+        "Keep credentials out of exposed code and config.",
+        "Rotate secrets everywhere after a leak.",
+        "Enable two-factor authentication."
+      ],
+      "references": [
+        {
+          "title": "EVE Online – Security update, 11 December 2026",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+          "type": "primary"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -596,31 +624,53 @@
       ]
     },
     {
-      "draft": true,
+      "date": "2026-12-12",
+      "company": "LOT Polish Airlines",
+      "headline": "Claims desk cleared for take-off",
+      "title": "LOT Polish Airlines claims provider breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Your complaint has been received. By several parties.",
+      "details": "Polish Aviation Group said attackers used login credentials obtained from an external provider that handles LOT's claims, gaining access to some of the airline's data. Some data was downloaded before access was cut off. PGL said the recent Ryanair, Wizz Air and Jet2 incidents are not linked.",
+      "impact": "Number of people affected and data types not disclosed. Reported to Poland's data protection authority (UODO).",
+      "mitigations": [
+        "Require MFA for supplier accounts.",
+        "Limit third-party access to the data they need.",
+        "Monitor supplier logins for anomalies."
+      ],
+      "references": [
+        {
+          "title": "The Star / Reuters – 12 December 2026",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says",
+          "type": "press"
+        },
+        {
+          "title": "The Record",
+          "url": "https://therecord.media/poland-airline-cyberattack-europe",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-      "category": "ransomware",
+      "company": "US federal agencies",
+      "headline": "NemesIIS goes to Washington",
+      "title": "US government servers hacked via NemesIIS flaw",
+      "category": "vulnerability",
       "status": "reported",
-      "teaser": "TODO",
-      "details": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.",
-      "impact": "TODO",
-      "mitigations": [],
+      "cve": "CVE-2026-142748",
+      "teaser": "Patch-mas came early. Some agencies missed the delivery.",
+      "details": "US government servers were hacked through the NemesIIS ASP.NET vulnerability in attacks described as AI-driven. A Chinese-speaking actor likely used a tool dubbed Artex to plant webshells, while ransomware groups have also started exploiting the flaw.",
+      "impact": "Webshells planted on US government servers. The number of affected agencies has not been disclosed.",
+      "mitigations": [
+        "Apply the December .NET Framework updates.",
+        "Hunt for webshells on exposed IIS servers.",
+        "Prioritise internet-facing government systems."
+      ],
       "references": [
         {
           "title": "SecurityWeek – 14 December 2026",
           "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-          "type": "press"
-        },
-        {
-          "title": "The Register – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUpEMTNkTGVyaDlTTnpJakxSVmZOLVMtODhLeWRnc2wzRlljOUx4OVlWSEV0cTFUdTEzbWxndF94cHFKYmxFd0g4MTYzWXZjMUd0TS1sbnZ2dDlfemJWR2pXR05IQXVVYm51X256UUs2MDdzdFc4aTdRNklDRjVMc1dzVmFwMUNLNlJzMlZlMXp1a1E1TTJ1SVZSdVI4RzdqQ284ekkxdkVXU3dFd19RM3JFZ3BnS0U2bWI3cGVNclZaQQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Help Net Security – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0hxMjNheDkzZjZBUllBdmg1M0FpRHREYm9iaW5tbnhiVmNadzgzbk1RTl9rYVJuQXF6RzJpa2R2ZXBSWTZra2c0UHdiWkNxVWlVWmZxYi12U202TjNHQ25TYVpnSWtrd1ZOOG0yb0ZQZlp3Vm95QXo5RW5wVEVNUTdublR0WGJRZkNB?oc=5",
           "type": "press"
         },
         {
@@ -654,57 +704,20 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 14 December 2026",
-          "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-          "type": "press"
-        },
-        {
-          "title": "BBC – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb05pakNra2tiOG93cHp6Sk5qck5EWk1RTmhZMW9DZzA4dzNQZ3NMTVF5YVFHbGZiZXBBMy1JaHJBZllnaVFiaF9lcFdlTFR6bHZUUnhLUFY0eWRqREJoMHhDcjA0RlpGX2x1MzNCcnFsRGV1dmVQMkxkWHBBZGVmaXUxM0hqM3pRZnhVeXhPSVA2YWJpbThsZjBuRm5MTzVQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BBC – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vYXlfV0k1c0RfeXgxbGtqQzNKcFFJUUVVQ182OEtndVkzTWEya2h3U3NiSWFqc0g0LVdRbjdrcjVZNDNBdnNPOFpwVWpBeHIyQ3Z5QldfU2Fybnc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Guardian – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXdTYXVrSkxDcjMyVU5fRU9hMFk3Q3BDM1VXdlplZFBJQ19VaW5KU0FqcVZ5T2tYVnF0SEhxM3F0YmlCNnJYcWplZ0lHN1FGNVlxV2hZWVNpam9hUVdkR1VMSnhld0p5VE54aGxSeGRIZ1Q0VTllQmoxN3RXeUtIZ0lhUnFhM29YVEJsTHpMbHF2dVhlLU4zcXNXdDFReHlGSGVyZG9RcFpmU3NwM0hEaVFySEYtanRu?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ADS Advance – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0ZyNklUTklad3A2RWdUYTZCdzNFV2ZkX2VYS3l0NGhyampmTmk1NnpEUHRPdTFuWkhqd0dyOXJoNF9ETy1zRVBRZG5JUFF3aUhmVGhCMU1ZRGs1N1AxZVhOVjdGQ280My1Qa09UbUk2VmRUVmtzVnN4aU0yN0J4MnVQcUdxQQ?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "company": "Akira ransomware gang",
+      "headline": "Akira gets coal for Christmas",
+      "title": "Akira ransomware disrupted in international takedown",
       "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Naughty list: confirmed. Servers: confiscated.",
+      "details": "An international law enforcement operation against the Akira ransomware gang led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.",
+      "impact": "Disruption of Akira's infrastructure. The longer-term effect on the group is not yet known.",
+      "mitigations": [
+        "Enforce MFA on VPNs and remote access.",
+        "Keep tested offline backups.",
+        "Report ransomware incidents to law enforcement."
+      ],
       "references": [
         {
           "title": "BleepingComputer – 14 December 2026",
@@ -720,335 +733,102 @@
           "title": "Help Net Security – 14 December 2026",
           "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
           "type": "press"
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "UK energy sector",
+      "headline": "Russia blamed for a June power play",
+      "title": "UK attributes June energy sector cyber attack to Russia",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "Ghost of cyber attacks past, now with attribution.",
+      "details": "The UK prime minister said Russia was almost certainly behind a cyber attack on the UK energy sector in June. The government gave no details of the attack, saying it had only a limited impact and did not threaten energy supply.",
+      "impact": "Limited impact; energy supply not threatened. Technical details not released.",
+      "mitigations": [
+        "Segment OT networks from corporate IT.",
+        "Follow NCSC critical infrastructure guidance.",
+        "Plan for state-backed threat scenarios."
+      ],
+      "references": [
         {
-          "title": "Europol – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
+          "title": "SecurityWeek – 14 December 2026",
+          "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
           "type": "press"
         },
         {
-          "title": "Reuters – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
+          "title": "BBC – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb05pakNra2tiOG93cHp6Sk5qck5EWk1RTmhZMW9DZzA4dzNQZ3NMTVF5YVFHbGZiZXBBMy1JaHJBZllnaVFiaF9lcFdlTFR6bHZUUnhLUFY0eWRqREJoMHhDcjA0RlpGX2x1MzNCcnFsRGV1dmVQMkxkWHBBZGVmaXUxM0hqM3pRZnhVeXhPSVA2YWJpbThsZjBuRm5MTzVQ?oc=5",
           "type": "press"
         }
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "New Look website and app goes offline after 'cyber incident'",
+      "company": "New Look",
+      "headline": "New Look, same old outage",
+      "title": "New Look pauses online trading after cyber incident",
       "category": "outage",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "New Look website and app goes offline after 'cyber incident' Sky News",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "investigating",
+      "teaser": "This weekend's only offer: 100% off the website.",
+      "details": "Fashion retailer New Look paused online trading after a cyber incident, taking its website and app offline while it works with cyber security specialists. Stores remained open.",
+      "impact": "Online orders paused in the run-up to Christmas. Impact on customer data is still being assessed; no date given for a return.",
+      "mitigations": [
+        "Rehearse running stores without online systems.",
+        "Isolate e-commerce from store systems.",
+        "Warn customers to avoid links in messages."
+      ],
       "references": [
         {
-          "title": "Sky News – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTEJnSG9wcEgzTDVzSldjZXF6dkxQYk5uZkpyeXJqTzdDNW1ubkMzVVBxVVNNVkhvZjdySG15cGwxUlhQZE1mc0JoZHhfOEUwYU5kU2FtOHJfU3MxV2V6ZVpCWXRkMTN0eHppejhJejNrTE0yNkVyQ3lCS3pKV2s2VFVTQTdzbFlBZ0hnWlNEdlN3SUJfcDIyek13?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ITVX – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWtOVGZpWjNXUUdRbkxwSWx6WnZMdEF2NXBDaENfa3dkTjktaDJtRnkyaUxOM19TX3JFMmJLQ0FELS1XVEZTY1lSckdsMS1CMEZraWdDTWV5ME90UXNaeC1UZXI2am5hWlktSl9mdTlVQW9DNEhyRmx4OWpfeTcwWjN5RHRfMzE4ejJadkwtT0NLWVdfb3ZrSEVVdjhVYzY5?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "InternetRetailing – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXlFUkhURDJpdWRhNlRRemVwNnE5eHVfc0hHdXRCbWItampkWXhBcFVTMnpEZi1wcmZQTklsZUJRaDZYQmtGQkRHSUlrQnNfbHR0T1JqVEdwb1JJS1pDa2xwNFNOVV8ySjB2NGs0YWx5aW84dTBRQzVxXzRFUGpkSVl0WmZtaWV5eWFRZEYwc3NicVZScDNMQlVvNHZnT0dUOFYxQmJXQ2lpcG02cGNGYTBR?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Cyber Magazine – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX081WU9FSDN1SGd6Q0Nlb2ZpdG8teDhpbkpwaWwtVE9ZV2poa0FadkFhSHlIQ2VyalFFaTlzUi1STmhqVTNLekM4SGduQXlSOUEzZHN2UDFLbWJNcjZUQ0NHcm1rM1haUmZyOXVYQmZxV19zWjNuTzVOR0ZoU3d2QzVsUTJyN0UyNmw5Wg?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Independent – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNemNrTTA5NmQwcVFtTmRoVko4NUQ0a2NROFdNS2ZMbU9LMmdJNlRfUU9pU04ydFAtV0ZESm1YOVFrT3ZUR0Nob2Y0ekkxWllPM1hTLTlWd0tjSlAzY2JWaUVLckd1QnA3S18tQ0FLVDVHTWx5dnBPdlktd1VZaTF4VnZ6blBDd3B4M0xV?oc=5",
+          "title": "ITV News – 14 December 2026",
+          "url": "https://www.itv.com/news/2026-12-14/new-look-investigating-cyber-incident-with-website-and-app-down",
           "type": "press"
         }
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "EVE Online players warned their secret identities are no longer safe after data breach",
+      "company": "MedCom Solutions",
+      "headline": "500k patient files discharged",
+      "title": "MedCom Solutions data breach",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Data stolen from EVE Online’s account systems can tie players’ in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share. “We’re sorry this happened,” the company wrot…",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Help Net Security – 14 December 2026",
-          "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
-          "type": "press"
-        },
-        {
-          "title": "www.thepharmacist.co.uk – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONDNYakJhUHBMazk1T2xfMkFVUEY5aG9jcnZKQkVRT3hNZmQyMXVkMndHaFBwN2ZVOWRpZ3ZnQ1cxMXIwcG1SQTFsOVdwRW9uWnVjYmlaeDEtUmdZc3FKNXhNNWNwRnlmbXdoX3NGODBOSnZLMkoxX3RTYTJXVE1TdXQxd05XUzdoLUYyRDFocGg?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Infosecurity Magazine – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96UjlWcGxZQVhrT2Mzb0ZQX2U0bWVBZDdZUkZ1eGsyclBwSUdPbUZZcTVJTnJVakhvdkhRem44dkFNRkl5ay1DRm9wbnRPekhqalZxekExMmxPQi1HN1VLaXNiQXhhRXh5Q19VTGJaenZwQld6U1Y4UA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "OC3D – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkVkZWJMV3hkNlBlSXdoS2lFYTh3NFlyaXBDR3NCaTRSNXdadnhvWHpsSzFQSEg5MTRnUXcxZURZTW0tX2lid1E0UzNpX2RLaEI5WUs3aXFrZEZ6NXFuMndoWUd4Z1g0VC1zODN0ZVJubENGVHJPMlFTRGR6elMwbGR3QXNLRkdZemQxQ1A3VkZkcTBTUUE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Bitdefender – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObkNqcV9wY085T05kTGRhQVU5YURrNUdtUDJxbG9FUmN3cURJLVRJaEtFTEtEbWxqcEN1VjY5MFVQWk9IZ3dpcVZDWTNILTMweW9ST2ZTWjIwZldvNUNFbEVWSVBMek5RYVNtSE1JbklrMFZ1RHAyLTRxV3pSRUxTMlNuM2FVaHdIcUJfSEI1TFBXRE9FWWdud2tR?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 14 December 2026",
-          "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-          "type": "press"
-        },
-        {
-          "title": "Infosecurity Magazine – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUZTSU9XU3llZzdSNkt6LVRqTW1jOExuSTh4cnJrQ3NLRjVCZ0o1M2FEOXk3MEwweVpZR1ZNRnlJc09JLTlINkx4NmwtQTFHSVlkRVFyYjNLZ3JnSmJtUkY5MkdUem1Jc1pKd0RfbW9COG9GdmJJMThBcEF4RHV6VQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWDFOaE9kU09hajZDZGx0U2hRMUhWUFBLbEZpcEFaVXVJaUpOQUhXZDNnb2ozMmNMaTVLblUtV1c2a3F4VW5vNGlMRkFNV0VPZjJtTDVfdVphVkx2bzMzSWRNUTVneGExNDBSWDZDdktBWkVyRWJNRlJhZF9CQVhrajN5dW9peWgyTXNKddIBkgFBVV95cUxOV0Z4dlZLdjlRUW9XQlZnQmpWR2VCMmJpX0ctS3h3ZC0xX1FHRkVETEZUbm1ZTVk3SkFyT2h1WkpUa0N3ZFlnd0lMVXJ2SUg1dUhMaGxtQ196MUZHTWtCcXpBeFNoMGstNXdoaE9KY3BrR09od0Z6b3NVYnFjUW1mNlFtS3pHdEZsQmRDUjFSZGM0Zw?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Burnham will not 'seek escalation' over cyber attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Burnham will not 'seek escalation' over cyber attack Sky News",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Sky News – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanNuOWF6QklEcHo0dFpVek5XWTdlVmppenFDZDV6YjdxbEkzdlI2WUtFOUxLNmp5TUg2NjJydVhKQ0hZRDdiX0VWZU9jdDB0Ym41eXJVajFsdmhfYTBYR2pUc2tWalF2SmNOTVF1SmNyTkZ2NWpBQnBxeEw2ZEV2OVNiMVBIUG1OZFdKV2Fxaw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Sky News – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUFUVl9jdzJlaW1RNmh6YWNDcjJwVHktWVlkckhiWHVGNW9SU05EcEZGZ0czTjlaTThBZVhrb1g1VWtycHd4REs5MmdxUHJiS1lCN1JFNDFGelJaMDcwZmNhQmZsS0RVXzNHOG5xdTdoNmdrWmI4cUx2bDdZUm1RTWdLcWc5LTRTSS1DeDJaZ0ZpNzd5TTZIel85V0U3aHpyVzhtNWlSMXpTY0NGTm9kUkFkNnZ6UkdtM1JDYVVsSWE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ITVX – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN05DbExtbzU1LUZlYnJtSEJOcFJZSFZUaTRVckdNR0t5V2VDY2NBa2xJUi04V3AzNTBFUUZmNnFJeEROQ1JBNE4xSG1CMkVNZGdZVGE3di1RQ1JqTWM0WkpCdnhGaWdzR0t1ODYyeUFmTlVzQXliSHZnWkRHT2ctY3hxMVAyeGFNcFdic0ltOXUtMXloTEE?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 14 December 2026",
-          "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-          "type": "press"
-        },
-        {
-          "title": "Yahoo News Singapore – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEZVWmo3SnFsODByc1VnVWdzVlVoeGdzZlZjaGVRNkJ0Z2ROMDVMbGhqdjZSdzZFWEJmN1hKODM5ejViVldwYmxocjRCNnNSd09NWFJUYzRnRG1aMWE2WnNmWUI3SW1qcUVyUFJ0ZWZKNHZza0p5V2JwSkxQMWZmNUhWNkg?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "MedCom Solutions Data Breach Affects 500,000 People",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider.",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Second opinion: yes, it's a breach.",
+      "details": "Hackers stole patient information from MedCom Solutions servers hosted and managed by a third-party service provider. The breach affects 500,000 people.",
+      "impact": "Patient information of 500,000 people.",
+      "mitigations": [
+        "Audit security at hosting providers.",
+        "Encrypt patient data at rest.",
+        "Monitor bulk data exports."
+      ],
       "references": [
         {
           "title": "SecurityWeek – 14 December 2026",
           "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
           "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenI4cm1UY0tWN1h1U0N1NEhMUzZaQ3lvRGFiaktQT0hOaHU0RUd3NENwcTBvRklzX1A0LXdabWdmZ214TGp4UWRhcUtLSm11dUdjdmc5OHJoaGlZcUdaakZHOWlQQkY4OEV3M3lRbWxGejJmcHhPSXBsbklvTGU0TnktekNqRDDSAYwBQVVfeXFMTnNJRERiMmZONzAza2lFdFVud3VfZUhBSF8xc0NEYXhFMGRBaWJLYUQ4Zk1qSDNWQXRncEZNRktmZ0R6ZEROeHI4bV9icWcwS01sWmNJY2lmVHc4MmNDb09IRER2cmdraVRiYzR3OFFEUUtvSjdyN2VvT0hlR0VfeElCVmM4ak1KVlZqbkU?oc=5",
-          "type": "press"
         }
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Russian cyber attack on non-nuclear power plant a ‘stress test’ of UK critical infrastructure",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Russian cyber attack on non-nuclear power plant a ‘stress test’ of UK critical infrastructure New Civil Engineer",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "New Civil Engineer – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPME1FNURPLVlMNUVzWEs1OUp3c0NVdVM0MG8xbUNjQWxET184TDRlbldPMnlBX1BNZmhBcG9kQkZxYzJ4X1BwM1hFT3pGbWc3bEJRa2FnN0ZjN2dMbHRLLUlzOXRsMUppZVhYTElQZmx6M1BicHM4WTRFUE0zRVZuVDFQUFpmR1lwOU1hdnNOZEw2c0pQOU41dXdVU3lweG1HZkVxX2xzNnkxUDd2TTdZMkxEMnN3cC1XM0h1V3lSYlBhejRCZVByQU5RZnJiUzhiRW1LdUR2bWZjems?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Telegraph – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaE1JUG9sNkNzZG1MTHZkT2hKZVBoMjRrVm45NkpQQzNoZnJhcnVTalpFMy0xa0VxRHpZU05scmkwNjZkcURIdmgyVUoyZGZ6WUtyQWVXYUFGQTJXaFhfR2NYeTEza0ZtNHhnSG1MS2t2cDJaTjF6eVh5YVdkSUw4bkJhSS1VRTJHOWpubUUxSVcwbHJSSmdtRHFTVE5rbEVYMzhibE5n?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Major pension company hit by cyber attack as customer data stolen",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Major pension company hit by cyber attack as customer data stolen The Independent",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Independent – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUowVTVsUlhmWWdWWUtZaVpZek1UN29hdUtCdlY3MnpLTDRzQUF2dUtValRWYklsRFFRdzBndGpKLWFYOU1ZcHFrcDBQM09YRHFkWkFXY18zUjBlZzBWSWNyRzB2UUNiZDdRUmlscWlGdXZoUjZFOGdBNG5XdmM2eVQzYTJnNWVBZFBaVzdlNEY3MGVn?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Yahoo News UK – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtbHI0OUFnR1lqSDNZUG9lZVctR25JLW9IS0R0aHFfbXNNSjVXUEotcDFfcURuN0pvLWpDSUZtVlpua0JzVURLdkpiSzFtTTEzVmhzNkdITTNJSHBfSV9xeDdjXzR3NEttemVMdUloYk45MUlmbHl5ekw4LTk?oc=5",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "company": "Microsoft 365",
+      "headline": "Signed, sealed, spoofed",
+      "title": "Microsoft 365 SoftSeal email authentication flaw",
       "category": "phishing",
       "status": "reported",
-      "teaser": "TODO",
-      "details": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "teaser": "Delivered with a fake bow on top.",
+      "details": "Attackers sent more than 10 million phishing emails impersonating more than 100 well-known brands that passed Microsoft 365 email authentication checks, by exploiting a flaw in the service dubbed SoftSeal.",
+      "impact": "Brand-impersonating phishing passed authentication checks, making it harder for users and filters to spot.",
+      "mitigations": [
+        "Don't trust sender authentication alone.",
+        "Train users to verify unexpected requests.",
+        "Report spoofed brand mail to the vendor."
+      ],
       "references": [
         {
           "title": "BleepingComputer – 14 December 2026",
           "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 14 December 2026",
-          "url": "https://therecord.media/poland-airline-cyberattack-europe",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 14 December 2026",
-          "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 14 December 2026",
-          "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
           "type": "press"
         }
       ]
