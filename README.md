@@ -24,12 +24,43 @@ Static site, relative paths, no build step.
 
 `.nojekyll` skips Jekyll processing.
 
+## Daily candidates
+
+`.github/workflows/candidates.yml` runs at 07:00 UTC on 1–24 December only (the script also no-ops outside those dates, so manual runs are safe). It:
+
+1. Pulls the last 26 h from the sources in `scripts/sources.json`: security news RSS, a Google News search feed (covers outlets without RSS), CISA KEV and Have I Been Pwned.
+2. Filters by keyword, drops anything already referenced in the calendar or naming a company added in the last 7 days, and merges the same story across outlets.
+3. Appends up to 15 entries to `data/calendar.json` with `"draft": true` (hidden on the site) and opens a PR `Incident candidates YYYY-MM-DD`.
+
+To review a PR: delete unwanted drafts; for keepers, verify against the source, fill every `TODO` (company, headline, teaser, impact), fix the category/status guess, add mitigations, then remove `"draft": true`. Merge to publish.
+
+`.github/workflows/validate.yml` runs `scripts/validate_calendar.py` on pushes and PRs touching `data/`; it fails if a published entry still contains `TODO`.
+
+One-time setup: **Settings → Actions → General → Workflow permissions** → *Read and write* + *Allow GitHub Actions to create and approve pull requests*.
+
+Note: PRs opened by the bot don't trigger other workflows; validation runs once you push an edit to the PR branch.
+
+Local:
+
+```bash
+python3 scripts/fetch_candidates.py --dry-run --since-hours 72
+```
+
+```bash
+python3 scripts/validate_calendar.py
+```
+
 ## Layout
 
 ```
 index.html          markup shell, <dialog> modal
 css/styles.css      tokens, frame, lights, doors, modal
-data/calendar.json  incidents
+data/calendar.json  incidents (draft: true = hidden, pending review)
+scripts/
+  fetch_candidates.py  daily feed → draft entries
+  validate_calendar.py schema + TODO check
+  sources.json         feed list
+.github/workflows/   candidates (daily PR), validate
 js/
   main.js           bootstrap, stats, countdown, deep links
   config.js         categories, statuses, glyphs

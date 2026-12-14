@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Validate data/calendar.json. Exit 1 on errors. Drafts may contain TODO; published entries may not."""
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+CALENDAR = Path(__file__).resolve().parent.parent / "data" / "calendar.json"
+
+# keep in sync with js/config.js
+CATEGORIES = {"data-breach", "vulnerability", "outage", "ransomware", "phishing", "supply-chain", "other"}
+STATUSES = {"confirmed", "reported", "investigating", "claimed"}
+REF_TYPES = {"primary", "press", "article"}
+REQUIRED = ("date", "company", "headline", "title", "category", "status", "details")
+LAST_DOOR = 24
+HEADLINE_MAX = 40
+CVE_RE = re.compile(r"^CVE-\d{4}-\d{4,}$")
+
+
+def check(incident, year):
+    errors, warnings = [], []
+    for key in REQUIRED:
+        if not isinstance(incident.get(key), str) or not incident[key].strip():
+            errors.append(f"missing {key}")
+
+    try:
+        d = date.fromisoformat(incident.get("date", ""))
+        if not (d.year == year and d.month == 12 and 1 <= d.day <= LAST_DOOR):
+            errors.append(f"date {d} outside 1–{LAST_DOOR} Dec {year}")
+    except ValueError:
+        errors.append(f"bad date {incident.get('date')!r}")
+
+    if incident.get("category") not in CATEGORIES:
+        errors.append(f"unknown category {incident.get('category')!r}")
+    if incident.get("status") not in STATUSES:
+        errors.append(f"unknown status {incident.get('status')!r}")
+    if "cve" in incident and not CVE_RE.match(str(incident["cve"])):
+        errors.append(f"bad cve {incident['cve']!r}")
+
+    refs = incident.get("references") or []
+    if not refs:
+        errors.append("no references")
+    for ref in refs:
+        if not str(ref.get("url", "")).startswith(("https://", "http://")):
+            errors.append(f"bad reference url {ref.get('url')!r}")
+        if ref.get("type") not in REF_TYPES:
+            errors.append(f"unknown reference type {ref.get('type')!r}")
+
+    if not incident.get("draft"):
+        if "TODO" in json.dumps(incident):
+            errors.append("published entry still contains TODO")
+        if len(incident.get("headline", "")) > HEADLINE_MAX:
+            warnings.append(f"headline over {HEADLINE_MAX} chars; may clip on the door")
+    return errors, warnings
+
+
+def main():
+    cal = json.loads(CALENDAR.read_text())
+    if not isinstance(cal.get("year"), int) or not isinstance(cal.get("incidents"), list):
+        print("calendar.json: expected { year, incidents[] }")
+        return 1
+
+    failed = False
+    drafts = 0
+    for n, incident in enumerate(cal["incidents"]):
+        label = f"#{n} {incident.get('date', '?')} {incident.get('company', '?')}"
+        errors, warnings = check(incident, cal["year"])
+        drafts += bool(incident.get("draft"))
+        for msg in errors:
+            print(f"ERROR {label}: {msg}")
+        for msg in warnings:
+            print(f"WARN  {label}: {msg}")
+        failed |= bool(errors)
+
+    print(f"{len(cal['incidents'])} incidents, {drafts} drafts: {'FAIL' if failed else 'OK'}")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

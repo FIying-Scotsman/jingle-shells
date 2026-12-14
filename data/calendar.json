@@ -2,6 +2,67 @@
   "year": 2026,
   "incidents": [
     {
+      "date": "2026-12-02",
+      "company": "Texas Commission on Environmental Quality",
+      "headline": "Air quality data goes dark",
+      "title": "TCEQ cyber incident and IT outage",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The air quality index is now 100% mystery.",
+      "details": "Texas's environmental regulator reported a widespread IT outage on 2 December, later described as a cyber incident. It is working with Texas Cyber Command, the governor's office and the Department of Information Resources. Public air quality readings stopped being published.",
+      "impact": "Agency systems disrupted; air quality data unavailable to the public; possible delays to permits. Texas Cyber Command declined to say whether it was ransomware.",
+      "mitigations": [
+        "Keep offline fallbacks for public safety data.",
+        "Rehearse IT outage continuity plans.",
+        "Coordinate early with state cyber response teams."
+      ],
+      "references": [
+        {
+          "title": "Texas Tribune – 2 December 2026",
+          "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+          "type": "press"
+        },
+        {
+          "title": "TCEQ – IT outage bulletin",
+          "url": "https://content.govdelivery.com/accounts/TXTCEQ/bulletins/4353267",
+          "type": "primary"
+        },
+        {
+          "title": "The Record",
+          "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "company": "DoorDash",
+      "headline": "Breach delivered by AI",
+      "title": "DoorDash data breach via automated AI tools",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Your order of customer data is on its way.",
+      "details": "DoorDash began notifying users that attackers used automated AI tools to exploit a vulnerability and access its systems. Data was taken between 22 October and 25 November and the breach was discovered in November. Users in the US, Canada, Australia and New Zealand were affected.",
+      "impact": "Names, email addresses, phone numbers and delivery addresses exposed. Passwords and payment cards reportedly not taken. DoorDash has not said how many users were affected.",
+      "mitigations": [
+        "Patch internet-facing vulnerabilities quickly.",
+        "Rate-limit and monitor for automated abuse.",
+        "Minimise stored customer contact data."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+          "type": "press"
+        },
+        {
+          "title": "ABC11 / CNN",
+          "url": "https://abc11.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "company": "Woolworths Group",
       "headline": "Customer data exposed",
@@ -26,6 +87,198 @@
       ]
     },
     {
+      "date": "2026-12-04",
+      "company": "Regis Healthcare",
+      "headline": "Aged care data accessed",
+      "title": "Regis Healthcare cyber security incident",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Not the kind of visitor log anyone wanted.",
+      "details": "Australian aged care provider Regis Healthcare told the ASX on 4 December that it was investigating a cyber security incident that occurred on 1 December. It said some limited employee, resident and visitor data was affected.",
+      "impact": "Limited employee, resident and visitor data. No impact found on clinical records, identity documents, government identifiers or financial information; care and operations unaffected.",
+      "mitigations": [
+        "Segment clinical systems from corporate IT.",
+        "Detect and contain intrusions quickly.",
+        "Notify regulators and affected people promptly."
+      ],
+      "references": [
+        {
+          "title": "Kalkine – ASX announcement summary",
+          "url": "https://kalkine.com.au/news/announcements/regis-healthcare-confirms-cyber-security-incident-on-1-december-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "company": "Greek Government (myAADE)",
+      "headline": "Tax portal takes a holiday",
+      "title": "Greek government IT cyberattack and tax portal outage",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The one time nobody minded the tax office being closed.",
+      "details": "Greece took its myAADE tax portal offline as authorities investigated a cyberattack on state IT infrastructure supporting online tax services and hundreds of other government applications. The Ministry of Digital Governance confirmed a breach. Officials later took government logins offline overnight and announced a six-month password rotation rule for TAXISnet.",
+      "impact": "Tax, customs and inter-agency data services disrupted. The extent of unauthorised access is under investigation and the attacker has not been identified. Phishing campaigns followed.",
+      "mitigations": [
+        "Enforce MFA on citizen and admin portals.",
+        "Monitor shared government identity infrastructure.",
+        "Warn users about follow-on phishing."
+      ],
+      "references": [
+        {
+          "title": "The Record",
+          "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+          "type": "press"
+        },
+        {
+          "title": "Security Affairs",
+          "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+          "type": "press"
+        },
+        {
+          "title": "AADE – digital services security",
+          "url": "https://aade.gr/en/services-information/digital-data-security/security-digital-services",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "company": "Principal Financial Group",
+      "headline": "401(k) lockout",
+      "title": "Principal Financial Group takes systems offline",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Saving for retirement just got more hands-off.",
+      "details": "Principal identified suspicious activity in its technology environment late on 2 December, posted about a service disruption on 4 December and confirmed a security incident on 6 December. Its website, customer portals, mobile app and call centres went offline.",
+      "impact": "Millions of retirement and insurance customers locked out of accounts for days. No timetable for full restoration as of 11 December.",
+      "mitigations": [
+        "Plan for prolonged customer-facing outages.",
+        "Communicate incident status clearly and early.",
+        "Practise phased restoration of critical services."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
+          "type": "press"
+        },
+        {
+          "title": "Security Magazine",
+          "url": "https://www.securitymagazine.com/articles/102780-principal-financial-group-takes-systems-offline-following-suspicious-activity",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "company": "Microsoft Exchange",
+      "headline": "OWA zero-day, no patch",
+      "title": "Exchange Server OWA zero-day exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-145693",
+      "teaser": "The gift that arrives via a crafted email.",
+      "details": "Microsoft disclosed an actively exploited Exchange Server zero-day in Outlook Web Access, exploited via crafted emails (CVSS 9.3). CISA added it to the Known Exploited Vulnerabilities catalog. No patch was available at disclosure; Microsoft issued a mitigation.",
+      "impact": "On-premises Exchange servers exposed to OWA session hijacking until mitigated.",
+      "mitigations": [
+        "Apply Microsoft's interim mitigation.",
+        "Restrict OWA exposure to the internet.",
+        "Hunt for signs of OWA session abuse."
+      ],
+      "references": [
+        {
+          "title": "Help Net Security – 7 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+          "type": "press"
+        },
+        {
+          "title": "Dark Reading",
+          "url": "https://darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Nestlé",
+      "headline": "$80M ransom, extra cocoa",
+      "title": "Nestlé investigates cyberattack claimed by hacking groups",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Somebody got into the biscuit tin.",
+      "details": "Nestlé said it was investigating a cyberattack after the Emperador group listed it on a leak site and demanded $80 million. On 10 December Nestlé confirmed unauthorised third parties accessed some employee information and certain consumer and partner data. It has not confirmed the group's claims of 51 GB stolen.",
+      "impact": "Employee, consumer and partner data accessed. Scale not disclosed; ransom deadline set for 26 December.",
+      "mitigations": [
+        "Prepare an extortion response playbook.",
+        "Monitor leak sites for company data.",
+        "Limit access to bulk personal data."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Munich Re",
+      "headline": "Reinsurer pulls the plug",
+      "title": "Munich Re takes internet-facing systems offline",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Even the insurers' insurers need insurance.",
+      "details": "Munich Re confirmed on 7 December that it took all internet-facing systems offline worldwide after cyberattacks on several group companies, affecting Munich Re, ERGO and MEAG. A controlled, phased restart began the same day.",
+      "impact": "Global disruption across group entities; some ERGO online sales restricted. Munich Re has not said whether customer data was taken.",
+      "mitigations": [
+        "Be ready to isolate internet-facing estate fast.",
+        "Prioritise restoration by business criticality.",
+        "Segment subsidiaries from group infrastructure."
+      ],
+      "references": [
+        {
+          "title": "The Record",
+          "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Avant",
+      "headline": "11M borrowers exposed",
+      "title": "Avant data breach notification",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "A loan you didn't ask for: your data, to strangers.",
+      "details": "US online lender Avant began notifying people of a data breach. Its filing with the Oregon Justice Department put the number affected at 10,986,148.",
+      "impact": "Nearly 11 million people; reporting says Social Security and bank account numbers were exposed.",
+      "mitigations": [
+        "Encrypt sensitive identifiers at rest.",
+        "Detect long-running unauthorised access.",
+        "Offer credit monitoring to affected customers."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "company": "Australia Post",
       "headline": "5M customers in the postbag",
@@ -45,6 +298,34 @@
         {
           "title": "Incident Atlas weekly digest",
           "url": "https://arun-cloudsec.github.io/incident-atlas/digest/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Wockhardt",
+      "headline": "Pharma ransomware",
+      "title": "Wockhardt ransomware attack",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "No prescription for this one.",
+      "details": "Indian pharmaceutical company Wockhardt disclosed a ransomware attack on its IT environment in a filing to the BSE and NSE. It triggered incident response procedures and is working with cybersecurity experts to restore systems.",
+      "impact": "IT environment affected. No threat actor named and no quantified data or operational impact disclosed.",
+      "mitigations": [
+        "Keep offline, tested backups.",
+        "Segment manufacturing systems from corporate IT.",
+        "Rehearse ransomware recovery."
+      ],
+      "references": [
+        {
+          "title": "Medical Dialogues",
+          "url": "https://medicaldialogues.in/news/industry/pharma/wockhardt-faces-ransomware-cyberattack-initiates-measures-to-restore-affected-systems-184959",
+          "type": "press"
+        },
+        {
+          "title": "UpGuard",
+          "url": "https://www.upguard.com/news/wockhardt-data-breach-2026-12-08",
           "type": "article"
         }
       ]
@@ -129,6 +410,34 @@
       ]
     },
     {
+      "date": "2026-12-09",
+      "company": "HashiCorp",
+      "headline": "Terraform state of emergency",
+      "title": "HCP Terraform unauthorized access",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Infrastructure as code, intrusion as a service.",
+      "details": "HashiCorp took its HCP Terraform cloud service offline after finding unauthorised access to its environment. Researchers warned that Terraform state can hold credentials for customers' cloud infrastructure.",
+      "impact": "HCP Terraform suspended; HashiCorp says a small subset of customers was affected. Customers advised to rotate credentials held in state and variables.",
+      "mitigations": [
+        "Rotate secrets stored in Terraform state.",
+        "Use short-lived, scoped cloud credentials.",
+        "Audit third-party CI/CD access to cloud accounts."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+          "type": "press"
+        },
+        {
+          "title": "Aikido – 9 December 2026",
+          "url": "https://aikido.dev/blog/hcp-terraform-unauthorized-access",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "company": "Microsoft IIS",
       "headline": "Out-of-band IIS patch",
@@ -183,6 +492,57 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "company": "Ryanair (APEXX)",
+      "headline": "500k passengers, no refund",
+      "title": "Ryanair passenger data exposed via APEXX",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Your data travelled further than your hand luggage.",
+      "details": "Ryanair said a breach at its third-party payment provider APEXX exposed names, contact details and booking references of about 500,000 passengers. Ryanair said its own systems were not affected. Jet2 passenger data was also exposed through APEXX.",
+      "impact": "About 500,000 Ryanair passengers; no payment information involved. Payments through APEXX suspended.",
+      "mitigations": [
+        "Assess third-party payment provider security.",
+        "Minimise data shared with processors.",
+        "Warn customers about booking-reference scams."
+      ],
+      "references": [
+        {
+          "title": "Al Jazeera – 12 December 2026",
+          "url": "https://aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Deloitte",
+      "headline": "Payroll data accessed",
+      "title": "Deloitte US employee payroll breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Auditors, meet your new auditors.",
+      "details": "Deloitte's US arm confirmed that an unauthorised third party accessed internal data tied to US employee payroll records. The intrusion reportedly occurred on 21 September; staff were told on 10 December. Deloitte says client data and systems were unaffected.",
+      "impact": "US employee payroll data. Number affected and exact data fields not disclosed.",
+      "mitigations": [
+        "Restrict and monitor access to HR and payroll systems.",
+        "Shorten time from detection to notification.",
+        "Review payroll vendor integrations."
+      ],
+      "references": [
+        {
+          "title": "Tech Startups – 11 December 2026",
+          "url": "https://techstartups.com/2026/12/11/deloitte-hacked-big-four-accounting-giant-suffers-cyberattack-exposing-u-s-employee-payroll-data/",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -207,16 +567,16 @@
       ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-12",
       "company": "UKAEA",
       "headline": "Atomic agency pulls the plug",
       "title": "UK Atomic Energy Authority incident",
       "category": "outage",
-      "status": "investigating",
+      "status": "confirmed",
       "logo": "assets/logos/ukaea.svg",
       "teaser": "Nuclear research meets an unwelcome IT interruption.",
-      "details": "A cyber incident involving the UK Atomic Energy Authority was reported, with Microsoft services shut down as a precaution. The incident was listed as under investigation in the reporting available on 13 December.",
-      "impact": "Further impact and the cause were not established in the source reviewed.",
+      "details": "The UK Atomic Energy Authority said it had suffered a cybersecurity incident and closed some Microsoft services, including Microsoft 365 email and Teams, as a precaution. It said operational sites remained safe and secure and that the incident had been contained, with a phased return to normal operations.",
+      "impact": "Staff lost access to Microsoft 365 services. UKAEA has not said whether any data was accessed.",
       "mitigations": [
         "Have contingency plans for critical services.",
         "Segment important systems.",
@@ -224,9 +584,37 @@
       ],
       "references": [
         {
-          "title": "FeedWatch Cybersecurity",
-          "url": "https://cybersecurity.feedwatch.news/",
-          "type": "article"
+          "title": "Al Jazeera – 12 December 2026",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+          "type": "press"
+        },
+        {
+          "title": "ITV News – 12 December 2026",
+          "url": "https://www.itv.com/news/2026-12-12/cybersecurity-incident-that-hit-uks-nuclear-agency-contained",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "AJ Bell",
+      "headline": "Second platform in a week",
+      "title": "AJ Bell customer data accessed in cyber attack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Investment platforms: now offering data-sharing at no extra cost.",
+      "details": "AJ Bell said a security incident believed to have taken place on Friday 11 December gave an unauthorised third party access to information on a small number of customers. Some online services were taken offline over the weekend and have been restored. The disclosure came days after Hargreaves Lansdown's breach; no link has been confirmed.",
+      "impact": "A small number of customers; data types not disclosed. Customer assets and investments unaffected. ICO, FCA and NCSC notified.",
+      "mitigations": [
+        "Monitor customer data access for anomalies.",
+        "Contain fast, even at the cost of downtime.",
+        "Warn customers about follow-on scams."
+      ],
+      "references": [
+        {
+          "title": "ITV News – 14 December 2026",
+          "url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack",
+          "type": "press"
         }
       ]
     }

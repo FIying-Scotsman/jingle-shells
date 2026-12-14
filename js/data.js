@@ -12,6 +12,7 @@ export async function loadCalendar(url) {
 
   const byDay = new Map();
   for (const incident of incidents) {
+    if (incident.draft) continue; // unreviewed bot candidate
     const [y, m, d] = String(incident.date).split("-").map(Number);
     if (y !== year || m !== 12 || !(d >= 1 && d <= DOORS)) {
       console.warn("Skipping out-of-range incident", incident);

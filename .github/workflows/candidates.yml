@@ -1,0 +1,53 @@
+name: Incident candidates
+
+on:
+  schedule:
+    - cron: "0 7 1-24 12 *" # 07:00 UTC, 1–24 Dec only
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: candidates
+  cancel-in-progress: false
+
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Date stamp
+        id: stamp
+        run: echo "day=$(TZ=Europe/London date +%F)" >> "$GITHUB_OUTPUT"
+
+      # script exits cleanly outside 1–24 Dec (covers manual runs)
+      - name: Fetch candidates
+        run: python scripts/fetch_candidates.py --summary "$RUNNER_TEMP/pr-body.md"
+
+      - name: Validate
+        run: python scripts/validate_calendar.py
+
+      - name: Check for candidates
+        id: body
+        run: |
+          if [ -f "$RUNNER_TEMP/pr-body.md" ]; then echo "found=true" >> "$GITHUB_OUTPUT"; fi
+
+      # one branch/PR per day: later runs never overwrite a PR under review
+      - name: Open pull request
+        if: steps.body.outputs.found == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/candidates-${{ steps.stamp.outputs.day }}
+          title: "Incident candidates ${{ steps.stamp.outputs.day }}"
+          commit-message: "Add incident candidates for ${{ steps.stamp.outputs.day }}"
+          body-path: ${{ runner.temp }}/pr-body.md
+          labels: candidates
+          add-paths: data/calendar.json
+          delete-branch: true
