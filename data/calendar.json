@@ -1,0 +1,234 @@
+{
+  "year": 2026,
+  "incidents": [
+    {
+      "date": "2026-12-04",
+      "company": "Woolworths Group",
+      "headline": "Customer data exposed",
+      "title": "Woolworths customer database incident",
+      "category": "data-breach",
+      "status": "reported",
+      "logo": "assets/logos/woolworths.svg",
+      "teaser": "Millions of customer records caught up in a cyber incident.",
+      "details": "Woolworths Group was reported to have suffered unauthorised access to a customer database containing approximately 14 million Australian records. The incident was added to the December incident tracking record with a 4 December report date. Check the original reporting before publishing the final account.",
+      "impact": "Approximately 14 million customer records were reported in the incident.",
+      "mitigations": [
+        "Restrict access to customer databases.",
+        "Monitor unusual data access.",
+        "Review third-party access controls."
+      ],
+      "references": [
+        {
+          "title": "Incident Atlas December digest",
+          "url": "https://arun-cloudsec.github.io/incident-atlas/digest/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Australia Post",
+      "headline": "5M customers in the postbag",
+      "title": "Australia Post data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "logo": "assets/logos/australia-post.svg",
+      "teaser": "Five million customers and a rather unfortunate Christmas postbag.",
+      "details": "Australia Post disclosed on 8 December that an attacker had accessed personal information. The incident was detected on 4 December. Reporting described customer names, addresses and email addresses, as well as employee information.",
+      "impact": "Approximately five million customer records and employee information were reported affected.",
+      "mitigations": [
+        "Monitor access to customer information.",
+        "Have a clear incident response process.",
+        "Communicate promptly with affected people."
+      ],
+      "references": [
+        {
+          "title": "Incident Atlas weekly digest",
+          "url": "https://arun-cloudsec.github.io/incident-atlas/digest/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Hargreaves Lansdown",
+      "headline": "Account data accessed",
+      "title": "The Hargreaves Lansdown incident",
+      "category": "data-breach",
+      "status": "confirmed",
+      "logo": "assets/logos/hargreaves-lansdown.svg",
+      "teaser": "A portfolio of investments, and an unwanted portfolio of exposed personal data.",
+      "details": "Hargreaves Lansdown disclosed that an unauthorised third party had accessed customer personal and account information. Data included names, dates of birth, National Insurance numbers, contact details, holdings and balances. The company said client money and investments were unaffected and that it had contained and resolved the incident.",
+      "impact": "Personal and account information was accessed. The company said there was no evidence that passwords, identity documents or bank account details were obtained.",
+      "mitigations": [
+        "Protect customer information with strong access controls.",
+        "Monitor unusual account-data access.",
+        "Prepare clear customer communications."
+      ],
+      "references": [
+        {
+          "title": "Reuters – 9 December 2026",
+          "url": "https://www.reuters.com/legal/government/uks-hargreaves-hit-by-cyberattack-says-investments-are-safe-2026-12-09/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Microsoft .NET",
+      "headline": "NemesIIS ASP.NET RCE",
+      "title": "NemesIIS – .NET Framework vulnerability",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-142748",
+      "logo": "assets/logos/dotnet.svg",
+      "teaser": "A critical remote code execution bug. Merry Patch-mas.",
+      "details": "CVE-2026-142748 affects ASP.NET on .NET Framework. Microsoft released security updates on 8 December. CERT-EU published its initial advisory on 9 December. Subsequent reporting described exploitation activity.",
+      "impact": "A critical remote code execution vulnerability affecting relevant ASP.NET and .NET Framework deployments.",
+      "mitigations": [
+        "Identify affected .NET Framework deployments.",
+        "Apply vendor security updates.",
+        "Review exposed web applications for signs of compromise."
+      ],
+      "references": [
+        {
+          "title": "CERT-EU Security Advisory 2026-024",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "type": "primary"
+        },
+        {
+          "title": "Microsoft December .NET updates",
+          "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Microsoft Windows",
+      "headline": "iis2bleed",
+      "title": "HTTP.sys information disclosure",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-145705",
+      "logo": "assets/logos/microsoft.svg",
+      "teaser": "A little too much information in the web server's Christmas stocking.",
+      "details": "CVE-2026-145705, known as iis2bleed, affects HTTP.sys and can expose web.config contents. CERT-EU included it in its 9 December advisory.",
+      "impact": "Potential disclosure of sensitive configuration information on affected systems.",
+      "mitigations": [
+        "Apply Windows security updates.",
+        "Review exposed server configuration.",
+        "Protect secrets and connection strings."
+      ],
+      "references": [
+        {
+          "title": "CERT-EU Security Advisory 2026-024",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Microsoft IIS",
+      "headline": "Out-of-band IIS patch",
+      "title": "The emergency IIS patch",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-105519",
+      "logo": "assets/logos/microsoft.svg",
+      "teaser": "An out-of-band patch. Because apparently the normal schedule wasn't festive enough.",
+      "details": "Microsoft released an out-of-band security update addressing CVE-2026-105519, an IIS vulnerability. CERT-EU added information about this vulnerability to its advisory on 10 December.",
+      "impact": "Affected IIS deployments required an additional security update.",
+      "mitigations": [
+        "Monitor emergency vendor advisories.",
+        "Prioritise internet-facing systems.",
+        "Verify patches have been deployed."
+      ],
+      "references": [
+        {
+          "title": "CERT-EU Security Advisory 2026-024",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+          "type": "primary"
+        },
+        {
+          "title": "Microsoft security analysis",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "company": "RadNet / DeepHealth",
+      "headline": "Three incidents, one filing",
+      "title": "RadNet cybersecurity disclosures",
+      "category": "data-breach",
+      "status": "confirmed",
+      "logo": "assets/logos/radnet.svg",
+      "teaser": "Multiple incidents make for a rather busy December.",
+      "details": "RadNet disclosed three cybersecurity incidents involving its DeepHealth and eRAD software businesses in an SEC filing dated 11 December. Further detail should be taken from the original filing.",
+      "impact": "Multiple cybersecurity incidents were disclosed; specific impact details should be checked against the filing.",
+      "mitigations": [
+        "Maintain incident reporting processes.",
+        "Review security across software subsidiaries.",
+        "Assess the security of connected platforms."
+      ],
+      "references": [
+        {
+          "title": "Incident Atlas weekly digest",
+          "url": "https://arun-cloudsec.github.io/incident-atlas/digest/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "company": "Fnatic",
+      "headline": "269k emails on HIBP",
+      "title": "Fnatic account data exposure",
+      "category": "data-breach",
+      "status": "reported",
+      "logo": "assets/logos/fnatic.svg",
+      "teaser": "Not the kind of fan engagement anyone wanted.",
+      "details": "Data associated with Fnatic was listed by Have I Been Pwned, including approximately 269,700 email addresses. Treat this as a reported data exposure and verify the company's own statements before making stronger claims.",
+      "impact": "Email addresses were reported in the dataset. The scope of any additional affected information should be independently checked.",
+      "mitigations": [
+        "Protect customer account databases.",
+        "Review password storage practices.",
+        "Notify affected users when appropriate."
+      ],
+      "references": [
+        {
+          "title": "FeedWatch Cybersecurity",
+          "url": "https://cybersecurity.feedwatch.news/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "company": "UKAEA",
+      "headline": "Atomic agency pulls the plug",
+      "title": "UK Atomic Energy Authority incident",
+      "category": "outage",
+      "status": "investigating",
+      "logo": "assets/logos/ukaea.svg",
+      "teaser": "Nuclear research meets an unwelcome IT interruption.",
+      "details": "A cyber incident involving the UK Atomic Energy Authority was reported, with Microsoft services shut down as a precaution. The incident was listed as under investigation in the reporting available on 13 December.",
+      "impact": "Further impact and the cause were not established in the source reviewed.",
+      "mitigations": [
+        "Have contingency plans for critical services.",
+        "Segment important systems.",
+        "Communicate clearly during service interruptions."
+      ],
+      "references": [
+        {
+          "title": "FeedWatch Cybersecurity",
+          "url": "https://cybersecurity.feedwatch.news/",
+          "type": "article"
+        }
+      ]
+    }
+  ]
+}
