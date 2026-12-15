@@ -143,6 +143,20 @@ h1 {
 .stats dt { text-transform: uppercase; }
 .stats dd { margin: 0; color: var(--gold); font-weight: 700; font-variant-numeric: tabular-nums; }
 
+.years {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.2rem 0.8rem;
+  margin-top: 0.8rem;
+  font-size: 0.8rem;
+  color: var(--dim);
+}
+.years__label { text-transform: uppercase; letter-spacing: 0.06em; }
+.years__link { color: var(--dim); text-decoration: none; font-weight: 700; }
+a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decoration: underline; }
+.years__link[aria-current] { color: var(--gold); }
+
 /* ---------- grid ---------- */
 .grid {
   list-style: none;

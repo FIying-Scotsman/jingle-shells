@@ -1,4 +1,4 @@
-import { DATA_URL, DOORS, UPDATED_DAYS } from "./config.js";
+import { YEARS_URL, dataUrl, DOORS, UPDATED_DAYS, REVIEW_QUIPS } from "./config.js";
 import { el, pad2 } from "./dom.js";
 import { loadCalendar } from "./data.js";
 import { renderGrid, renderLegend } from "./calendar.js";
@@ -18,8 +18,33 @@ function renderStats(byDay, current) {
   $("#stat-doors").textContent = `${pad2(Math.min(current, DOORS))}/${DOORS}`;
 }
 
+// ?year=YYYY if listed, else the latest
+async function pickYear() {
+  const res = await fetch(YEARS_URL, { cache: "no-cache" });
+  if (!res.ok) throw new Error(`${YEARS_URL}: HTTP ${res.status}`);
+  const years = (await res.json()).years.sort((a, b) => b - a);
+  const asked = Number(new URLSearchParams(location.search).get("year"));
+  return { years, year: years.includes(asked) ? asked : years[0] };
+}
+
+// links keep other params (e.g. ?date) and drop the door hash
+function renderYears(nav, years, year) {
+  if (years.length < 2) return;
+  const href = y => {
+    const params = new URLSearchParams(location.search);
+    y === years[0] ? params.delete("year") : params.set("year", y);
+    return `?${params}`.replace(/\?$/, "") || location.pathname;
+  };
+  nav.replaceChildren(el("span", { class: "years__label", text: "year in review:" }),
+    ...years.map(y => y === year
+      ? el("span", { class: "years__link", "aria-current": "page", text: `[${y}]` })
+      : el("a", { class: "years__link", href: href(y), text: y })));
+  nav.hidden = false;
+}
+
 // HH:MM:SS to next door; reload at midnight to unlock it
-function startCountdown(node, current) {
+function startCountdown(node, current, archived) {
+  if (archived) return void (node.textContent = "ARCHIVED");
   if (current === 0) return void (node.textContent = "DEC 01");
   if (current >= DOORS) return void (node.textContent = "ALL OPEN");
   const tick = () => { node.textContent = hms(msUntilMidnight()); };
@@ -28,8 +53,12 @@ function startCountdown(node, current) {
   setTimeout(() => location.reload(), msUntilMidnight() + 1000);
 }
 
+let years, wanted; // wanted: read in catch
 try {
-  const { year, byDay } = await loadCalendar(DATA_URL);
+  ({ years, year: wanted } = await pickYear());
+  const { year, byDay } = await loadCalendar(dataUrl(wanted));
+  const archived = year < years[0];
+  renderYears($("#years"), years, year);
   const today = getToday();
   const current = currentDay(year, today);
   // added after its door opened, and recently
@@ -49,7 +78,12 @@ try {
     isUpdate,
   }, open);
   renderStats(byDay, current);
-  startCountdown($("#stat-next"), current);
+  startCountdown($("#stat-next"), current, archived);
+  if (archived) {
+    const total = [...byDay.values()].reduce((n, list) => n + list.length, 0);
+    const quip = REVIEW_QUIPS[Math.floor(Math.random() * REVIEW_QUIPS.length)];
+    $(".tagline").textContent = `${year} in review: ${total} incidents. ${quip}`;
+  }
 
   // #day-NN deep link
   const openFromHash = () => {
@@ -60,5 +94,5 @@ try {
   openFromHash();
 } catch (err) {
   console.error(err);
-  grid.replaceChildren(el("li", { class: "grid__status", text: `ERR: failed to load ${DATA_URL}` }));
+  grid.replaceChildren(el("li", { class: "grid__status", text: `ERR: failed to load ${dataUrl(wanted ?? "?")}` }));
 }

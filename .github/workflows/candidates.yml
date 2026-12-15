@@ -50,5 +50,5 @@ jobs:
           commit-message: "Add incident candidates for ${{ steps.stamp.outputs.day }}"
           body-path: ${{ runner.temp }}/pr-body.md
           labels: candidates
-          add-paths: data/calendar.json
+          add-paths: data/**
           delete-branch: true
