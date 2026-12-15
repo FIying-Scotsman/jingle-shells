@@ -601,6 +601,30 @@
       "added": "2026-12-15"
     },
     {
+      "date": "2026-12-11",
+      "added": "2026-12-15",
+      "company": "B&Q, Wickes and Travis Perkins",
+      "headline": "DIY-ing in production",
+      "title": "B&Q, Wickes and Travis Perkins websites offline",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Some assembly required. Instructions not included.",
+      "details": "The shopping websites of B&Q, Wickes and Travis Perkins all went offline on 11 December. Travis Perkins said it had been alerted to a cyber security incident on its systems the day before. Whether the outages share a cause has not been established.",
+      "impact": "Online shopping offline across three UK DIY and building supplies brands. A group's claim to have taken staff records and search data is unverified.",
+      "mitigations": [
+        "Plan for selling in store when online systems are down.",
+        "Isolate e-commerce from internal systems.",
+        "Treat extortion claims as unverified until confirmed."
+      ],
+      "references": [
+        {
+          "title": "TechRadar",
+          "url": "https://techradar.com/pro/security/uk-diy-giants-b-and-q-wickes-and-travis-perkins-hit-by-suspected-ransomware-attack",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -967,99 +991,6 @@
       "added": "2026-12-15"
     },
     {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 15 December 2026",
-          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-          "type": "press"
-        },
-        {
-          "title": "Cybersecurity Dive – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdG1tQjN1QzBULU5BbkQ2Q2VhVXBib2Q0TU5hWDlZQ0ZuN2JGN2FGdEVna3JBTTF6Q0JBWDljYi1sT25SQ2d3V3d6dXVjOWtXeld5N1pWM1AzLUt0cmhIalpPRFZNTG1nLU9HWEcyMmUtdHI1d0MzbVZ4QTRodkk?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXZNNFBXLTlyVFlIYkZqU0V1azVERjdlQ3hRR2NIMlpHRlZ6V2FaSHBCNWZEeVRyQmFZY2R0U3VpSlA3VlNkSXNLVTRSTHJiUUNkNkJRaGJOdVBxWmd4QjFzWUNzaTdJeGlULUVvN3V5LTNqNklPdDlyaWpaRTd6Q0NBNG5GZy1DQUJJUktlVm5KRk1xU2wtNGJ30gGfAUFVX3lxTE5Vd0VsLUpoLXhIcjNseTRsNjBSTExHZVlDMWVETVo5em9nZWk4RzRsNGNNbUtUMEFtRnA5R0RSQVZTWDVsNWdET19jQ0lNMTVWVTFVX2czeVBnTDdlSFd6VXM4ODhDYXFNbGtWVTJTV2FFcXFHQWM4Y3ZpOFR0M1V2a0J0TmFXYVNqQkVLYy1MS1MycVFJb1dJUklIR0k3cw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Computing UK – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2x1R2hVREhKYmtMMlY3OHFOazZTU0Jtbl9zVXJ1c1J3cHlrb3d4cHg3NVZHbTBaZXJtaXJ0ZlZMczZPYVlQRmNFdXFJRUEtU09zUmY5SDBpaTMyMVl3RWdwdDlDWWU0YXlpSXVoOWM2WjRLdV9FalpRWDB5MlFsRFVoVFlZWTY2X2VhS2ltRVM1cHFFTnhaTFNkOVpQcEw1dTcwVzMxV016a3JELUFB?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Industrial Cyber – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONGhGY0VyRFRtRzVUN3NPSEhhVDVJelotaEl1OVloTGdiME5LeEFwNWpvMTVUelJWUEswM1ZFaG1NN2pKcDRzUEgxOFhFejJmRnZVWThNUWl1bVUwOU9oY1c1eDdfTWJCQzFOQ0RmQUV0eVJqbElrMGJRcnN5RDlMWE9HTHA1OGVLYVAwTHZlMnlFeHhaeGdBbkdfa2c1dkprLWNqcFNJY1BCMHAyRXZJc0lKYTdBcU5zRFRYOUNuMVJkbkdTVDIxYVV4djlhdHJXeXZwdTRTNHg4YTVUWW5vTW5oMzRIRC1zMVBsSktJWlZZd0E?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 15 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 15 December 2026",
-          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-          "type": "press"
-        },
-        {
-          "title": "The Guardian – 14 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ2FfTWFCanVTTlVlR2hUT3lJRm1GU1RIeGJ5dlJzOEhTcHFQWTNueF80cmd6MThjTEt5blpNQWZpVzFJRWk2VTV0YjdKMmJFOU12NGlBYzdZTko1cDFmMGx6dEVCbVFha1BQWUtDRHA1UmF4alc1UDVwN05JWENZOXhOWS1CMnpBeVY3eFRaUW55ejFZRVR5U28zUFNUbzVOWG1jYkd3OHItcXpIT05rZDJ6aFoxTjluS3Q1OU04Tk1zbkU5NTlSVWJpeThaX01oRWc?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-14",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 14 December 2026",
-          "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
       "date": "2026-12-15",
       "company": "Sainsbury's",
       "headline": "Festive pre-orders, pre-breached",
@@ -1106,362 +1037,143 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Hackers access Sainsbury’s customers’ personal data after cyber-attack The Guardian",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Guardian – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlBOdHRKSHRtZGxacy01azNZYXUyQnhaSXJxcDFWTERscjBVS3JGSmtzVmF0THVod3h6ZElCeUFhRmNjeWJZWUx1dmdvZXA2U3dUT2JmX0JjS2JhVjhYaFdST1Vxalo5MmptX1owcldIX200NFdvY243ZUxhc1BkdnFXVEM5WUpibE16ZGhjLVEzYUZxUEVoazFnaXdQRHl5czVYVzEtM1J1S0hoQ21EVVc5SS1WLWR0?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Telegraph – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEVkd0FXQm5sNWZ6NWpra29uYWNieW5kLWhtY2VnQ083aXFsOTBwMHItTDFpR1RfMmVzTUZpMFZoUEtURk5KSS1vUnVjRVhOdmpHT2pVM01zSFlqSWZiSEVmTloyVFlITVNqaVh1dUFCUWMweVcxUzBKTXVVN1hoQ2dPSHZQZw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Times – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGhwUlpIRDlaWkt3eUZUSENZNzBDR3ZMUG5ldVZEU3JucnJMZjBDRzhjQkMxQTFJOXlVbWdXZmpaWVdXeUwyRUsyOFFoRVRxZnhVTlhBMlFRdlprZF9iM2lTc2RwNzFZdTRqQl9qMEJRUllrOHhNRXNLRHp6b0d3WUo5cUVBbVBNOFFLekhteUlLN1IxZ29wT3lyVjhzN0ZZRzQtSE5TVHNlNnpFMkE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BusinessCloud – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQkxYRnYxcnRURFpGX3I4c0dwdHY2bThvTkVQUTVFRWU4RUY3bmZ6TnplbzdsWWZOeDhGa1dxMUlzVzIzdFFVZUtocWpiNUdRaUl5NUd3ZmNIRjg2T3pNY3d4Ni1EeTF2Q1VGYy1hZzdrSGFMSTVUYXdvQjZwTlpIT1N0OGFZTXpkT09FSGZ3?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "DIGIT.FYI – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcVl2OHVhOG1BMnpEMC0wZG43QUhBOVhTY1R1MnBUQUdoRzZidzMwXzFuVzdMOU1UQ3piVXQyUkNpRlF1ckNfNFl4dnlNaE1oSWVGMFJhXzJKNTJGRmYwdFM0OVplWXlZYXFjMmhwUnE3bnVrZllxUFVORWJrYUdDWWlPMmszUUE?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "MetLife confirms data breach",
+      "company": "MetLife",
+      "headline": "MetLife, MetBreach",
+      "title": "MetLife Group Benefits portals data exposure",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "MetLife confirms data breach Finextra Research",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Benefits include: unexpected data sharing.",
+      "details": "MetLife disclosed in an SEC filing that a security event detected on 18 November affected its US Group Benefits portals, and that certain data within the portals was exposed. It took some systems offline for less than a day, brought in forensic experts and notified law enforcement.",
+      "impact": "Data in US Group Benefits portals exposed. Number affected not disclosed; no known misuse.",
+      "mitigations": [
+        "Monitor customer portals for abnormal access.",
+        "Rehearse taking portals offline quickly.",
+        "Notify affected customers promptly."
+      ],
       "references": [
         {
-          "title": "Mastodon #databreach – 15 December 2026",
-          "url": "https://mastox.eu/@thecybersecguru/117790401110943034",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 15 December 2026",
-          "url": "https://infosec.exchange/@thecybersecguru/117790387939346504",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 15 December 2026",
-          "url": "https://thecybersecguru.com/news/metlife-data-breach-8-k-filing-explained/",
-          "type": "press"
-        },
-        {
-          "title": "Finextra Research – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjSUs4Y1VOSFhXcC1Ja2lMUlNHSkRwUlNwYjQxaHJRMkI4Yzh4V3RXa0xpczYtRVQ0LUpGZU1Pd2ZiRm8zOGlWWE5SSTZBOG9KRG9kVFBLSTdCLW5kZDFmVy1QMVN2WEh6cXo4V0hnNEYtVUdYX0hvRWJPdw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Reuters – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
-          "type": "press"
+          "title": "MetLife Form 8-K – 15 December 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+          "type": "primary"
         }
-      ],
-      "added": "2026-12-15"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 15 December 2026",
-          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-          "type": "press"
-        },
-        {
-          "title": "Warrington Guardian – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY1NsYTlFVHRTUElSZGszQjNKblhoMlBNMDJZWG1tYWR2QlJ2R3E5TWo4c3YxZ2o4Qk9Cb1RGbmZkRDRQNTQtODdWa0RZWDZLbEVTcWVTOGxKVG5ieXlfdXNMRFRoRlA4TjJOQmplMVVHS09lM25JZ2dvUUFoeEV0SVN0TFRNYXBrOU5uTFpZcVZqcm5iZEZkVTZiOFhnaU1ZNDljUDFPTGMwa2ZramxTZE9Baw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "IT Pro – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOC1TLS1YaEpXWEIzN3JyeDZYS0xvTE04ank0YWpwSGRJSGpiTm5nVnhVNGVNYTBtdGVpYWNENjR6dXhlV1pMOUh6V0kzenlyN0lGN2RfU0FVY2dYTzRWaWEyWTA5aTZTRUNheENHS2ZoMlRLcGI0QW04Y3o3cDBQQ3ZuVmJtOUpLRDdXbjV6RkhqV3VvU25YUWVyU1k1THVoTmFiQ2NPRTlYQ3FNdGVMQS1VcDBQVXJPdHMzcUppTVlvTHVtRHJlcEh2LXRfaVBPWThicVNOMjVWUEI2VS1SaGlQWjBFbXl3TE1IX0VqOGZPRGFiVlFaeGpn?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Energy sector cyber attack attributed to Russia",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Energy sector cyber attack attributed to Russia Counter Terror Business",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Counter Terror Business – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3dpcjYzN0pwRGFrRm9rWGQyd1lTTXF5ZWVOYzU1dUJ5a1YwbjlyNklTOEN4NjRJS2RaemZHV2Qxa1FVLXRKd3AwS2V1dEJFUWZqR0pRYk1mNFhzaFM5c2JEZVExclJUcTFINjhTdXdEYVJNLUJ0RVQ1Y0lZVEs0Nm1VaXJ4NmRmUmZfXzJkQVNNbE1jTFZn?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "UKAuthority – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjRNcTRnRHVhOHRpRE5mNXVWcXZycnF3Q0ZuUGJfeEtveFJ0NWRwQTk1TmV3MlRXdEZVbW9NdmNkUmpCQnhsd0xtOWhjWFdqV0x2U3FDSTVuZVJGTmtCYVM3bU9JMWJmazRELXJ3Mkl2Q1FaLW1IZjdxUHZhUmtMb2Q1bGVKSmJGWmluclhMdm5PV2xOeFVwc0RuMG1KQ28?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Scotsman – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0h2b2lKVUpudS0ybVo4UGI3Wlk4bzNtejZvR0FidE8yZGJGZGxVd1haQS1XM3ZmeEZDSXUtUkJ2R3FDLWtscVhlRE90MGZ1LTdSUFY0clJwRkd2VVZoQU1qTzM1TGFjWG84SWNTV0x2aVNSYkFybGRmdTlqd0dQUFg3WnIwdmt6Q1NIVEtCdHZRRWt1eU5vcjQ0ZXdURFZMT2VSSTJJemRRckNDejhOeQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "News - Markel investigates after Everest ransomware group claims theft of 1.5 million files",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "News - Markel investigates after Everest ransomware group claims theft of 1.5 million files teiss",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "teiss – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUh4RmlQckljZEZvaVk4cjZoMGUtTXpqQzQ5ZzU4eXJNN3kxZDV4THhNZl8xSy10aVh5YUtMZHNkMFFycHphLVZkaWYtN0s0QTl2MVhTQmE4Uk1uaVZ6UmtmV21WS3lEelFUeFAzTU91TnBsZE9BMFFKWE5tVTZUazZjbmw1b21ud3A1bHBUV3EyTHluSzB0OFBtaGVzUlc2UE5JSUJNQ1h0MFE1M1RSM1RKbkdGTHFmamc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "teiss – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkpzNHMyaDdUaHNoaFd1TldWd0ZyRjFjQ2dCZXE4UkVkby0zdDhiZnNLM19rOHhIS2FjSTNVeGd3NWtSd1prSmNxRmV1RHZCNzlWZG1RcWxGZHVHYTlNUkdJZzA1c0lJRXR4OTNScHZONzFOTmM1S3JidEczZWdDUGxWcUVPbURPMFE0NEln?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "teiss – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkJTZmxzZmZXR04wNnA1RXcwUmpuWXVLcGc5NUVzZnlrUFF5Y3JWNDdIVVN1MVB0dC1iQkZsM1BRVHZUN2R6dm9mc1VrWC1JV3pEdU5uaDJyLUJOcVhsbjZLNFBBMFNiTXd6QnVWbEIyWTk2ZjJzcXR4OTJwaVZRSlhwcEo2T0FTRFdOeVYwSzMzUmRyZnRDdEgwelctVW40WjVvcDlnOXNJQmc?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "company": "Trend Micro",
+      "headline": "Trend Micro, trending breach",
+      "title": "Trend Micro data breach via NemesIIS",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Even the security vendor needed a security vendor.",
+      "details": "Trend Micro disclosed a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer data.",
+      "impact": "Customer data stolen. Number affected not disclosed.",
+      "mitigations": [
+        "Apply the NemesIIS fixes on every IIS server.",
+        "Hunt for webshells on internet-facing servers.",
+        "Assume exposure if patching lagged active exploitation."
+      ],
       "references": [
         {
           "title": "BleepingComputer – 15 December 2026",
           "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
           "type": "press"
-        },
-        {
-          "title": "BleepingComputer – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXp5ZmpkeFVNaXNuZUo4NDVvbDh2M3FzR2NCOVVJcFUyZDJfaG5PWmtoNUR3czlMT3ZJUE5pY2d1Nlg2d3JaUGRJWjRlTEhZdWxDQVNpc1RfQURsYmtmRnpOVnJuMjc5NzRzQVBrc2puVVA0LWF0ZnhleW1BanBkOUFLM0xxejgzcG0tYU81NFBqRHd4YjJXM1loRUNiSWdRU0RpdE5ORQ?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-15"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.",
-      "impact": "TODO",
-      "mitigations": [],
+      "company": "IRGC cyber unit (EU sanctions)",
+      "headline": "Cold storage, colder sanctions",
+      "title": "EU sanctions Iranian hackers over supermarket refrigerator attacks",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "Someone left the fridge door open. Deliberately.",
+      "details": "The EU sanctioned three individuals and a cyber unit within Iran's Islamic Revolutionary Guard Corps over cyberattacks carried out on EU territory, including attacks on supermarket refrigeration systems.",
+      "impact": "Asset freezes and travel bans on those sanctioned.",
+      "mitigations": [
+        "Take building and refrigeration controls off the internet.",
+        "Change default passwords on OT devices.",
+        "Monitor OT systems for remote changes."
+      ],
       "references": [
         {
           "title": "SecurityWeek – 15 December 2026",
-          "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #ransomware – 15 December 2026",
-          "url": "https://social.circl.lu/@Ransomlook/117791216433486300",
+          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
           "type": "press"
         }
-      ],
-      "added": "2026-12-15"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+      "company": "Boots Online Doctor",
+      "headline": "Online Doctor, offline data",
+      "title": "Boots Online Doctor data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Side effects may include unauthorised access.",
+      "details": "Boots Online Doctor said it immediately contained a cyberattack that led to unauthorised access to some customer information, affecting a small proportion of its customers.",
+      "impact": "Reported to include consultation history, home addresses, security question answers and Advantage Card numbers.",
+      "mitigations": [
+        "Don't reuse security answers elsewhere.",
+        "Protect health data with extra access controls.",
+        "Watch for phishing that uses consultation details."
+      ],
+      "references": [
+        {
+          "title": "Pharmacy Magazine – 15 December 2026",
+          "url": "https://www.pharmacymagazine.co.uk/news/boots-online-doctor-insists-it-immediately-contained-cyberattack-after-data-breach-fears",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Brown Thomas Arnotts (Yotpo)",
+      "headline": "Five stars for the attackers",
+      "title": "Brown Thomas Arnotts breach via reviews provider Yotpo",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Would breach again. ★★★★★",
+      "details": "Irish department stores Brown Thomas and Arnotts reported a data breach at Yotpo, the third-party provider hosting customer ratings and reviews on their sites. The incident was reported to the Data Protection Commission.",
+      "impact": "Names, email addresses and order details may have been taken. No payment details, passwords, addresses or phone numbers.",
+      "mitigations": [
+        "Limit the customer data shared with review providers.",
+        "Include breach notification terms in vendor contracts.",
+        "Warn customers about order-themed phishing."
+      ],
+      "references": [
+        {
+          "title": "Irish Examiner – 15 December 2026",
+          "url": "https://irishexaminer.com/business/companies/arid-41950855.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Vite",
+      "headline": "Dev server, served",
+      "title": "Vite dev server vulnerability exploited",
       "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execu…",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "cve": "CVE-2026-140097",
+      "teaser": "It works on my machine. And now on theirs.",
+      "details": "Attackers are scanning for publicly accessible Vite development servers and exploiting CVE-2026-140097 to deploy implants and steal AI and cloud credentials.",
+      "impact": "Backdoors planted and AI and cloud credentials stolen from exposed dev servers.",
+      "mitigations": [
+        "Never expose dev servers to the internet.",
+        "Update Vite to a fixed version.",
+        "Rotate credentials on any exposed host."
+      ],
       "references": [
         {
           "title": "Help Net Security – 15 December 2026",
           "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
           "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 15 December 2026",
-          "url": "https://thecybersecguru.com/news/cve-2026-141110-netscaler-svm-ai-agent-attack/",
-          "type": "press"
         }
-      ],
-      "cve": "CVE-2026-140097",
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Northampton's Travis Perkins says it has contained cyber-attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Northampton's Travis Perkins says it has contained cyber-attack BBC",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BBC – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91alVoMzZsZGJ2ZnRLeTZVaTZPYkp0b1dtUVhyZFFGRGdwaTlKdTdlZ2ttVEJYMEJBeXppUlpRVnl3RzFrNkdlLXp0ZDNWVzBuQnhFVk5DWTFDT2JjLVE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Builders Merchants Journal – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeUI1OTlIcHhKX1BlX0JrUDVOSDYtZUc5b1FBWk5tMXFMbGExZWRwZ3hCMlA2RlQya2FySkZ2bnhpaFc3Z2o2TUV4Q0xJUUIyNmNxTnU3UnN4Rm5WanUySERISmhlT1dxeGdMalRabEtSUTBrOHAyaVJBLWlTa25CS3Iybi0xaFk?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "East Midlands Ambulance Service suffers data breach after cyber incident being investigated by police",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "East Midlands Ambulance Service suffers data breach after cyber incident being investigated by police Derbyshire Times",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Derbyshire Times – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0JlTkdXMHdWS0hEM0IwaGs3OUo4M2lGX2s3ZlhRdUJfdllMa2dQT1R3TlNCOWx5X0xLbmNZc2xXT2VqcXlhYnlLb19ZdnYzaWZCTTBsVVUtUjBoY1pXelF6RW1heEhfcjI5S3VmV3Bpa180MkJ0R2dfU2h0TDRqX1QxejN6MWVJRkowS2hSUGpVYWFIemFsNXFSZDJCaG1BaVRLdkJEak55bThpYzc3QkpEQ056M1VLdWJlZkxJWHdSMmxxNmt4d2dWQWxmZTFpaUdfZGtGd0l4NUNPanBhLVh3?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Northamptonshire Telegraph – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS1RPN0FIV2NvN2tITWc0WGktNERPMzA1S0g5am5LdnJCeUhiaHplVWNUT3ViZHdJOGRfTUF0ZGllZ0QyUWk3T2l3RW9nTzRDOHNId3gyXzlLMHdBNnBvN2lfWXNzdjBoTFVIdU40YzczcEp4cWFiYjlpN0hHUXBoQ0V1VVIta2hPOEoyNllsOTZrc0h1TWZ4YkpjSE9uNmt6Yk8wQUFsejRzQzdPNmVDMHdQWHJoaDdzdFR4NThB?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Boots Online Doctor insists it ‘immediately contained’ cyberattack after data breach fears",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Boots Online Doctor insists it ‘immediately contained’ cyberattack after data breach fears Pharmacy Magazine",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Pharmacy Magazine – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTVEYjV5eEJoNDEyQWtldjRjUFZfd3J6dDM5OWFHTkZxM05MMFU0OEVubmtKT3hjM0NBd2w3b0d6SnkxRVFWNzNvSmh6R2RVcFY3U2ktS1BPbUl6bF9oRm5hRFUyYUMwVDZOUVl1MWZ0LW9FdlQtaGM3aFBHS3FxZ2gtY1JtNEI1WWpBUFJncW9yV0RwWV9CN0NEdV9TSjcwWFlEZW8yNy05X21PRnhHTExBU1R4NmNYbi1kb0ptei1OZzVSTnBr?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Direct Commerce Association – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPZ2U3eWZkUzR1WDZ0ejBlTmZ5Qjd5dzBCald1M1VuYnVsNEp5am8zMy00WmdJUGlVYmxmM2VMQUV1NlNleHNFN1hHcXhGOGVwVkNBc0NyZHBkZGZrbGs1ZWp1NU0xMHh3TlJhOHlLVU4xUERXdl9RbWY3RHB3dw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Brown Thomas and Arnotts customer details potentially stolen in data breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Brown Thomas and Arnotts customer details potentially stolen in data breach The Irish Times",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Irish Times – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXRSSDhJTUxJbnJfM3ZDY3paaFhRcVFhN2htZ1Y3RFprU2VEdnl4UWhrczlfbl8tdnBaZDlJdDNaWHFBVXFyNUhjb3M2bHJicVpPcnY0Zjg5cjgwdVhIZVBZdU1ZZ0NoUVBxM2FNNVk2RUI2a2JiUVpZZGdKdDdCWEtOMmhBZXZPUURJc0xvUVFBMHkxN3U3QXo2aGRYMzBtbWtNVWtVcTA2LWpKWkpxTXFkb0RYbHhmbFJ0Ym1HVQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "RTE.ie – 15 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sZUVjY1p4aFg3TmsyV0VsdjRZOUg3aG4zQ1kzeWdEcW9EYWIwdDYtVm9UM0t6UVFiOEtJdjZMTGN0X1UzUzNxVzU4bmkxVVg4b0VqR0ZZS3lqaGVJdk1VbzBuZGM2LXFsWEw4UFNac2xEVjRMWk10eExB?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-15"
+      ]
     }
   ]
 }

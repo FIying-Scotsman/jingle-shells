@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Validate data/calendar.json. Exit 1 on errors. Drafts may contain TODO; published entries may not."""
+"""Validate data/calendar_<year>.json and data/years.json. Exit 1 on errors. Drafts may contain TODO; published entries may not."""
 import json
 import re
 import sys
 from datetime import date
 from pathlib import Path
 
-CALENDAR = Path(__file__).resolve().parent.parent / "data" / "calendar.json"
+DATA = Path(__file__).resolve().parent.parent / "data"
+YEARS = DATA / "years.json"
 
 # keep in sync with js/config.js
 CATEGORIES = {"data-breach", "vulnerability", "outage", "ransomware", "phishing", "supply-chain", "other"}
@@ -58,16 +59,19 @@ def check(incident, year):
     return errors, warnings
 
 
-def main():
-    cal = json.loads(CALENDAR.read_text())
+def check_file(path):
+    cal = json.loads(path.read_text())
     if not isinstance(cal.get("year"), int) or not isinstance(cal.get("incidents"), list):
-        print("calendar.json: expected { year, incidents[] }")
-        return 1
+        print(f"{path.name}: expected {{ year, incidents[] }}")
+        return False
+    if path.name != f"calendar_{cal['year']}.json":
+        print(f"{path.name}: year {cal['year']} doesn't match file name")
+        return False
 
     failed = False
     drafts = 0
     for n, incident in enumerate(cal["incidents"]):
-        label = f"#{n} {incident.get('date', '?')} {incident.get('company', '?')}"
+        label = f"{cal['year']} #{n} {incident.get('date', '?')} {incident.get('company', '?')}"
         errors, warnings = check(incident, cal["year"])
         drafts += bool(incident.get("draft"))
         for msg in errors:
@@ -76,8 +80,19 @@ def main():
             print(f"WARN  {label}: {msg}")
         failed |= bool(errors)
 
-    print(f"{len(cal['incidents'])} incidents, {drafts} drafts: {'FAIL' if failed else 'OK'}")
-    return 1 if failed else 0
+    print(f"{path.name}: {len(cal['incidents'])} incidents, {drafts} drafts: {'FAIL' if failed else 'OK'}")
+    return not failed
+
+
+def main():
+    files = sorted(DATA.glob("calendar_*.json"))
+    ok = all([check_file(f) for f in files])  # list: report every file
+    listed = json.loads(YEARS.read_text()).get("years", [])
+    on_disk = [int(f.stem.split("_")[1]) for f in files]
+    if sorted(listed) != on_disk:
+        print(f"years.json lists {listed}, files exist for {on_disk}")
+        ok = False
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

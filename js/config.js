@@ -1,5 +1,22 @@
-export const DATA_URL = "data/calendar.json";
+export const YEARS_URL = "data/years.json";
+export const dataUrl = year => `data/calendar_${year}.json`;
 export const DOORS = 24;
+// archive tagline sign-offs; one picked per load
+export const REVIEW_QUIPS = [
+  "Hope you patched.",
+  "Did you rotate your keys?",
+  "Lessons learned: pending.",
+  "Root cause: December.",
+  "Post-incident review overdue.",
+  "Turned it off and on again.",
+  "Backups tested? Asking for a friend.",
+  "Same CVEs, new year.",
+  "MFA: still a good idea.",
+  "Logs retained for festive purposes.",
+  "No further action. Allegedly.",
+  "Closed as won't fix.",
+];
+
 export const UPDATED_DAYS = 2; // "updated" badge lifetime: today + yesterday
 
 // category key → glyph + label

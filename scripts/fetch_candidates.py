@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Append recent incident news to data/calendar.json as draft entries for review.
+"""Append recent incident news to data/calendar_<year>.json as draft entries for review.
 
 Sources: RSS/Atom feeds, Google News search RSS, CISA KEV, HIBP (scripts/sources.json).
 Stdlib only. Drafts ("draft": true) are hidden by the site until reviewed.
@@ -18,7 +18,8 @@ from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-CALENDAR = ROOT / "data" / "calendar.json"
+DATA = ROOT / "data"
+YEARS = DATA / "years.json"  # site's list of calendars
 SOURCES = ROOT / "scripts" / "sources.json"
 TZ = ZoneInfo("Europe/London")
 USER_AGENT = "jingle-shells-candidates/1.0"
@@ -256,7 +257,7 @@ def dedupe(candidates, calendar, today):
     fresh = []
     for c in candidates:
         url = norm_url(c["references"][0]["url"])
-        title = c["title"].lower()
+        title = c["title"].lower().replace("’", "'")  # curly apostrophes vs company names
         if (url in known_urls or c.get("cve") in known_cves
                 or any(re.search(rf"\b{re.escape(n)}\b", title) for n in companies)):
             continue
@@ -284,7 +285,7 @@ def dedupe(candidates, calendar, today):
 
 def summary_md(candidates):
     lines = [
-        f"{len(candidates)} incident candidates added to `data/calendar.json` as drafts.",
+        f"{len(candidates)} incident candidates added to `data/calendar_{candidates[0]['date'][:4]}.json` as drafts.",
         "",
         'For each `"draft": true` entry: delete it, or check the facts against the source, '
         'fill the `TODO` fields and remove `"draft": true`.',
@@ -307,11 +308,12 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="print candidates, don't write")
     args = ap.parse_args()
 
-    cal = json.loads(CALENDAR.read_text())
     today = datetime.now(TZ).date()
-    if not in_calendar(today, cal["year"]):
-        print(f"{today} is outside 1–{LAST_DOOR} Dec {cal['year']}; nothing to do.")
+    if not in_calendar(today, today.year):
+        print(f"{today} is outside 1–{LAST_DOOR} Dec; nothing to do.")
         return 0
+    calendar = DATA / f"calendar_{today.year}.json"
+    cal = json.loads(calendar.read_text()) if calendar.exists() else {"year": today.year, "incidents": []}
 
     src = json.loads(SOURCES.read_text())
     since = datetime.now(timezone.utc) - timedelta(hours=args.since_hours)
@@ -342,7 +344,11 @@ def main():
     for c in candidates:
         c["added"] = today.isoformat()  # drives the "updated" badge
     cal["incidents"] = sorted(cal["incidents"] + candidates, key=lambda i: i["date"])
-    CALENDAR.write_text(json.dumps(cal, indent=2, ensure_ascii=False) + "\n")
+    calendar.write_text(json.dumps(cal, indent=2, ensure_ascii=False) + "\n")
+    years = json.loads(YEARS.read_text())
+    if cal["year"] not in years["years"]:  # first run of a new year
+        years["years"] = sorted(years["years"] + [cal["year"]])
+        YEARS.write_text(json.dumps(years, indent=2) + "\n")
     if args.summary:
         args.summary.write_text(summary_md(candidates))
     return 0
