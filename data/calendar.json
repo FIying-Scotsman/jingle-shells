@@ -832,6 +832,75 @@
           "type": "press"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Popup Maker (WordPress)",
+      "headline": "Pop-up, pop-in, pwned",
+      "title": "Popup Maker plugin feed poisoned to backdoor WordPress sites",
+      "category": "supply-chain",
+      "status": "reported",
+      "teaser": "Unexpected gift in your notifications.",
+      "details": "Hackers abused the official notification feed of the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript to websites running it.",
+      "impact": "Malicious JavaScript delivered to WordPress sites using the plugin.",
+      "mitigations": [
+        "Update the plugin and check for injected scripts.",
+        "Review admin users and recently changed files.",
+        "Use a Content Security Policy to limit script sources."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 14 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Sainsbury's",
+      "headline": "Festive pre-orders, pre-breached",
+      "title": "Sainsbury's food-to-order site breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Your Christmas order is ready for collection. By someone else.",
+      "details": "Sainsbury's said an unauthorised third party may have accessed customers' personal details through its food-to-order website, used for festive pre-orders. It said the incident was contained quickly and orders are continuing as normal.",
+      "impact": "Names, email addresses, home addresses and phone numbers. Passwords, Nectar details and payment card numbers were not affected; the main grocery website and app were not hit.",
+      "mitigations": [
+        "Treat seasonal microsites as production systems.",
+        "Keep customer data out of standalone order sites where possible.",
+        "Warn customers about follow-up phishing."
+      ],
+      "references": [
+        {
+          "title": "ITV News – 15 December 2026",
+          "url": "https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-go-customer-data-may-have-been-accessed-by-hackers",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Barnes & Noble",
+      "headline": "Barnes & No-bolt-on-security",
+      "title": "Barnes & Noble service provider data breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "A real page-turner, mostly for the attackers.",
+      "details": "Barnes & Noble warned customers that their data was exposed after hackers breached one of its service providers.",
+      "impact": "Customer information exposed. Number affected not disclosed.",
+      "mitigations": [
+        "Assess security at service providers holding customer data.",
+        "Limit the data shared with each vendor.",
+        "Require prompt breach notification in vendor contracts."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 15 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+          "type": "press"
+        }
+      ]
     }
   ]
 }
