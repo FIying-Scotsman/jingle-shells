@@ -832,6 +832,436 @@
           "type": "press"
         }
       ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "SecurityWeek – 15 December 2026",
+          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+          "type": "press"
+        },
+        {
+          "title": "Europol – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXZNNFBXLTlyVFlIYkZqU0V1azVERjdlQ3hRR2NIMlpHRlZ6V2FaSHBCNWZEeVRyQmFZY2R0U3VpSlA3VlNkSXNLVTRSTHJiUUNkNkJRaGJOdVBxWmd4QjFzWUNzaTdJeGlULUVvN3V5LTNqNklPdDlyaWpaRTd6Q0NBNG5GZy1DQUJJUktlVm5KRk1xU2wtNGJ30gGfAUFVX3lxTE5Vd0VsLUpoLXhIcjNseTRsNjBSTExHZVlDMWVETVo5em9nZWk4RzRsNGNNbUtUMEFtRnA5R0RSQVZTWDVsNWdET19jQ0lNMTVWVTFVX2czeVBnTDdlSFd6VXM4ODhDYXFNbGtWVTJTV2FFcXFHQWM4Y3ZpOFR0M1V2a0J0TmFXYVNqQkVLYy1MS1MycVFJb1dJUklIR0k3cw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Computing UK – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX2x1R2hVREhKYmtMMlY3OHFOazZTU0Jtbl9zVXJ1c1J3cHlrb3d4cHg3NVZHbTBaZXJtaXJ0ZlZMczZPYVlQRmNFdXFJRUEtU09zUmY5SDBpaTMyMVl3RWdwdDlDWWU0YXlpSXVoOWM2WjRLdV9FalpRWDB5MlFsRFVoVFlZWTY2X2VhS2ltRVM1cHFFTnhaTFNkOVpQcEw1dTcwVzMxV016a3JELUFB?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Kyiv Independent – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWg2MWtKbEVud0VlZmNLbG9xQ2k0Y0pYMVhsTUFaVTVkZWNnVzVheUtLejFnRjhYdF9PM3ZmM2dqT3VfX0h3dmVLdk9NZmhCSnpEOHo4bWhEMk45Zl96bHlOeHNLUlpiRWJ2eWlYYTRvTGR1blpUTFUzdjhub3JGY01FaGN5eGY4ZndZR0Nvb2hjcmRVaG00MlNZdTZ2ckwydlA0?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Record – 14 December 2026",
+          "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek – 14 December 2026",
+          "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+          "type": "press"
+        },
+        {
+          "title": "SC Media – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHJzUm9HWXBKQTZlVVZkS2dIQ0xIcGJaaHFqYXFoRmR6dEVNaDA4cS1YWGJoLWZ3M01aTndkME9BX3gxSXBNY2VzdFBNXzR0UXJZb1FzbmIyaXkxM0xMRnIwd1JITmk2bkhEMGxNZFZxam5GMGkzTWZfSFQ5dVVDMkVYZnNRU21BSHBEUG9Vc1pCZ242WUx3?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Record from Recorded Future News – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4Wnh4TFpPNWh4TzZ1UE15cXl5a3MwNmJRR2NZSEpYRVhnVFdyMm1icFpxTnZyYUp1ajNoSTJYN3hIeHY5OHdXVnA0N2JQWkIwc29SaElOa1VrNTk5ZGpJckN5QkI?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Security Affairs – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNi1xYXU1cDAyNEZMT0RRNENmUmFENjFhWkcxa2hVcUFRaWcyWDlaNEdXX3duMjdfSmtkSHlYNllEeDljMk93a0NLYk42SW1XT2JRQWNWV3FxUXdvODRTeW4zR0JRMW5lUUVGWkMzMlczenZ6YkZnVm5PT3FUVDdHcWNHald3NnRCVjRlcnpDNWcxaDhnbFN0TUZvX19UOWgwVUdEcVdqUXhjSlJTdDRTMlltaEhtRjd1RHZVMjMtRHM2Z9IBxwFBVV95cUxNa090NkpYWkE4MmZtaE1sNVlwQ0RPTFNwREtKLWV0RW1MVmZoTWJIQVE2cXpWNjVVcm5pSzNoRDFOUm85ZVQ0ekE4aVNMM05rWk1NTTM1YnFTb1FGdnI5VzZOOU00TTA1ZWRMakREa0VUc2tjR3U2M09xUjdUaDM2dHM0U2VSdFJMV0x6SkQ0dk5WMXhNNXU1OFhIRDk2QTlCd3oxRDdmSWhxRFE0ZDlNRDA4bV91cXNuMVJ5cDAwalh1d05nRmxr?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Energy sector cyber attack attributed to Russia",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Energy sector cyber attack attributed to Russia Counter Terror Business",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Counter Terror Business – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3dpcjYzN0pwRGFrRm9rWGQyd1lTTXF5ZWVOYzU1dUJ5a1YwbjlyNklTOEN4NjRJS2RaemZHV2Qxa1FVLXRKd3AwS2V1dEJFUWZqR0pRYk1mNFhzaFM5c2JEZVExclJUcTFINjhTdXdEYVJNLUJ0RVQ1Y0lZVEs0Nm1VaXJ4NmRmUmZfXzJkQVNNbE1jTFZn?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "UKAuthority – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjRNcTRnRHVhOHRpRE5mNXVWcXZycnF3Q0ZuUGJfeEtveFJ0NWRwQTk1TmV3MlRXdEZVbW9NdmNkUmpCQnhsd0xtOWhjWFdqV0x2U3FDSTVuZVJGTmtCYVM3bU9JMWJmazRELXJ3Mkl2Q1FaLW1IZjdxUHZhUmtMb2Q1bGVKSmJGWmluclhMdm5PV2xOeFVwc0RuMG1KQ28?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Scotsman – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0h2b2lKVUpudS0ybVo4UGI3Wlk4bzNtejZvR0FidE8yZGJGZGxVd1haQS1XM3ZmeEZDSXUtUkJ2R3FDLWtscVhlRE90MGZ1LTdSUFY0clJwRkd2VVZoQU1qTzM1TGFjWG84SWNTV0x2aVNSYkFybGRmdTlqd0dQUFg3WnIwdmt6Q1NIVEtCdHZRRWt1eU5vcjQ0ZXdURFZMT2VSSTJJemRRckNDejhOeQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "National Security News – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOElfc3dqajlVcmRZaTdLM00tenBMUmUyWi1JYzdrelVfeTBlWWNoRVdQbWR3RnhNNHV4blBhWUxSdnEzcXNuSi1ZYllaZldQd19xZ2t4QzBwU0ZJaWM5NVNKNlJGNVpiMFNoSExLZnIyb3FDNk9kbGtKc1hvUDVjZUd6OHJlbkw2SDdlenBFQWFJZ3JpWF80SV9SZFhOR3NPM3pjM1VfQ0VCTDRRclRwUGRUcjNDdw?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 15 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+          "type": "press"
+        },
+        {
+          "title": "The Guardian – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ2FfTWFCanVTTlVlR2hUT3lJRm1GU1RIeGJ5dlJzOEhTcHFQWTNueF80cmd6MThjTEt5blpNQWZpVzFJRWk2VTV0YjdKMmJFOU12NGlBYzdZTko1cDFmMGx6dEVCbVFha1BQWUtDRHA1UmF4alc1UDVwN05JWENZOXhOWS1CMnpBeVY3eFRaUW55ejFZRVR5U28zUFNUbzVOWG1jYkd3OHItcXpIT05rZDJ6aFoxTjluS3Q1OU04Tk1zbkU5NTlSVWJpeThaX01oRWc?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "category": "supply-chain",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 14 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek – 15 December 2026",
+          "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits.",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "SecurityWeek – 14 December 2026",
+          "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+          "type": "press"
+        },
+        {
+          "title": "Anadolu Ajansı – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjNvRFgybkR3VDRhTV9BQkg2cE9mb1hrRzlUT3d1QnI5ZGNKT3loTVlkYm5SSVEzUWRJZXpmUlg0a0dzNlJ2eFllODVCeFpfSGQ3cEQ2OW9TbXNZU0hPOGNyNnFRMFEtVVJpeDctNE9YYjZuY1BtaG5xZWdacjl4U094azVEUlpKeXdqSHl6T1hFSDdfUnBKMUFrOFRWSUlKQTdWazJKUTBpZmpBR3Jtdg?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Major pension company hit by a cyber attack as customer data is stolen | The Independent - newspaper",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Major pension company hit by a cyber attack as customer data is stolen | The Independent - newspaper Magzter",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Magzter – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYUMwX01aVUhXNlJmVGczdjd0cVFRRkhIZDI4b0RyNUVoUmVyNGtFcGZOY0NiMG9UX1VnbjEtc1RFb0Z3Zm5iaHpReEthcUVrYTlhdHhOTEREMllPVk9sYjUzZlR1MGo5MWlnSExUeWFaOHJVU3AyaEVQMTN1STBQUW5aeXdqSFEzU0liR0taWkEtUmd2OVVob0JGQ3MzM19NZi1LYmNmZXZiRnd2WnM3R2sxdUtHUVNUdjRMX3g2dmE2ck41V1pV?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Independent – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUowVTVsUlhmWWdWWUtZaVpZek1UN29hdUtCdlY3MnpLTDRzQUF2dUtValRWYklsRFFRdzBndGpKLWFYOU1ZcHFrcDBQM09YRHFkWkFXY18zUjBlZzBWSWNyRzB2UUNiZDdRUmlscWlGdXZoUjZFOGdBNG5XdmM2eVQzYTJnNWVBZFBaVzdlNEY3MGVn?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Apollo's Athene reveals data breach as AI-fuelled hacks surge Reuters",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Reuters – 14 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeFhlUWxoTFlpUnFDaHBVT3Z5TkQ0QVEzOHZyX2o0bEJyZXpoQlJjYmQyME1ZVC0xWUFjX256XzlSOUNOTlRVb2RpeGd0bmxGOVFaSEg1UEtFN2ZDQjBFWkJMd0VQYVFkM3FzYUk5aF9Db0JWNHdGM0JxRGRlZFZHMkxoSkdLbEFUbkFnSDE3RVM2ckUzbmJhLUYzeWh5MWV4WDBGZjU0Yw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "StreetInsider – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnJreWpsT1JkTHJFbkQzLWNKS2VsNFFjUXo1VWJYQkxKcE03eTVSbTN0cWhUZlgzZ2dJSXZxYWRQeFZ3UllTaGdpeS1HLVphZlZxbnJ2b1F1X3RPSUQ5YV84NVhXaVI0TlNOVG5EQVRhVjc3YlNidHhlUFFVdkVSMW5WSUVtYWl0MDdTRGdrVDVmSTdyU19FMU5VWXJIYlFTaWc?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-14",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Record – 14 December 2026",
+          "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-15",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 15 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+          "type": "press"
+        },
+        {
+          "title": "RetailDetail EU – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXJhZ1U5SnhMTjhqVHFsVW5iTXQ5b0h6V3VkR2RpRXZEQkZMT0JyTzlNSWo1V2N4ZTRTVzNPMkZoVU1QWm5abUNCSnhPVzVYUXpKYmFsMkw2S3Fsb1N0TkZaTS03V2JsMUtDYWJpRUdMVGU4S09DOW4tRlRIZWFJajdORjZJclJWRFhaWmk3NFFNWVdjMVhqR2tFenBtVUVjNHFQa3prYnZRZ3hCN1BBVXFQRFREWVRtU0lpeFhacDlTLVI0VUxjMnZMQQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Howl.Link – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5qR2VkcndrTVpNNWtrQm5KNGZHZ0p1Q2szZm5HX2tWMFJBQ1Q5TldDTEk0Ti1iQTB5eU80?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGNvbkR0Y1BxekFWQTNvanhCVE9obThhLVNDMlhVZThhTVdvcG80WWlyelFmUjBCdlNueVFQTW9wR3A5YzBLWDJlRndBd0hyZml6b0ZZOUlVSC1OUUQ0R0tRa3M2N01oSXdfbHg4Z1RKMUNQTndjaFFTLWxLVTUtcG5kcFdWNi04SVNfUW1XUE5oTlFUOVJnYXIzRGFmQ3ZFcjRYcmFQSWJFOHhZY2fSAbMBQVVfeXFMTzl0Zk1na25qY0d5QTd1OUF0TnVzdjhNMy16SVk2akVDaUFrSnNOTnhYNU1rYzZObE1nakpvblhndjFXSE0yV0NXSWNVYVlSWnVuQVRXZXMzUUNPdVB6Z08xSmNQVjF5Wi1ZZFV6SkZkUC1sSEJHbk5BN0dlSXJFdnVCWTBzaXVjSnAyNzRDWTFfbTNvZW1GOFZ0d2hud2JFSHdfeEtwaFg1aXpGYjBkX0Y5Zzg?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-15",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Now Sainsbury's customers become victims of cyber attack as hackers steal personal data",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Now Sainsbury's customers become victims of cyber attack as hackers steal personal data This is Money",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "This is Money – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0Z3THZ3Y0lhM1ItdzlXOTBHN3NUeG9veUdWbjJPTjBOWnJiZ0szSUd2c3hVZWlMSUJYczcwRHZ5VDVpTDNQYzE0emlBT25XYjBnVWM4ODV4ckRObXNuTDRUVHhneUEzNjk1dS1QREhweDk2bEhnZFNoSGV2ZldVMDZ6RVA4Q3Nmd1J2M1hlNG9naXFjYkJ6aGpLVWNPbDByWlduX3MwWFQ3RVpmNUN2ZDkxQzhVYXFDbGNITF92aHJLaVd6UExtS3dkbmFMZ0l0YmNMV2hn?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "City AM – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mQkJHSkI4TW8yUnZOY01zVGdfSnFCYnZBTWs2eWkzZmRYNS14REtTbmpEaExTeWYtUlBrOGJ2T2ZLWjd1UFYxVXpfRnRQMVRXQVFrNHNrb1dDSW1wWXZNNlJlM0ZjcHhaOUpuWi1sMHE2ZGJCM043SlVkQzZsZw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "AOL.co.uk – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWFWckRQa2FBUG13OFNlTThpcC1QY3pXRWJ3Q2x2RVlNSVlRakJ3YVRSMDF6OUljcFhHMkl5Q2Z0SG5MOHFPVXo3VnMzMFlfVWQ5N3NSR01PMUIwZ3h5djJOVW5qNEpoVnR6bkM4REk0OTA5SUVpQTZlWm5jSl9SR2ROLWhhWXNIa3c?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-15",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "News - Preparing for a future without ransomware payments",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "News - Preparing for a future without ransomware payments teiss",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "teiss – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkpzNHMyaDdUaHNoaFd1TldWd0ZyRjFjQ2dCZXE4UkVkby0zdDhiZnNLM19rOHhIS2FjSTNVeGd3NWtSd1prSmNxRmV1RHZCNzlWZG1RcWxGZHVHYTlNUkdJZzA1c0lJRXR4OTNScHZONzFOTmM1S3JidEczZWdDUGxWcUVPbURPMFE0NEln?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "teiss – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkJTZmxzZmZXR04wNnA1RXcwUmpuWXVLcGc5NUVzZnlrUFF5Y3JWNDdIVVN1MVB0dC1iQkZsM1BRVHZUN2R6dm9mc1VrWC1JV3pEdU5uaDJyLUJOcVhsbjZLNFBBMFNiTXd6QnVWbEIyWTk2ZjJzcXR4OTJwaVZRSlhwcEo2T0FTRFdOeVYwSzMzUmRyZnRDdEgwelctVW40WjVvcDlnOXNJQmc?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "teiss – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUh4RmlQckljZEZvaVk4cjZoMGUtTXpqQzQ5ZzU4eXJNN3kxZDV4THhNZl8xSy10aVh5YUtMZHNkMFFycHphLVZkaWYtN0s0QTl2MVhTQmE4Uk1uaVZ6UmtmV21WS3lEelFUeFAzTU91TnBsZE9BMFFKWE5tVTZUazZjbmw1b21ud3A1bHBUV3EyTHluSzB0OFBtaGVzUlc2UE5JSUJNQ1h0MFE1M1RSM1RKbkdGTHFmamc?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-15",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "University of Nottingham spent £550k after major cyber-attack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "University of Nottingham spent £550k after major cyber-attack BBC",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BBC – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrb3c0UUFXM01uOElza0doSmk2ajBMQmctSHFheTM0aURZenBPYWJXeTA0YnRpZWpWSEQ4LUFZMmZta2pCSVJFVmVyWGswRzM3S0pmZldnVmFfWDZJRGc?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "شبكة تواصل الإخبارية – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EZWg3SmR5WTBoYUlaOXdWUUVScnlQangtOTJCeUhQUi1KcWxIR1JkUXhma2JTTGEzZ1g4dWJmakw0c3E3bVhveVVyTmpSMjBCV0pj?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-15",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Experts call for increased investment in energy infrastructure defence after Russian cyber attack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Experts call for increased investment in energy infrastructure defence after Russian cyber attack Aberdeen & Grampian Chamber of Commerce",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Aberdeen & Grampian Chamber of Commerce – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjMxQ1RGWW5xY1ZTak1oOGFzak51UXdGZGwzZTRhMGxFdW1ZS0FuNVZUZS1aa2E1SkZfVVY0b0Q1N0s3bDdzeTFocjhlMjFsclVPSE9ISDAzWlhrTFh5dEVuaVAwakh6dFllY25LaVhTcVhVX1VSV2UyaHRYVl9pdVo2aC1vZWswVnF0aHVwUHdmcFB1dHFzZENydVR6MHVUUHEzUlB1UnZXcEVjV0N4aUprdTZpR2w1WGNweDJZemQyZTQ3b3dEaUluM185QQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Trending Now Infrastructure – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPd0RWLTBoY0h4a0FZN3FOaWM5VFJzZEF4NkFKWHYxanJ0WU1UanFZdjN2LUdIQ0pyd21VWHdjaERfVGcwVEF2WXZ6VHUtWXA4OGxmcU5JV01SWnRaLUNjYXl3VFRnZVBtMldGOElDRmp6WVREQlMyVElWWDlUUFNGQkxpN0hyZVVuQWlMWWM0aGtUOGlYQUVsakdrMHZYMjNWYTRTVXZKOERSMjcyRVNObEpUcUFLbGhoMkdfRmZyc1dEZGN5Z094V3VOSkZnMDJ2SEFOdnpxckdJWG5HdjY3S2VjN283M0xkX2drb1dJaG1nMG9LOUh5SUZtWGY3dnBFSjM2RF90dFNTS1J1Uk8xUWtod3pDdTdhSFJGQzRNZVlFQjVVcVRpX1pkQXJJMGd3RlROM2RaNEJxY0VWQl9ieUwxY1lJb2N5MjltUHJkUVVhOURQY1BjMA?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-15",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Kirkland reports data breach amid surge in cyber attacks on law firms",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Kirkland reports data breach amid surge in cyber attacks on law firms The Lawyer",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Lawyer – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53MXFWZEFJQ01mY3FtRGxJNlNqWEhpNTNsM01CZERqb1A5aTZUYWpKQTUzMzhtdVZCbGJTdjh1ZVBoVUJBMzJHZ0RWaWFvelkxWkdPSkxyM1daMWNvaDRKWm93?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "ETLegalWorld – 15 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNlBTQ2hadDZRTVpMbWRBUF9YaV93VnA5OF9GSWp2QTNiQ29xaExqcUJEOTlpTnM5NVktOHdtaGpQVWNPOTZFWlY4OEhhMXNiOTFfUm9wVnpiUXBCbGVfXzh1am12Qm51Zk9GRGUxY2pIZ0hBZWx0dGd0Z19IWURIRDRQRzNRWTVtRk9pTmNHVFlhWnhQUENUMWNsR1IyY3dCc1hrQTRGUmFQOXRPemx6YXVOYUplczB5TXJram0tRnZBaHNSNlNEZmctbFlFcmxpS0pDUHBZeUF1cjNsV1A0WGt4Zk1lUEo0azBjZGhHLU5hWkRk0gH6AUFVX3lxTE55U1ZqeS1pb0V0TE0zLVhqRmFocFQ3S3p6clhwY2NmN0hmeTVmdzZOalMyWlp4OVE2RXBxMEtIdGdnZDVDVWJtdWV1Tzg1azlKNTlqdHFZOXpfd0ZOZFgzRG16R0JTcWh4STRVQlppT1gtV0FOYlUxQzhVTV9WSG1sbGRMbEFJMDFScFl1NGNxM2p2eFd6aE9OYlpQbEl0QkNGd3FqZ19rLXBEME81c3k4S2R5TzFkMWRsX2VZa01sa3k3T1RISmZfclM3S2M0SnFwVHpPeVY1MUk1ZU42WVVheFhFNTd0SVRSMVZZd1J4a3Z0SHlsYWUyS3c?oc=5",
+          "type": "press"
+        }
+      ]
     }
   ]
 }
