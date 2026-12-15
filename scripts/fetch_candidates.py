@@ -257,7 +257,7 @@ def dedupe(candidates, calendar, today):
     fresh = []
     for c in candidates:
         url = norm_url(c["references"][0]["url"])
-        title = c["title"].lower()
+        title = c["title"].lower().replace("’", "'")  # curly apostrophes vs company names
         if (url in known_urls or c.get("cve") in known_cves
                 or any(re.search(rf"\b{re.escape(n)}\b", title) for n in companies)):
             continue

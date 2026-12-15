@@ -601,6 +601,30 @@
       "added": "2026-12-15"
     },
     {
+      "date": "2026-12-11",
+      "added": "2026-12-15",
+      "company": "B&Q, Wickes and Travis Perkins",
+      "headline": "DIY-ing in production",
+      "title": "B&Q, Wickes and Travis Perkins websites offline",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Some assembly required. Instructions not included.",
+      "details": "The shopping websites of B&Q, Wickes and Travis Perkins all went offline on 11 December. Travis Perkins said it had been alerted to a cyber security incident on its systems the day before. Whether the outages share a cause has not been established.",
+      "impact": "Online shopping offline across three UK DIY and building supplies brands. A group's claim to have taken staff records and search data is unverified.",
+      "mitigations": [
+        "Plan for selling in store when online systems are down.",
+        "Isolate e-commerce from internal systems.",
+        "Treat extortion claims as unverified until confirmed."
+      ],
+      "references": [
+        {
+          "title": "TechRadar",
+          "url": "https://techradar.com/pro/security/uk-diy-giants-b-and-q-wickes-and-travis-perkins-hit-by-suspected-ransomware-attack",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -1008,6 +1032,145 @@
         {
           "title": "BleepingComputer – 15 December 2026",
           "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "MetLife",
+      "headline": "MetLife, MetBreach",
+      "title": "MetLife Group Benefits portals data exposure",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Benefits include: unexpected data sharing.",
+      "details": "MetLife disclosed in an SEC filing that a security event detected on 18 November affected its US Group Benefits portals, and that certain data within the portals was exposed. It took some systems offline for less than a day, brought in forensic experts and notified law enforcement.",
+      "impact": "Data in US Group Benefits portals exposed. Number affected not disclosed; no known misuse.",
+      "mitigations": [
+        "Monitor customer portals for abnormal access.",
+        "Rehearse taking portals offline quickly.",
+        "Notify affected customers promptly."
+      ],
+      "references": [
+        {
+          "title": "MetLife Form 8-K – 15 December 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Trend Micro",
+      "headline": "Trend Micro, trending breach",
+      "title": "Trend Micro data breach via NemesIIS",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Even the security vendor needed a security vendor.",
+      "details": "Trend Micro disclosed a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer data.",
+      "impact": "Customer data stolen. Number affected not disclosed.",
+      "mitigations": [
+        "Apply the NemesIIS fixes on every IIS server.",
+        "Hunt for webshells on internet-facing servers.",
+        "Assume exposure if patching lagged active exploitation."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 15 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "IRGC cyber unit (EU sanctions)",
+      "headline": "Cold storage, colder sanctions",
+      "title": "EU sanctions Iranian hackers over supermarket refrigerator attacks",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "Someone left the fridge door open. Deliberately.",
+      "details": "The EU sanctioned three individuals and a cyber unit within Iran's Islamic Revolutionary Guard Corps over cyberattacks carried out on EU territory, including attacks on supermarket refrigeration systems.",
+      "impact": "Asset freezes and travel bans on those sanctioned.",
+      "mitigations": [
+        "Take building and refrigeration controls off the internet.",
+        "Change default passwords on OT devices.",
+        "Monitor OT systems for remote changes."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek – 15 December 2026",
+          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Boots Online Doctor",
+      "headline": "Online Doctor, offline data",
+      "title": "Boots Online Doctor data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Side effects may include unauthorised access.",
+      "details": "Boots Online Doctor said it immediately contained a cyberattack that led to unauthorised access to some customer information, affecting a small proportion of its customers.",
+      "impact": "Reported to include consultation history, home addresses, security question answers and Advantage Card numbers.",
+      "mitigations": [
+        "Don't reuse security answers elsewhere.",
+        "Protect health data with extra access controls.",
+        "Watch for phishing that uses consultation details."
+      ],
+      "references": [
+        {
+          "title": "Pharmacy Magazine – 15 December 2026",
+          "url": "https://www.pharmacymagazine.co.uk/news/boots-online-doctor-insists-it-immediately-contained-cyberattack-after-data-breach-fears",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Brown Thomas Arnotts (Yotpo)",
+      "headline": "Five stars for the attackers",
+      "title": "Brown Thomas Arnotts breach via reviews provider Yotpo",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Would breach again. ★★★★★",
+      "details": "Irish department stores Brown Thomas and Arnotts reported a data breach at Yotpo, the third-party provider hosting customer ratings and reviews on their sites. The incident was reported to the Data Protection Commission.",
+      "impact": "Names, email addresses and order details may have been taken. No payment details, passwords, addresses or phone numbers.",
+      "mitigations": [
+        "Limit the customer data shared with review providers.",
+        "Include breach notification terms in vendor contracts.",
+        "Warn customers about order-themed phishing."
+      ],
+      "references": [
+        {
+          "title": "Irish Examiner – 15 December 2026",
+          "url": "https://irishexaminer.com/business/companies/arid-41950855.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Vite",
+      "headline": "Dev server, served",
+      "title": "Vite dev server vulnerability exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-140097",
+      "teaser": "It works on my machine. And now on theirs.",
+      "details": "Attackers are scanning for publicly accessible Vite development servers and exploiting CVE-2026-140097 to deploy implants and steal AI and cloud credentials.",
+      "impact": "Backdoors planted and AI and cloud credentials stolen from exposed dev servers.",
+      "mitigations": [
+        "Never expose dev servers to the internet.",
+        "Update Vite to a fixed version.",
+        "Rotate credentials on any exposed host."
+      ],
+      "references": [
+        {
+          "title": "Help Net Security – 15 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
           "type": "press"
         }
       ]
