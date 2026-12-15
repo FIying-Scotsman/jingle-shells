@@ -62,7 +62,7 @@ SUMMARY_REFS = 3
 GENERIC_NAMES = set("""
     british britain government police international national european europe global world
     russia russian china chinese iran north korea microsoft google apple amazon state states
-    federal minister leader new major
+    federal minister leader new major cve breaking exploited
     """.split())
 
 
@@ -221,17 +221,25 @@ def from_hibp(url, since):
 
 # ---------- pipeline ----------
 
+# dropped from company names so headlines still match ("Akira ransomware gang" → "akira")
+COMPANY_FILLER = set("""
+ransomware gang group inc ltd plc llp the us uk eu federal agencies administration
+government sector energy cyber unit sanctions wordpress
+""".split())
+
+
 def recent_companies(calendar, today):
-    """Lower-case company names (parentheticals dropped) from the last FOLLOW_UP_DAYS."""
+    """Lower-case company names from the last FOLLOW_UP_DAYS (by date or late addition)."""
     names = set()
     for i in calendar:
-        if i.get("draft") or (today - date.fromisoformat(i["date"])).days > FOLLOW_UP_DAYS:
+        latest = max(i["date"], i.get("added", i["date"]))
+        if i.get("draft") or (today - date.fromisoformat(latest)).days > FOLLOW_UP_DAYS:
             continue
-        # "RadNet / DeepHealth", "Ryanair (APEXX)" → each part
-        for part in re.split(r"[/()]", i["company"]):
+        # "RadNet / DeepHealth", "Ryanair (APEXX)", "B&Q, Wickes and Travis Perkins" → each part
+        for part in re.split(r"[/(),]| and ", i["company"]):
             name = part.strip().lower()
-            if len(name) >= 3:
-                names.add(name)
+            core = " ".join(w for w in name.split() if w not in COMPANY_FILLER)
+            names |= {n for n in (name, core) if len(n) >= 4 or (n and len(n) == len(name) >= 3)}
     return names
 
 
@@ -243,9 +251,15 @@ def days_apart(a, b):
     return abs((date.fromisoformat(a["date"]) - date.fromisoformat(b["date"])).days)
 
 
+def is_social(c):
+    return all(r["title"].startswith(SOCIAL) for r in c["references"])
+
+
 def same_story(a, b):
     shared = words(a["title"]) & words(b["title"])
     shared_names = names(a["title"]) & names(b["title"])
+    if is_social(a) or is_social(b):  # posts are noisy: need a shared name and wording
+        return len(shared) >= 2 and bool(shared_names)
     return len(shared) >= 2 or bool(shared_names)
 
 
@@ -276,7 +290,7 @@ def dedupe(candidates, calendar, today):
             kept.append(c)
 
     # drop claims and posts nothing in the news backs up
-    kept = [c for c in kept if not all(r["title"].startswith(SOCIAL) for r in c["references"])]
+    kept = [c for c in kept if not is_social(c)]
     kept.sort(key=lambda c: len(c["references"]), reverse=True)  # most-covered first
     for c in kept:
         c["references"] = sorted(c["references"], key=lambda r: "news.google.com" in r["url"])[:MAX_REFS]
