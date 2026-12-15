@@ -20,25 +20,28 @@ const pendingDoor = day =>
     num(day), icon("radar-2", "door__glyph"), note("Awaiting intel_"));
 
 // Opened ticket; first incident is the cover
-function ticketDoor(day, incidents, onOpen) {
+function ticketDoor(day, incidents, isUpdate, onOpen) {
   const [cover] = incidents;
+  const updated = incidents.some(isUpdate);
   return el("button", {
       type: "button",
       class: "door door--ticket",
       title: cover.headline,
-      "aria-label": `Day ${day}: ${incidents.map(i => i.company).join(", ")}`,
+      "aria-label": `Day ${day}${updated ? " (updated)" : ""}: ${incidents.map(i => i.company).join(", ")}`,
       onclick: () => onOpen(day),
     },
     el("span", { class: "ticket__top" },
       num(day),
       incidents.length > 1 && el("span", { class: "ticket__count", text: `×${incidents.length}` }),
       icon(category(cover.category).icon, "door__glyph")),
-    el("span", { class: "ticket__status", text: STATUSES[statusKey(cover.status)] }),
+    el("span", { class: "ticket__status" },
+      STATUSES[statusKey(cover.status)],
+      updated && el("span", { class: "ticket__updated", text: "updated" })),
     el("span", { class: "ticket__headline", text: cover.headline ?? cover.title }),
     el("span", { class: "ticket__company", text: cover.company }));
 }
 
-// cal: { byDay, current, daysUntil(day) }
+// cal: { byDay, current, daysUntil(day), isUpdate(incident) }
 export function renderGrid(grid, cal, onOpen) {
   const doors = Array.from({ length: DOORS }, (_, i) => {
     const day = i + 1;
@@ -46,7 +49,7 @@ export function renderGrid(grid, cal, onOpen) {
     let door;
 
     if (day > cal.current) door = lockedDoor(day, cal.daysUntil(day));
-    else if (incidents.length) door = ticketDoor(day, incidents, onOpen);
+    else if (incidents.length) door = ticketDoor(day, incidents, cal.isUpdate, onOpen);
     else door = day === cal.current ? pendingDoor(day) : quietDoor(day);
 
     if (day === cal.current) door.classList.add("door--today");

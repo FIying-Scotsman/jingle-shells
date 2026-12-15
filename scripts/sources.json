@@ -1,12 +1,43 @@
 {
   "feeds": [
-    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
-    { "name": "The Record", "url": "https://therecord.media/feed" },
-    { "name": "SecurityWeek", "url": "https://www.securityweek.com/feed/" },
-    { "name": "Help Net Security", "url": "https://www.helpnetsecurity.com/feed/" },
-    { "name": "Dark Reading", "url": "https://www.darkreading.com/rss.xml" },
-    { "name": "Google News", "url": "https://news.google.com/rss/search?q=%22cyber+attack%22+OR+%22data+breach%22+OR+%22cyber+incident%22+OR+ransomware+when:1d&hl=en-GB&gl=GB&ceid=GB:en" }
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "name": "The Record",
+      "url": "https://therecord.media/feed"
+    },
+    {
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/"
+    },
+    {
+      "name": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed/"
+    },
+    {
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml"
+    },
+    {
+      "name": "Google News",
+      "url": "https://news.google.com/rss/search?q=%22cyber+attack%22+OR+%22data+breach%22+OR+%22cyber+incident%22+OR+ransomware+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+    },
+    {
+      "name": "SOCRadar",
+      "url": "https://socradar.io/feed/"
+    },
+    {
+      "name": "Mastodon #databreach",
+      "url": "https://mastodon.social/tags/databreach.rss"
+    },
+    {
+      "name": "Mastodon #ransomware",
+      "url": "https://mastodon.social/tags/ransomware.rss"
+    }
   ],
   "kev": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "hibp": "https://haveibeenpwned.com/api/v3/breaches"
+  "hibp": "https://haveibeenpwned.com/api/v3/breaches",
+  "ransomware_live": "https://www.ransomware.live/rss.xml"
 }

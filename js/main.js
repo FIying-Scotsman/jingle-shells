@@ -1,10 +1,10 @@
-import { DATA_URL, DOORS } from "./config.js";
+import { DATA_URL, DOORS, UPDATED_DAYS } from "./config.js";
 import { el, pad2 } from "./dom.js";
 import { loadCalendar } from "./data.js";
 import { renderGrid, renderLegend } from "./calendar.js";
 import { createModal } from "./modal.js";
 import { stringLights } from "./lights.js";
-import { getToday, currentDay, daysBetween, msUntilMidnight, hms } from "./clock.js";
+import { getToday, currentDay, daysBetween, parseDate, msUntilMidnight, hms } from "./clock.js";
 
 const $ = sel => document.querySelector(sel);
 const grid = $("#grid");
@@ -32,7 +32,10 @@ try {
   const { year, byDay } = await loadCalendar(DATA_URL);
   const today = getToday();
   const current = currentDay(year, today);
-  const modal = createModal($("#incident"), year);
+  // added after its door opened, and recently
+  const isUpdate = inc => !!inc.added && inc.added > inc.date
+    && daysBetween(parseDate(inc.added), today) < UPDATED_DAYS;
+  const modal = createModal($("#incident"), year, isUpdate);
 
   const open = day => {
     if (day <= current && byDay.has(day)) modal.open(day, byDay.get(day));
@@ -43,6 +46,7 @@ try {
     byDay,
     current,
     daysUntil: day => daysBetween(today, new Date(year, 11, day)),
+    isUpdate,
   }, open);
   renderStats(byDay, current);
   startCountdown($("#stat-next"), current);

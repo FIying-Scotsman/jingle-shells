@@ -270,6 +270,22 @@ h1 {
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+.ticket__updated {
+  margin-left: 0.4em;
+  padding: 0 0.3em;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  animation: blink 2.4s steps(1) infinite;
+}
+.tab__new {
+  margin-left: 0.4em;
+  color: var(--gold);
+  font-size: 0.65em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.footer__repo { color: var(--dim); font-size: 1.1rem; text-decoration: none; vertical-align: middle; }
+.footer__repo:hover, .footer__repo:focus-visible { color: var(--gold); }
 .ticket__headline {
   display: -webkit-box;
   -webkit-box-orient: vertical;

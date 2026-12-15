@@ -23,6 +23,12 @@ export function currentDay(year, today) {
 
 export const daysBetween = (from, to) => Math.round((to - from) / DAY_MS);
 
+// "YYYY-MM-DD" → local midnight
+export function parseDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
 export function msUntilMidnight(now = new Date()) {
   const midnight = new Date(now);
   midnight.setHours(24, 0, 0, 0);

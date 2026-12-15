@@ -1,5 +1,6 @@
 export const DATA_URL = "data/calendar.json";
 export const DOORS = 24;
+export const UPDATED_DAYS = 2; // "updated" badge lifetime: today + yesterday
 
 // category key → glyph + label
 export const CATEGORIES = {

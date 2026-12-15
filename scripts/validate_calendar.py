@@ -35,6 +35,9 @@ def check(incident, year):
         errors.append(f"unknown category {incident.get('category')!r}")
     if incident.get("status") not in STATUSES:
         errors.append(f"unknown status {incident.get('status')!r}")
+    added = str(incident.get("added", incident["date"]))
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", added) or added < str(incident["date"]):
+        errors.append(f"bad added {added!r}: YYYY-MM-DD, on or after date")
     if "cve" in incident and not CVE_RE.match(str(incident["cve"])):
         errors.append(f"bad cve {incident['cve']!r}")
 

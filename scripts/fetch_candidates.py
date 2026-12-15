@@ -152,7 +152,7 @@ def from_feed(name, url, since):
     out = []
     for title, link, summary, published, outlet in items:
         when = parse_date(published)
-        title = clean(title)
+        title = clean(title) or clean(summary, 140)  # Mastodon posts have no title
         if not (title and link and when) or when < since:
             continue
         if name == "Google News":  # "Headline - Outlet"
@@ -162,6 +162,26 @@ def from_feed(name, url, since):
         day = when.astimezone(TZ).date()
         out.append(draft(day, title, clean(summary, 400),
                          f"{outlet} – {day:%-d %B %Y}", link.strip()))
+    return out
+
+
+CLAIM_RE = re.compile(r"(.+?) has just published a new victim\s*:\s*(.+)$")
+SOCIAL = ("ransomware.live", "Mastodon")  # ref title prefixes: corroborate only, never a candidate alone
+
+
+# leak-site claims: kept only to corroborate a news candidate (see dedupe)
+def from_ransomware_live(url, since):
+    out = []
+    for it in ET.fromstring(fetch(url)).iter("item"):
+        when = parse_date(it.findtext("pubDate"))
+        m = CLAIM_RE.search(clean(it.findtext("title")))
+        if not (m and when) or when < since:
+            continue
+        gang, victim = m.group(1).split()[-1], m.group(2).strip()
+        day = when.astimezone(TZ).date()
+        out.append(draft(day, f"{victim} claimed by {gang} ransomware", clean(it.findtext("description"), 400),
+                         f"ransomware.live – claimed by {gang}, {day:%-d %B %Y}", it.findtext("link").strip(),
+                         ref_type="article", category="ransomware", status="claimed", company=victim))
     return out
 
 
@@ -246,13 +266,16 @@ def dedupe(candidates, calendar, today):
     # same story from several outlets → one candidate, extra references
     kept = []
     for c in fresh:
-        twin = next((k for k in kept if days_apart(k, c) <= 1 and same_story(k, c)), None)
+        twin = next((k for k in kept if days_apart(k, c) <= 1 and same_story(k, c)
+                     and (c["status"] != "claimed" or c["company"].lower() in k["title"].lower())), None)
         if twin:
             twin["references"].append(c["references"][0])
             twin["date"] = min(twin["date"], c["date"])  # first report wins
         else:
             kept.append(c)
 
+    # drop claims and posts nothing in the news backs up
+    kept = [c for c in kept if not all(r["title"].startswith(SOCIAL) for r in c["references"])]
     kept.sort(key=lambda c: len(c["references"]), reverse=True)  # most-covered first
     for c in kept:
         c["references"] = sorted(c["references"], key=lambda r: "news.google.com" in r["url"])[:MAX_REFS]
@@ -294,7 +317,8 @@ def main():
     since = datetime.now(timezone.utc) - timedelta(hours=args.since_hours)
     jobs = [(f["name"], lambda f=f: from_feed(f["name"], f["url"], since)) for f in src["feeds"]]
     jobs += [("CISA KEV", lambda: from_kev(src["kev"], since)),
-             ("HIBP", lambda: from_hibp(src["hibp"], since))]
+             ("HIBP", lambda: from_hibp(src["hibp"], since)),
+             ("ransomware.live", lambda: from_ransomware_live(src["ransomware_live"], since))]  # last: news stays the base when merged
 
     found = []
     for name, job in jobs:
@@ -315,6 +339,8 @@ def main():
     if not candidates:
         return 0
 
+    for c in candidates:
+        c["added"] = today.isoformat()  # drives the "updated" badge
     cal["incidents"] = sorted(cal["incidents"] + candidates, key=lambda i: i["date"])
     CALENDAR.write_text(json.dumps(cal, indent=2, ensure_ascii=False) + "\n")
     if args.summary:

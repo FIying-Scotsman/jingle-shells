@@ -61,7 +61,7 @@ function incidentView(incident) {
 }
 
 // <dialog> wrapper: tabs per incident, #day-NN deep link
-export function createModal(dialog, year) {
+export function createModal(dialog, year, isUpdate = () => false) {
   const part = name => dialog.querySelector(`[data-part="${name}"]`);
   const bar = part("id");
   const tabs = part("tabs");
@@ -98,7 +98,8 @@ export function createModal(dialog, year) {
       tabs.replaceChildren(...(list.length > 1
         ? list.map((inc, i) => el("button", {
             type: "button", role: "tab", class: "tab", onclick: () => select(i),
-          }, icon(category(inc.category).icon), inc.company))
+          }, icon(category(inc.category).icon), inc.company,
+            isUpdate(inc) && el("span", { class: "tab__new", text: "new" })))
         : []));
       select(0);
       if (!dialog.open) dialog.showModal();
