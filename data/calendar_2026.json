@@ -1272,17 +1272,22 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-15",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "added": "2026-12-16",
+      "company": "ONLYOFFICE",
+      "headline": "ONLYOFFICE, many attackers",
+      "title": "OnlyOffice flaw exploited as zero-day",
       "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "cve": "CVE-2026-142119",
+      "teaser": "Collaborative editing, now with uninvited collaborators.",
+      "details": "CISA urged immediate patching of a critical OnlyOffice vulnerability exploited as a zero-day. It lets remote, unauthenticated attackers run arbitrary commands.",
+      "impact": "Remote command execution on exposed OnlyOffice servers.",
+      "mitigations": [
+        "Patch OnlyOffice now.",
+        "Keep document servers off the open internet.",
+        "Check for unexpected processes and new accounts."
+      ],
       "references": [
         {
           "title": "SecurityWeek – 16 December 2026",
@@ -1293,14 +1298,8 @@
           "title": "NVD – CVE-2026-142119",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
           "type": "primary"
-        },
-        {
-          "title": "BleepingComputer – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZTF0SlhJTGNJOUFXVXlzRDhqREhEWEExRVhwUjZFQm1GbXQ4NjBsS1BJS19PczY4bDZKaEpSRUUwNWQtYUFnN2ZYNU40eDRLdkFQSjRqUEtLblo4cnNHbGhGNmZqQy1uMi0xTl9rQkU4OWZ6eTg3Z0dHdkRIeWlpT2RHcWRiQktZY1hVUndTWWZqSTNUOUtVSlFIVC1IeF9EcnRlQUdjWmUzXzlzd0xkeUFn0gG3AUFVX3lxTE9PeUlSbnMwR2FFRGl4TDlJcEVhSnVJZ0xIZ01Sb0JzLUx5OVBNTjU1SkVTMXJvXzdvMXN3a1d2V0xXRDVfWkc3MHQ5WHdwODVuUGhEMmtzLUszYUZOT1FqbHhvaFdBUmFXSndIcE1TbDUwMmQ1QncyTGRuR3NlR2doSTdWMUtodUxod1EwczdKOG4yc1dIaFlaek5hejB5cmVydHkwd191eFk5bXVQMzB3U0hRMXR1UQ?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-16"
+      ]
     },
     {
       "date": "2026-12-16",
@@ -1400,389 +1399,107 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 16 December 2026",
-          "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-          "type": "press"
-        },
-        {
-          "title": "The National Scot – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdktVQnM5QXVCZ0UwNThmNWJfbHZHM0RDaTEyS3JtYk94NXdDRnNkUS1haXRwMmlPWERpeU9lVHpZMXZfc3NtUHNxSFU2Z2R2V1NtbkRMbjhxMVI5cVhwSzVUNlNOZUVEblZVM2JNcU80ZWpYeUJ1dXF2Q29OYmY3WVJjaEJJOUhxYVlZNWJoMDFmeU0?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "STV News – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3E1RUFaVG5JcHBjR2J0MDdkMDNhMmdDYTZwLWVpaGNKNTg3ekRxU3BmUUNleDFZMExQb1I5a2UyOC1IMUdmV29mS2t1andzVnRHa0JKRHlfRkZrbFI1VWZJWDZFbzk5MEk2VUtUMmZqZzFRUnpLOU5Ka1B4bnBncTVzMERlRm5wSlo4WFUwbnJoLW1GRDAxS1Bwaw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BBC – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55dE9QVjRZZm9fbGxEUDFkY3AtRVFSck45TVFIRUJKdEJfYWdOT0hTMEVFWnB0SW90TVRxVnUyQTU1Vi1LdzJULVotcHV3YWh5TFRvU0p3T2ZPclE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Independent – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHBmSFZZOFZTdnlQZGlnLUNXeUtnUTJWbVhFVC0tYUo0cHpxMWNaWGlUbTMwSDRiRlR2dWdTUVVQMHV0UHVHU1VPVUZ4c3lPWGU5amQzOU5HSmdoRFlBdHZKN0k2WUhSTUpsLWJxckU2eFVmUGF2dml0RlgxNWxFcmp3WHRsdW16NGxvb2hTY0tURnZDYmpjU3NTeHlNMzBp?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Liverpool fans and Wimbledon shop customers warned about major data breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Liverpool fans and Wimbledon shop customers warned about major data breach The Independent",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Independent – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYVRDTUwxdmNsX2RwVTlpQmd0NVhsUHRxNmg5OWJhT1JWRnVOb0hjdEJXb2J6akZvakJ5MTdNazJ6ZU5JNWloRnB6eFR4MUtINEZuS1lmck8zc1h4STF1NkFrODRYUHlkWVEzek01WG0tdGRyN2ZyNWhjUW1leUpWakZqVzV5M1ROZmctWGE4dUQwa1pTc3pmeE1aWVRybVY2aFpDZ3h6VQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BBC – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VVkc4a3JNNF9GMU1mdWJ2YnJsRDdwTGxXMjhSeEczaFk5akZXOWVVVjVoWGpIQWNOUW92cTN5RnlfUTNQNTY5WFd3RldVN3JZd0ZxYXZNbkx5REdmNnc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Howl.Link – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04QjFwQUUyTlVpVF9yWi1TOGhjMUVjdi0tdFRCWHdDZnJmREhWUDdNUmxlcE5fWjNkODJj?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Liverpool Echo – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUHRyR3RiV0JxZlplRUhabHhPMl9maFNzM1dkZzJRZDN3R1BlWnBRS3ZlZ2FJU0NkeHhKVl95N283UnZTTW4zOWZTcXlfUmc5dWpjRFcwWVh6cmtRamdUVHJBU1pWMlhIQ2xBZW9KVTVrQ2lDM0ljUV8tbk5NbUVTX1VjYUx6SncxdmxLckRPTmVpcnfSAZgBQVVfeXFMTXJTMkZzcUpzeld5SEpjZktJTUtZdUhaZFZyMFBIWUdEU3M3akw3dVhuRl80Y1ptTHJyczlOeHdJZzN3MDc5M19wNkN2SHNjYVRraHJSRW50X0pDcnFMYzU0NjlNa2s0cFRVMDFyRnRTdElIcWpTTDVKT1FjU0VSZmYxM2d0NnRBTkRxQm8zR21UUkxOSkhrV1I?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+      "company": "Fortinet FortiWeb",
+      "headline": "FortiWeb, ForTheirWeb",
+      "title": "FortiWeb authentication bypass exploited",
       "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point. A bypass of a prev…",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "cve": "CVE-2026-142383",
+      "teaser": "The web application firewall applied itself to the wrong side.",
+      "details": "Attackers are accessing Fortinet FortiWeb instances through a recently patched authentication bypass, stealing configurations and trying to reach internal applications behind them.",
+      "impact": "Configuration theft and attempted access to applications behind FortiWeb.",
+      "mitigations": [
+        "Update FortiWeb to a fixed release.",
+        "Rotate secrets stored in FortiWeb configs.",
+        "Review admin logins and config exports."
+      ],
       "references": [
         {
           "title": "Help Net Security – 16 December 2026",
           "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
           "type": "press"
-        },
-        {
-          "title": "Help Net Security – 16 December 2026",
-          "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
-          "type": "press"
-        },
-        {
-          "title": "SOCRadar – 16 December 2026",
-          "url": "https://socradar.io/blog/oracle24shell-cve-2026-127507/",
-          "type": "press"
         }
-      ],
-      "cve": "CVE-2026-142383",
-      "added": "2026-12-16"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Flurry of major stores become latest hit by cyber attack in run-up to Christmas",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Flurry of major stores become latest hit by cyber attack in run-up to Christmas EDP24",
-      "impact": "TODO",
-      "mitigations": [],
+      "company": "Yotpo (Liverpool FC, Wimbledon, Scamp & Dude, Meshki)",
+      "headline": "Yotpo-ver the place",
+      "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Rate your experience: one star.",
+      "details": "Liverpool FC, the Wimbledon online shop, Scamp & Dude and Meshki warned customers after a breach at Yotpo, the e-commerce platform that handles their product reviews. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "impact": "Liverpool: names, phone numbers, addresses and purchase details. No passwords or payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Share only what review platforms need.",
+        "Map which suppliers hold customer data.",
+        "Warn customers about review-themed phishing."
+      ],
       "references": [
         {
-          "title": "EDP24 – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdEpFU3lKWGZaeHdId2E5aGtrT0M5cDJEQW52VzM0VU1LcmxUUUlfX3BoR1VwNllWazhlMjZ3Y0VwTTNWN0RqUDdzN3d3am1XRnE5TFh1cmdrTGJWRUwwY1pSN3VtcVhMZjdiZllQdllrUUtpN2FkaDl6YlB5NFFEQTBQX2tNSDV0WC1OUQ?oc=5",
+          "title": "Yahoo Sports – Liverpool FC warning",
+          "url": "https://sports.yahoo.com/sports-business/articles/liverpool-fc-issues-warning-fans-164023723.html",
           "type": "press"
         },
         {
-          "title": "Kent Online – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXdsVmlXLXlnTHgwdThpOVhaOE1nTFcxSnVfX20tNmJiNFdyeUNkSEU5UmE4WXM3d0ZRYVQzSkJsdDhKMW1GQVR2azd3UGdRbFVQTmFvSmxveDNmMUdiYVljOWZGSVEzRG81cUNKMWtkZXp0M3dJRkdlcWs0V0FUNkpHZW95OURaUm8tMG9wQy05c3lPTjJBOFBSZGhRT1N0ZjIwTHRablVEX0VsNVFfQg?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "TheBusinessDesk.com – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERhNy1VN2NQUlpVa1FzcHpmYUE4UWlBUHFJV2wxaHlndnc2RV9zaFBVbzJ0Q0tRcmJiMEtPU3dhSGpzaHhwazJHVFRRM1BQTmRxU0tUZEZOTkFvX2swVG1LOElRTk94ZU9fcDlzRGQwUmRpUmtFLXNCcEZwbmVKMmt2LTZ0RmR2cXJRTDg1NVdTVXRQSkdoQWJmRGhPTWQzQ1N1OFZ3YTh1WFlwcmthcjNhaU5jTS1ZbTFlMFdvQzUtUkZXbXhtUXNqRG80aWRZbG1lVl9FbVBJLWs?oc=5",
+          "title": "Drapers – Scamp & Dude and Meshki",
+          "url": "https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit",
           "type": "press"
         }
-      ],
-      "added": "2026-12-16"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "AI cyber attack could stop people withdrawing cash, Andy Burnham warns",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "AI cyber attack could stop people withdrawing cash, Andy Burnham warns The National Scot",
-      "impact": "TODO",
-      "mitigations": [],
+      "company": "VodafoneZiggo (FrontWave)",
+      "headline": "Vouchers redeemed. By hackers.",
+      "title": "VodafoneZiggo data breach via voucher partner",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Free gift with every breach.",
+      "details": "Dutch telecom operator VodafoneZiggo reported a breach at FrontWave, its voucher partner, exposing data on about 148,000 customers and employees. It suspended voucher redemptions through the partner and reported the breach to the Dutch data protection authority.",
+      "impact": "Names, email addresses and phone numbers of about 148,000 people. Passwords, bank and address details not affected.",
+      "mitigations": [
+        "Limit data shared with promotions partners.",
+        "Suspend partner integrations quickly after a breach.",
+        "Warn customers about voucher scams."
+      ],
       "references": [
         {
-          "title": "The National Scot – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOVloYm9wTFpQazRsU2F5WmhsUHhsNF9kb05La0VPME54Z2tybW1MMEtaWTVISFE4MUVRRVNhaEsyZjZ3bGlWNFQ1bGtxUGR6Rk1QX0tLazBzRlpmdEVHb0x5MHkxZW9SakhoS09sQnc5RjV3eVdHal9zYmZ3V3F0cjFPMEZzNzNlZVhWMzh3ZUc0NU5tRGliWjV5SUE?oc=5",
+          "title": "NOS – 16 December 2026",
+          "url": "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval",
           "type": "press"
         },
         {
-          "title": "The Independent – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05WanVxR1lXekx5TDhwMEpPZ1dwSmJmdUJJTWNRSEdXWjM0VGRDaC1pWllMR2pyRWJFeHVCZ01PNDNxNTFQSDY5Ujk5UnBnVFAxZWstcl9PWnZOa1NFRXBpSVdXZm1sODV2M3pVNU12RG1qSlRDQVF2WW9MeHp5N0JKSWpFLVZ6WUxIaUVWQXhyRVc3cHhfaUNlNlBSTGll?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ITVX – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVlVkY2N1a0poMVpyZk80d2Nic0l2UTByU3ZYaEZDb09kQ3R0RG5obFQ4N0gxaGFXLURSQ3hCZV8yQl9qbGlUal9JWERaVGhEYTEzUXpJeU02VjA5VWQyYnVMMURtb0p6ZEhvS3dYbi1ZU0dYVHZENk9tQWhreWRZajJQMmEtbzlVTUFXbC1yRUIzXzl2RVVnUENOS2tZQQ?oc=5",
+          "title": "Techzine",
+          "url": "https://www.techzine.eu/news/security/146620/major-supply-chain-hack-at-dutch-telco-affects-148k-customers-and-employees/",
           "type": "press"
         }
-      ],
-      "added": "2026-12-16"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Dutch telecom firm VodafoneZiggo reports data breach affecting 148,000 people",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Dutch telecom firm VodafoneZiggo reports data breach affecting 148,000 people Anadolu Ajansı",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Anadolu Ajansı – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2FpU2JVd1lrSDZLeXRZdE1kTHFQV2hwVUFyZDBMdnFQSXJQckl1N0d1U094NlpmeGp3dEd5Mk5GRG85MllFb0p1RkNkSmhzaHhqQzJzWVd5bXZzeTRxbTRURkoyUm1UT2p5RTNUb0RycFV1TEhRaDVWanpMQTdTSGt1V3hJR2luNVYySHJDbnplZjZvbHFHalBCeGxaYjM3aGhxdGk5ZXkyaDFJMWE0TVJNUTZsaHZw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Telecompaper – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0VvaTVDbXpLY1B2aktxckdOb3J4bXFUbXNSM2IxdTEwZkl0SUt6Wmwxdm9SS184OTVwbEZiQTFvQlFSMUdQTVJvczcyaS1GMVNUX3B0Y0YxVGhrM0otV3JSOFZNdnNwTWk1TVA0M2pta0h0cVJUTW9ob0pQMmhNV1RVWGlmTEhYOUhxVGE0a1lvLWo5VGpvRjJFeEpxVkY2ZFAxcFVLMXA4bWI2Sm1SWXB6UjU4QQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Australian retailer Woolworths hit by huge cyber attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Australian retailer Woolworths hit by huge cyber attack France 24",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "France 24 – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2tSQUlBMVZJTnFQRHprRnFOemxUdWk3OW1fSHZPMEUyNllseS1VV0ZRcThzU0tjQkNZQ291Yld2WGQ5dWlDT0g1N0k2Ql8tWExYUkNUOEFwNzB3MU1uMVVKZlplRFRwRi16SXpEcFppeFNfNVpabTY3WFVMSzBLak1Cc0I5V1BXTkFPOXNYU1ltSnNqWjUxOVNfeWhEaXc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Guardian – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMjdxb3FKdDRUckZlTTBxZTZxd0xNRFFCaXh0N0MyaGFYYnpRaWMwMGVFYXNtazBRTTVuZDUxcTNYLWxxRExYLXhxaGw4WHBmdGRqVlBLX2RpOVBPTWNJTmo1dEVMYXk4U3pCNmVLQ0VWRFp0a2YyRFQ4OERfQzYzam90QmVkdUlBelQ5UjNWTzQ4dVI4SUtmMUZ2MV92eGJWd1lYZW00QmR5RURKUkpCNGpZWXo2bmw1Sk01b2V6ay1zdmlNVFJ2UE0xbGk2Y28xM0gyYXRMLXluZkMxblFGZkMyUlJNYWUzR0J1aG5Qbw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Brunello Cucinelli Hit by Cyber Attack, Operations Unaffected",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Brunello Cucinelli Hit by Cyber Attack, Operations Unaffected WWD",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "WWD – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVjZqd1BpTDg2NkVLVEJUeGwzV1RQUjVTcjBobmxaZ2NfbUVTVktiX3dOOVY0eGNMYm1PMUxnZzJmMWVSUDlxaVBnSU95ZFdYbF96cjh1TnZXTDN6YldnakhtMU5KTERqZUtmMVgwSlRURktqQlp6RWRQc1F3U2FycUx2OFJpdWVoUWhlZjFDMGtUZzJEWHpkU3dIcFNJdXFSd2RLblJRbVQ2TS0tNEtQN3hUSQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Yahoo Finance Singapore – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZm1KVmhYbEwzdjR2clNkdVR5TDhNb2F5bmg2TWhSS0V3cWdWMENHMDZiclFMblZSU3BuUmNUcFhDT2RDLV85ZmxSc2J1R1hTTjBjV1dIdXZ4OUxzWHNNZlloSC01YllMM0tFTjFQZFVkRGtCWU1ENXNaa0RuLU5Gc0JxeXJJaFFxOHpRUw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Shoppers warned of data breach after cyber attack hits THREE major retailers",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Shoppers warned of data breach after cyber attack hits THREE major retailers Colchester Gazette",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Colchester Gazette – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlNuOG5vY0NuVG9FLXBTektfbTlRcmdhUEhKam1qVWswQXBoWWtRUldReGJxU09hREZ6U21VNVVkcnp6MVdpakNsRlF4RExtUTlKbWVjVUdoY2FCY3NjYTVJbkF1VDBGbndDeXBBd091eWlTWjhBN0xIcTBuRUo4NW51RFE1WDAtUUVCcDF1dWZFaHBP?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Sun – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFZfTHFaaG5IZk9WYlNMQTUwQlJNNTZITm9lYlIxNGw4bmduRkZOdWNZd2JseDg5RzRmWGtVdXkzaHdxejhqRkNIUkZLZVZ6V05iTUdnUzNwV3lNcFJvMDR5aERHQUNYS01ESERsc2tZV2ZFT243X3d1ZzY5djRiVkdHT3o4OUxWemFZZVln?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Outgoing Park24 Chief Apologizes for Times Car Data Breach Nippon.com",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Nippon.com – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtM2RraEFLWUFoU3ozX3VvdGg0YVRnaEJwbDNubFppdWJCa1JFaXB3MFZQeV9WbDQxRFZJYVRZcGVmOUZIU2tCay1qdmZfbDR4UHlpeA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "MLex – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBempCLTlrOURxOVFBczN6RnlhMHhKU3BHQzFwRVE0bEtYQkVFLXV1TXd2MFB5Ni1KWUI3TWp4czFPRWRtWjBaY3RFRjFlUGN2bVJ0dklwMHBId9IBWkFVX3lxTFBBempCLTlrOURxOVFBczN6RnlhMHhKU3BHQzFwRVE0bEtYQkVFLXV1TXd2MFB5Ni1KWUI3TWp4czFPRWRtWjBaY3RFRjFlUGN2bVJ0dklwMHBIdw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 16 December 2026",
-          "url": "https://therecord.media/czech-republic-cyberattack-babis",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The cyberattacks across the country hit several states’ unemployment insurance portals.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 16 December 2026",
-          "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Countering Ransomware: Government Interventions, 1989–2026",
+      "company": "Brunello Cucinelli",
+      "headline": "Cashmere, ransom-ware",
+      "title": "Brunello Cucinelli investor website hit by cyberattack",
       "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Countering Ransomware: Government Interventions, 1989–2026 Royal United Services Institute (RUSI)",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "claimed",
+      "teaser": "Quiet luxury, loud extortion.",
+      "details": "Italian luxury group Brunello Cucinelli said it learned on 15 December of an incident involving the server hosting its investor relations website. A group calling itself Emperador claimed to have stolen data and made a financial demand. The company said operations were unaffected.",
+      "impact": "Investor relations site server affected; whether sensitive data was taken is unclear. Shares fell about 6.6%.",
+      "mitigations": [
+        "Host investor sites apart from core systems.",
+        "Don't take extortion claims at face value.",
+        "Prepare market disclosures for cyber incidents."
+      ],
       "references": [
         {
-          "title": "Royal United Services Institute (RUSI) – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME5sLWhFRkh4YVVDVm13SDJDb3FLQklWUTF3dTFMR3NnOFZ1VldCNm41cXh1YmtwbUowM25ZNHk0NWk0MmNQeDhvR2NjNVVEc3lJa194MlAta2FvRW5GQUQzSGFlWG4zUS1SMDJOV3BaY19hR0dyX3ZtSlUyMlJfVnpEcHY4Qkp6Um12XzIyNEotVVU?oc=5",
+          "title": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/brunello-cucinelli-cyber-attack-has-no-impact-on-business-operations-AJRF0tnC",
           "type": "press"
         }
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Cyber-attack tracker: Scamp & Dude and Meshki latest fashion retailers hit",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Cyber-attack tracker: Scamp & Dude and Meshki latest fashion retailers hit Drapers",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Drapers – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMlJIUXNCdS1zblVUNnJGazQzenZQcy1fcDZqRVQ4Z0NTbmxZUlRhcDFPdTRaVUxVdUNycTNiMFB0aGNzaWJBLUlDV01iU0pRNFdXQU1NZnlZLVdBVk1NcUVPVlRvbkpVeTFGNXcxT0ljTTBPUnlZckxlZ28xTlNyVndsTkVSbkZEaW1xZm5SVEF6UFFTdlRhZlBLWWFjU0RCR09qY25mOTFMUQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-16"
+      ]
     }
   ]
 }
