@@ -1015,6 +1015,36 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "company": "Trellix HX Console",
+      "headline": "Trellix: tricks, no treats",
+      "title": "Trellix HX Console authentication bypass",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-107105",
+      "teaser": "The endpoint defender needed defending.",
+      "details": "Trellix published a critical authentication bypass in HX Console 10.0.5 and earlier. An unauthenticated remote attacker can send crafted data that bypasses all authorisation controls and upload arbitrary files to the security content update directory. Trellix has released a hotfix.",
+      "impact": "Critical (CVSS 9.2). Unauthenticated file uploads to the HX Console. No confirmed exploitation reported yet.",
+      "mitigations": [
+        "Apply Trellix's HX Console hotfix.",
+        "Restrict HX Console access to admin networks.",
+        "Check the content update directory for unexpected files."
+      ],
+      "references": [
+        {
+          "title": "OpenCVE – CVE-2026-107105",
+          "url": "https://app.opencve.io/cve/CVE-2026-107105",
+          "type": "primary"
+        },
+        {
+          "title": "VulDB",
+          "url": "https://vuldb.com/vuln/457633",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "company": "Sainsbury's",
       "headline": "Festive pre-orders, pre-breached",
