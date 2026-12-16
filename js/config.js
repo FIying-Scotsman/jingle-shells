@@ -56,11 +56,19 @@ export const WRAP_DAY = 25;
 export const WRAP = {
   // modal quip; one picked per open
   quips: [
-    "The CISO is out of office until January. Probably.",
-    "Budget request for next year: yes.",
     "Risk register: full. Stocking: also full.",
-    "Board summary: it was fine. It was not fine.",
-    "Incident response plan: tested. Repeatedly.",
+    "Vulnerabilities: critical. Eggnog: also critical.",
+    "Phishing emails: delivered. Presents: also delivered.",
+    "Logs: full. Fridge: also full.",
+    "Passwords: reused. Wrapping paper: also reused.",
+    "Backups: untested. Christmas lights: also untested.",
+    "Firewall: on fire. Yule log: also on fire.",
+    "Credentials: leaked. Roof: also leaking.",
+    "Budget: frozen. Pond: also frozen.",
+    "Out of office: on. Fairy lights: also on.",
+    "Ransom note: received. Thank-you notes: also received.",
+    "Patch Tuesday: missed. Boxing Day sales: not missed.",
+    "Uptime: questionable. Relatives' politics: also questionable.",
   ],
   // {n} incidents, {doors} doors with incidents, {top} top category, {topN} its count
   desk: "This month the CISO aged roughly a year. {n} incidents across {doors} doors, with {top} out in front on {topN}. The board asked for a one-slide summary; this is it. Next year's budget pitch writes itself.",
