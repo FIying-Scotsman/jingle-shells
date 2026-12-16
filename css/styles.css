@@ -324,6 +324,35 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
   text-overflow: ellipsis;
 }
 
+/* ---------- day 25 ---------- */
+.grid__wrap { grid-column: 1 / -1; }
+.door--wrap {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  grid-template-areas: "num glyph title" "num glyph line";
+  align-items: center;
+  gap: 0 1rem;
+  width: 100%;
+  aspect-ratio: auto;
+  min-height: 0;
+  padding: 1rem 1.4rem;
+  text-align: left;
+}
+.door--wrap .door__num { grid-area: num; font-size: clamp(2rem, 6cqi, 3rem); }
+.door--wrap .door__glyph { grid-area: glyph; font-size: clamp(1.6rem, 5cqi, 2.4rem); color: var(--gold); }
+.wrap__title { grid-area: title; color: var(--fg); font-size: clamp(1rem, 3.5cqi, 1.6rem); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.wrap__line { grid-area: line; color: var(--dim); font-size: clamp(0.65rem, 2cqi, 0.8rem); }
+.door--wrap.door--locked .wrap__title { color: var(--dim); }
+
+.tally { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.tally th, .tally td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--gold-dim); text-align: left; }
+.tally td { text-align: right; font-variant-numeric: tabular-nums; }
+.tally thead th { color: var(--gold); font-size: 0.65rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.tally thead th:not(:first-child) { text-align: right; }
+.tally tbody th { font-weight: 400; }
+.tally tbody th .ti { margin-right: 0.4em; color: var(--gold); }
+.tally tfoot th, .tally tfoot td { border-bottom: 0; color: var(--gold); font-weight: 800; }
+
 /* ---------- legend / footer ---------- */
 .legend {
   list-style: none;

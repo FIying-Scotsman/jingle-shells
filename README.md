@@ -28,7 +28,7 @@ Static site, relative paths, no build step.
 
 ## Daily candidates
 
-`.github/workflows/candidates.yml` runs at 07:00 UTC on 1–24 December only (the script also no-ops outside those dates, so manual runs are safe). It:
+`.github/workflows/candidates.yml` runs at 18:00 UTC (18:00 UK time) on 1–24 December only (the script also no-ops outside those dates, so manual runs are safe). It:
 
 1. Pulls the last 26 h from the sources in `scripts/sources.json`: security news RSS, a Google News search feed (covers outlets without RSS), CISA KEV and Have I Been Pwned.
 2. Filters by keyword, drops anything already referenced in the calendar or naming a company added in the last 7 days, and merges the same story across outlets.

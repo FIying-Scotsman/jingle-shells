@@ -2,7 +2,7 @@ name: Incident candidates
 
 on:
   schedule:
-    - cron: "0 7 1-24 12 *" # 07:00 UTC, 1–24 Dec only
+    - cron: "0 18 1-24 12 *" # 18:00 UTC (= UK time in Dec): catches the working day's news
   workflow_dispatch:
 
 permissions:

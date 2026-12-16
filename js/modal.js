@@ -1,5 +1,5 @@
 import { el, icon, pad2 } from "./dom.js";
-import { STATUSES, REF_TYPES, category, statusKey } from "./config.js";
+import { STATUSES, REF_TYPES, WRAP, WRAP_DAY, DOORS, category, statusKey } from "./config.js";
 
 // http(s) only
 function safeUrl(raw) {
@@ -60,6 +60,42 @@ function incidentView(incident) {
   ].filter(Boolean);
 }
 
+const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+const pick = list => list[Math.floor(Math.random() * list.length)];
+
+// summary: { year, total, doors, busiest, top, rows: [{ label, icon, count, confirmed }] }
+function summaryView(s) {
+  const refs = WRAP.guidance.map(ref => ({ ...ref, href: safeUrl(ref.url) })).filter(ref => ref.href);
+  const busiest = s.busiest ? `Day ${pad2(s.busiest.day)} (${s.busiest.count})` : "n/a";
+  return [
+    el("header", { class: "incident__head" },
+      el("div", { class: "incident__mark" }, icon("christmas-tree")),
+      el("div", { class: "incident__heading" },
+        el("h2", { id: "modal-title", class: "incident__title", text: "Happy holidays" }),
+        el("p", { class: "incident__company", text: `December ${s.year}: month in review` })),
+      el("span", { class: "stamp stamp--confirmed", text: "Closed" })),
+    el("p", { class: "incident__quip", text: pick(WRAP.quips) }),
+    el("dl", { class: "meta" },
+      [["Incidents", s.total], ["Doors hit", `${s.doors}/${DOORS}`], ["Busiest", busiest]]
+        .map(([k, v]) => el("div", {}, el("dt", { text: k }), el("dd", { text: String(v) })))),
+    section("From the CISO's desk", el("p", { text: fill(WRAP.desk, {
+      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0 }) })),
+    section("Breakdown",
+      el("table", { class: "tally" },
+        el("thead", {}, el("tr", {}, ["Category", "Incidents", "Confirmed"].map(h => el("th", { scope: "col", text: h })))),
+        el("tbody", {}, s.rows.map(r => el("tr", {},
+          el("th", { scope: "row" }, icon(r.icon), r.label),
+          el("td", { text: String(r.count) }),
+          el("td", { text: String(r.confirmed) })))),
+        el("tfoot", {}, el("tr", {},
+          el("th", { scope: "row", text: "Total" }),
+          el("td", { text: String(s.total) }),
+          el("td", { text: String(s.rows.reduce((n, r) => n + r.confirmed, 0)) }))))),
+    section("Season's greetings", el("p", { text: WRAP.sendoff })),
+    section("Cyber hygiene, from the experts", el("ul", { class: "refs" }, refs.map(reference))),
+  ];
+}
+
 // <dialog> wrapper: tabs per incident, #day-NN deep link
 export function createModal(dialog, year, isUpdate = () => false) {
   const part = name => dialog.querySelector(`[data-part="${name}"]`);
@@ -104,6 +140,14 @@ export function createModal(dialog, year, isUpdate = () => false) {
       select(0);
       if (!dialog.open) dialog.showModal();
       history.replaceState(null, "", `#day-${pad2(d)}`);
+    },
+    summary(s) {
+      bar.textContent = `✦ JS-${year}-12${WRAP_DAY} · TLP:CLEAR · MONTH IN REVIEW`;
+      tabs.replaceChildren();
+      body.replaceChildren(...summaryView(s));
+      body.scrollTop = 0;
+      if (!dialog.open) dialog.showModal();
+      history.replaceState(null, "", `#day-${WRAP_DAY}`);
     },
   };
 }
