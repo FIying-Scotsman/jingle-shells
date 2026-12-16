@@ -405,7 +405,9 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 }
 .modal__close:hover { color: var(--fg); }
 
-.modal__tabs { display: flex; overflow-x: auto; border-bottom: 1px solid var(--gold-dim); }
+/* native scrollbar hidden: macOS overlays it on the tabs; wheel + keys scroll instead (modal.js) */
+.modal__tabs { display: flex; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--gold-dim); }
+.modal__tabs::-webkit-scrollbar { display: none; }
 .modal__tabs:empty { display: none; }
 .tab {
   min-height: 44px;

@@ -112,6 +112,7 @@ export function createModal(dialog, year, isUpdate = () => false) {
       tab.tabIndex = i === index ? 0 : -1;
       if (focus && i === index) tab.focus();
     });
+    tabs.children[index]?.scrollIntoView({ block: "nearest", inline: "nearest" });
     body.replaceChildren(...incidentView(incidents[index]));
     body.scrollTop = 0;
   }
@@ -122,6 +123,13 @@ export function createModal(dialog, year, isUpdate = () => false) {
     const current = [...tabs.children].findIndex(t => t.getAttribute("aria-selected") === "true");
     select((current + step + incidents.length) % incidents.length, true);
   });
+
+  // vertical wheel → horizontal scroll (scrollbar is hidden)
+  tabs.addEventListener("wheel", e => {
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX) || tabs.scrollWidth <= tabs.clientWidth) return;
+    e.preventDefault();
+    tabs.scrollLeft += e.deltaY;
+  }, { passive: false });
 
   // Backdrop click: target is the <dialog> itself
   dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
