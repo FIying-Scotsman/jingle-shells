@@ -1015,6 +1015,36 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "company": "Trellix HX Console",
+      "headline": "Trellix: tricks, no treats",
+      "title": "Trellix HX Console authentication bypass",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-107105",
+      "teaser": "The endpoint defender needed defending.",
+      "details": "Trellix published a critical authentication bypass in HX Console 10.0.5 and earlier. An unauthenticated remote attacker can send crafted data that bypasses all authorisation controls and upload arbitrary files to the security content update directory. Trellix has released a hotfix.",
+      "impact": "Critical (CVSS 9.2). Unauthenticated file uploads to the HX Console. No confirmed exploitation reported yet.",
+      "mitigations": [
+        "Apply Trellix's HX Console hotfix.",
+        "Restrict HX Console access to admin networks.",
+        "Check the content update directory for unexpected files."
+      ],
+      "references": [
+        {
+          "title": "OpenCVE – CVE-2026-107105",
+          "url": "https://app.opencve.io/cve/CVE-2026-107105",
+          "type": "primary"
+        },
+        {
+          "title": "VulDB",
+          "url": "https://vuldb.com/vuln/457633",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "company": "Sainsbury's",
       "headline": "Festive pre-orders, pre-breached",
@@ -1272,6 +1302,36 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "company": "ONLYOFFICE",
+      "headline": "ONLYOFFICE, many attackers",
+      "title": "OnlyOffice flaw exploited as zero-day",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-142119",
+      "teaser": "Collaborative editing, now with uninvited collaborators.",
+      "details": "CISA urged immediate patching of a critical OnlyOffice vulnerability exploited as a zero-day. It lets remote, unauthenticated attackers run arbitrary commands.",
+      "impact": "Remote command execution on exposed OnlyOffice servers.",
+      "mitigations": [
+        "Patch OnlyOffice now.",
+        "Keep document servers off the open internet.",
+        "Check for unexpected processes and new accounts."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek – 16 December 2026",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+          "type": "press"
+        },
+        {
+          "title": "NVD – CVE-2026-142119",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+          "type": "primary"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1364,6 +1424,109 @@
         {
           "title": "Hits Radio – 16 December 2026",
           "url": "https://www.hellorayo.co.uk/hits-radio/gloucestershire/news/thousands-affected-gloucester-lottery-data-breach",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Fortinet FortiWeb",
+      "headline": "FortiWeb, ForTheirWeb",
+      "title": "FortiWeb authentication bypass exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-142383",
+      "teaser": "The web application firewall applied itself to the wrong side.",
+      "details": "Attackers are accessing Fortinet FortiWeb instances through a recently patched authentication bypass, stealing configurations and trying to reach internal applications behind them.",
+      "impact": "Configuration theft and attempted access to applications behind FortiWeb.",
+      "mitigations": [
+        "Update FortiWeb to a fixed release.",
+        "Rotate secrets stored in FortiWeb configs.",
+        "Review admin logins and config exports."
+      ],
+      "references": [
+        {
+          "title": "Help Net Security – 16 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Yotpo (Liverpool FC, Wimbledon, Scamp & Dude, Meshki)",
+      "headline": "Yotpo-ver the place",
+      "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Rate your experience: one star.",
+      "details": "Liverpool FC, the Wimbledon online shop, Scamp & Dude and Meshki warned customers after a breach at Yotpo, the e-commerce platform that handles their product reviews. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "impact": "Liverpool: names, phone numbers, addresses and purchase details. No passwords or payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Share only what review platforms need.",
+        "Map which suppliers hold customer data.",
+        "Warn customers about review-themed phishing."
+      ],
+      "references": [
+        {
+          "title": "Yahoo Sports – Liverpool FC warning",
+          "url": "https://sports.yahoo.com/sports-business/articles/liverpool-fc-issues-warning-fans-164023723.html",
+          "type": "press"
+        },
+        {
+          "title": "Drapers – Scamp & Dude and Meshki",
+          "url": "https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "VodafoneZiggo (FrontWave)",
+      "headline": "Vouchers redeemed. By hackers.",
+      "title": "VodafoneZiggo data breach via voucher partner",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Free gift with every breach.",
+      "details": "Dutch telecom operator VodafoneZiggo reported a breach at FrontWave, its voucher partner, exposing data on about 148,000 customers and employees. It suspended voucher redemptions through the partner and reported the breach to the Dutch data protection authority.",
+      "impact": "Names, email addresses and phone numbers of about 148,000 people. Passwords, bank and address details not affected.",
+      "mitigations": [
+        "Limit data shared with promotions partners.",
+        "Suspend partner integrations quickly after a breach.",
+        "Warn customers about voucher scams."
+      ],
+      "references": [
+        {
+          "title": "NOS – 16 December 2026",
+          "url": "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval",
+          "type": "press"
+        },
+        {
+          "title": "Techzine",
+          "url": "https://www.techzine.eu/news/security/146620/major-supply-chain-hack-at-dutch-telco-affects-148k-customers-and-employees/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Brunello Cucinelli",
+      "headline": "Cashmere, ransom-ware",
+      "title": "Brunello Cucinelli investor website hit by cyberattack",
+      "category": "ransomware",
+      "status": "claimed",
+      "teaser": "Quiet luxury, loud extortion.",
+      "details": "Italian luxury group Brunello Cucinelli said it learned on 15 December of an incident involving the server hosting its investor relations website. A group calling itself Emperador claimed to have stolen data and made a financial demand. The company said operations were unaffected.",
+      "impact": "Investor relations site server affected; whether sensitive data was taken is unclear. Shares fell about 6.6%.",
+      "mitigations": [
+        "Host investor sites apart from core systems.",
+        "Don't take extortion claims at face value.",
+        "Prepare market disclosures for cyber incidents."
+      ],
+      "references": [
+        {
+          "title": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/brunello-cucinelli-cyber-attack-has-no-impact-on-business-operations-AJRF0tnC",
           "type": "press"
         }
       ]
