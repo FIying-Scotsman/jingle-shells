@@ -50,3 +50,26 @@ export const FESTIVE_ICONS = [
 ];
 
 export const festiveIcon = day => FESTIVE_ICONS[(day * 5) % FESTIVE_ICONS.length];
+
+// ---------- day 25: month in review ----------
+export const WRAP_DAY = 25;
+export const WRAP = {
+  // modal quip; one picked per open
+  quips: [
+    "The CISO is out of office until January. Probably.",
+    "Budget request for next year: yes.",
+    "Risk register: full. Stocking: also full.",
+    "Board summary: it was fine. It was not fine.",
+    "Incident response plan: tested. Repeatedly.",
+  ],
+  // {n} incidents, {doors} doors with incidents, {top} top category, {topN} its count
+  desk: "This month the CISO aged roughly a year. {n} incidents across {doors} doors, with {top} out in front on {topN}. The board asked for a one-slide summary; this is it. Next year's budget pitch writes itself.",
+  sendoff: "Happy holidays, and a merry Christmas to those celebrating. Thanks for opening the doors with us. Check back next December: here's hoping it's a quieter one. Until then, the basics below still beat any New Year's resolution.",
+  guidance: [
+    { title: "NCSC (UK): Top tips for staying secure online", url: "https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online", type: "primary" },
+    { title: "NCSC (UK): Small organisations guide to cyber security", url: "https://www.ncsc.gov.uk/collection/small-organisations-guide-to-cyber-security", type: "primary" },
+    { title: "NCSC (UK): Cyber Essentials", url: "https://www.ncsc.gov.uk/cyberessentials/overview", type: "primary" },
+    { title: "CISA (US): Cybersecurity best practices", url: "https://www.cisa.gov/topics/cybersecurity-best-practices", type: "primary" },
+    { title: "NCSC NZ (formerly CERT NZ): Own Your Online", url: "https://www.ownyouronline.govt.nz/", type: "primary" },
+  ],
+};

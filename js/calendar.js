@@ -1,5 +1,5 @@
 import { el, icon } from "./dom.js";
-import { DOORS, CATEGORIES, STATUSES, category, statusKey, festiveIcon } from "./config.js";
+import { DOORS, WRAP_DAY, CATEGORIES, STATUSES, category, statusKey, festiveIcon } from "./config.js";
 
 const note = text => el("span", { class: "door__note", text });
 const num = day => el("span", { class: "door__num", text: day });
@@ -41,7 +41,24 @@ function ticketDoor(day, incidents, isUpdate, onOpen) {
     el("span", { class: "ticket__company", text: cover.company }));
 }
 
-// cal: { byDay, current, daysUntil(day), isUpdate(incident) }
+// Day 25: full-width wrap-up; opens once every door has
+function wrapDoor(summary, cal, onOpen) {
+  const open = cal.current >= WRAP_DAY;
+  const kids = [
+    num(WRAP_DAY),
+    icon("christmas-tree", "door__glyph"),
+    el("span", { class: "wrap__title", text: "Happy holidays" }),
+    el("span", { class: "wrap__line", text: open
+      ? `${summary.total} incidents · ${summary.doors}/${DOORS} doors · top: ${summary.top?.label ?? "n/a"}`
+      : `Month in review unlocks T-${cal.daysUntil(WRAP_DAY)}d` }),
+  ];
+  return open
+    ? el("button", { type: "button", class: "door door--ticket door--wrap", "aria-label": `Day ${WRAP_DAY}: month in review`,
+        onclick: () => onOpen(WRAP_DAY) }, ...kids)
+    : el("div", { class: "door door--wrap door--locked", "aria-label": `Day ${WRAP_DAY}, locked` }, ...kids);
+}
+
+// cal: { byDay, current, daysUntil(day), isUpdate(incident), summary }
 export function renderGrid(grid, cal, onOpen) {
   const doors = Array.from({ length: DOORS }, (_, i) => {
     const day = i + 1;
@@ -56,6 +73,7 @@ export function renderGrid(grid, cal, onOpen) {
     return el("li", {}, door);
   });
 
+  doors.push(el("li", { class: "grid__wrap" }, wrapDoor(cal.summary, cal, onOpen)));
   grid.replaceChildren(...doors);
 }
 

@@ -1,4 +1,4 @@
-import { YEARS_URL, dataUrl, DOORS, UPDATED_DAYS, REVIEW_QUIPS } from "./config.js";
+import { YEARS_URL, dataUrl, DOORS, WRAP_DAY, UPDATED_DAYS, REVIEW_QUIPS, CATEGORIES, category, statusKey } from "./config.js";
 import { el, pad2 } from "./dom.js";
 import { loadCalendar } from "./data.js";
 import { renderGrid, renderLegend } from "./calendar.js";
@@ -16,6 +16,19 @@ function renderStats(byDay, current) {
   const logged = [...byDay].reduce((n, [day, list]) => n + (day <= current ? list.length : 0), 0);
   $("#stat-incidents").textContent = pad2(logged);
   $("#stat-doors").textContent = `${pad2(Math.min(current, DOORS))}/${DOORS}`;
+}
+
+// day 25 numbers: totals, busiest door, tally by category (most first)
+function summarise(year, byDay) {
+  const all = [...byDay.values()].flat();
+  const rows = Object.keys(CATEGORIES).map(key => {
+    const list = all.filter(i => category(i.category) === category(key));
+    return { ...category(key), label: key === "other" ? "Other" : category(key).label, count: list.length,
+      confirmed: list.filter(i => statusKey(i.status) === "confirmed").length };
+  }).filter(r => r.count).sort((a, b) => b.count - a.count);
+  const [busiest] = [...byDay].map(([day, list]) => ({ day, count: list.length }))
+    .sort((a, b) => b.count - a.count || a.day - b.day);
+  return { year, total: all.length, doors: byDay.size, busiest, top: rows[0], rows };
 }
 
 // ?year=YYYY if listed, else the latest
@@ -66,8 +79,10 @@ try {
     && daysBetween(parseDate(inc.added), today) < UPDATED_DAYS;
   const modal = createModal($("#incident"), year, isUpdate);
 
+  const summary = summarise(year, byDay);
   const open = day => {
-    if (day <= current && byDay.has(day)) modal.open(day, byDay.get(day));
+    if (day === WRAP_DAY) { if (current >= WRAP_DAY) modal.summary(summary); }
+    else if (day <= current && byDay.has(day)) modal.open(day, byDay.get(day));
   };
 
   document.querySelectorAll("[data-year]").forEach(n => { n.textContent = year; });
@@ -76,6 +91,7 @@ try {
     current,
     daysUntil: day => daysBetween(today, new Date(year, 11, day)),
     isUpdate,
+    summary,
   }, open);
   renderStats(byDay, current);
   startCountdown($("#stat-next"), current, archived);
