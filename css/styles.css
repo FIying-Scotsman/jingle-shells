@@ -328,8 +328,9 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 .grid__wrap { grid-column: 1 / -1; }
 .door--wrap {
   display: grid;
-  grid-template-columns: auto auto 1fr;
+  grid-template-columns: auto auto minmax(0, auto);
   grid-template-areas: "num glyph title" "num glyph line";
+  justify-content: center; /* group sits mid-banner */
   align-items: center;
   gap: 0 1rem;
   width: 100%;
