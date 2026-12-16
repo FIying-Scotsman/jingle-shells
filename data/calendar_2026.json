@@ -991,6 +991,30 @@
       "added": "2026-12-15"
     },
     {
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "company": "City of Omaha and Douglas County",
+      "headline": "Omaha, we have a problem",
+      "title": "Omaha and Douglas County network outage",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Please hold. Then hold some more.",
+      "details": "A prolonged network outage disrupted City of Omaha and Douglas County services in Nebraska. 911 kept working, the Election Commission closed to the public and the sheriff's office delayed non-emergency services.",
+      "impact": "City and county services disrupted; non-emergency services delayed. Cause not officially confirmed.",
+      "mitigations": [
+        "Keep paper fallbacks for critical services.",
+        "Protect 911 and dispatch systems separately.",
+        "Rehearse prolonged network outages."
+      ],
+      "references": [
+        {
+          "title": "WOWT – 14 December 2026",
+          "url": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "company": "Sainsbury's",
       "headline": "Festive pre-orders, pre-breached",
@@ -1021,7 +1045,7 @@
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "A real page-turner, mostly for the attackers.",
-      "details": "Barnes & Noble warned customers that their data was exposed after hackers breached one of its service providers.",
+      "details": "Barnes & Noble warned customers that their data was exposed after hackers breached e-commerce marketing platform Yotpo, one of its service providers. Payment data was not included.",
       "impact": "Customer information exposed. Number affected not disclosed.",
       "mitigations": [
         "Assess security at service providers holding customer data.",
@@ -1171,6 +1195,175 @@
         {
           "title": "Help Net Security – 15 December 2026",
           "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "company": "CDS Superstores (The Range, Wilko, Homebase)",
+      "headline": "Everything must go (including data)",
+      "title": "The Range, Wilko and Homebase customer data accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Clearance sale on customer records.",
+      "details": "CDS Superstores, owner of The Range, Wilko, Homebase and Bathstore, said an unauthorised third party gained temporary access to part of its systems and accessed customer information related to online accounts and orders. It brought in cyber security specialists and notified the ICO.",
+      "impact": "Names, emails, phone numbers and addresses. For The Range, possibly card expiry dates and partial card numbers. Full card and bank details not affected.",
+      "mitigations": [
+        "Change passwords on affected retail accounts.",
+        "Watch for order-themed phishing.",
+        "Limit stored payment data to what's needed."
+      ],
+      "references": [
+        {
+          "title": "ITV News – 15 December 2026",
+          "url": "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "company": "Redsys",
+      "headline": "Card-iac arrest in Spain",
+      "title": "Redsys payment gateway breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Your card details have been successfully processed. By someone else.",
+      "details": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+      "impact": "Data for a reported 500,000 payment cards.",
+      "mitigations": [
+        "Cancel and reissue affected cards.",
+        "Monitor statements for unknown charges.",
+        "Segment payment gateways from other systems."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 15 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "company": "VMware Tools",
+      "headline": "VMware, where are they now?",
+      "title": "Ransomware gangs exploit VMware Tools authentication bypass",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "Tools of the trade. The wrong trade.",
+      "details": "CISA warned that ransomware gangs are actively exploiting a VMware Tools authentication bypass flaw.",
+      "impact": "Exploited in ransomware attacks against organisations running vulnerable VMware Tools.",
+      "mitigations": [
+        "Update VMware Tools on every VM.",
+        "Check CISA's Known Exploited Vulnerabilities catalogue for deadlines.",
+        "Watch hypervisor and VM admin activity."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 16 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Allstate",
+      "headline": "You're in good hands (theirs)",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Policy excludes acts of AI.",
+      "details": "US insurer Allstate blamed service disruptions that began in mid-November on cyberattacks it said were driven by artificial intelligence.",
+      "impact": "Service disruptions since mid-November.",
+      "mitigations": [
+        "Rate-limit and monitor customer-facing services.",
+        "Plan for sustained, automated attack traffic.",
+        "Keep customers updated during long disruptions."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 16 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+          "type": "press"
+        },
+        {
+          "title": "Help Net Security – 16 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "NHS Dumfries and Galloway",
+      "headline": "£102,900 and a lesson in MFA",
+      "title": "ICO fines NHS Dumfries and Galloway over 2024 cyberattack",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "The bill for 2024 arrived. With interest.",
+      "details": "The UK Information Commissioner's Office fined NHS Dumfries and Galloway £102,900 over security failures behind a 2024 cyberattack in which personal data of at least 474,741 people was stolen. Findings included weak password controls, no multi-factor authentication, insufficient monitoring and excessive account privileges.",
+      "impact": "£102,900 fine, paid in full. Data of at least 474,741 people stolen in the original attack.",
+      "mitigations": [
+        "Enforce multi-factor authentication everywhere.",
+        "Remove excess account privileges.",
+        "Monitor for data leaving the network."
+      ],
+      "references": [
+        {
+          "title": "LBC – 16 December 2026",
+          "url": "https://www.lbc.co.uk/article/61a97cc4f2b74fa8a7d7e9ce7cd2a691-5HjdpYr_2/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Legal Aid NSW",
+      "headline": "Hello, this is IT. Allegedly.",
+      "title": "Legal Aid NSW breach after fake IT support call",
+      "category": "phishing",
+      "status": "confirmed",
+      "teaser": "Your ticket has been resolved. So have your files.",
+      "details": "A Legal Aid NSW staff member responded to a voice phishing call from someone impersonating the IT help desk, leading to unauthorised access to documents on Legal Aid computers. The NSW government declared it a major incident, investigated by the NSW Police Cyber Crime Squad.",
+      "impact": "Unauthorised access to documents; which files were accessed is still being established.",
+      "mitigations": [
+        "Verify IT support calls through a known number.",
+        "Never approve remote access from an unexpected call.",
+        "Train staff on voice phishing."
+      ],
+      "references": [
+        {
+          "title": "ABC News",
+          "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/how-a-fake-it-support-call-led-to-a-breach-at-legal-aid/107508712",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Gloucester Lottery (Gatherwell)",
+      "headline": "Unlucky numbers",
+      "title": "Gloucester Lottery data breach via provider Gatherwell",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "It could be you. It was 3,086 of you.",
+      "details": "The personal details of 3,086 current and former Gloucester Lottery players were compromised at Gatherwell, the external company that runs the lottery, in a suspected exploit of a Microsoft vulnerability highlighted by the NCSC. Gloucester City Council said its own systems were not affected.",
+      "impact": "Names, addresses, email addresses, dates of birth and lottery transaction information of 3,086 players.",
+      "mitigations": [
+        "Patch internet-facing Microsoft servers promptly.",
+        "Check suppliers act on NCSC alerts.",
+        "Warn players about follow-up phishing."
+      ],
+      "references": [
+        {
+          "title": "Hits Radio – 16 December 2026",
+          "url": "https://www.hellorayo.co.uk/hits-radio/gloucestershire/news/thousands-affected-gloucester-lottery-data-breach",
           "type": "press"
         }
       ]
