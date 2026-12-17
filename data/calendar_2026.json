@@ -1332,6 +1332,35 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "company": "PSG Financial Services",
+      "headline": "PSG: please stop going online",
+      "title": "PSG Financial Services client data accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Assets safe. Data, less so.",
+      "details": "South African financial services group PSG took its websites offline on 15 December after detecting unusual activity. It has since restored them and said personal information of a limited subset of clients on its local investment platform was accessed. It said this was not ransomware.",
+      "impact": "Personal information of some investment platform clients. Number and data types not disclosed; client assets safe.",
+      "mitigations": [
+        "Take sites offline fast when activity looks wrong.",
+        "Notify regulators and clients promptly.",
+        "Watch for investment scams using leaked details."
+      ],
+      "references": [
+        {
+          "title": "BusinessDay – 15 December 2026",
+          "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-15-psg-financial-services-suspends-access-to-websites-after-detecting-unusual-activity/",
+          "type": "press"
+        },
+        {
+          "title": "TechCentral",
+          "url": "https://techcentral.co.za/psg-back-online-client-data-accessed/289692/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1454,14 +1483,14 @@
     },
     {
       "date": "2026-12-16",
-      "company": "Yotpo (Liverpool FC, Wimbledon, Scamp & Dude, Meshki)",
+      "company": "Yotpo (Liverpool FC, Wimbledon, Ann Summers and more)",
       "headline": "Yotpo-ver the place",
       "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "Liverpool FC, the Wimbledon online shop, Scamp & Dude and Meshki warned customers after a breach at Yotpo, the e-commerce platform that handles their product reviews. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
-      "impact": "Liverpool: names, phone numbers, addresses and purchase details. No passwords or payment details. Number affected not disclosed.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source and Robinsons in Singapore. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
         "Map which suppliers hold customer data.",
@@ -1477,8 +1506,14 @@
           "title": "Drapers – Scamp & Dude and Meshki",
           "url": "https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit",
           "type": "press"
+        },
+        {
+          "title": "Yahoo News Singapore – Robinsons",
+          "url": "https://sg.news.yahoo.com/data-breach-robinsons-loyalty-vendor-111000741.html",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -1527,6 +1562,165 @@
         {
           "title": "Il Sole 24 Ore",
           "url": "https://en.ilsole24ore.com/art/brunello-cucinelli-cyber-attack-has-no-impact-on-business-operations-AJRF0tnC",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "company": "OMEGA",
+      "headline": "Time's up, OMEGA",
+      "title": "OMEGA customer data breach via third-party component",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Swiss precision. Swiss-cheese security.",
+      "details": "Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
+      "impact": "Customers' personal data accessed. Number affected not disclosed.",
+      "mitigations": [
+        "Track third-party components in customer-facing sites.",
+        "Patch component flaws as soon as fixes ship.",
+        "Warn customers about luxury-brand phishing."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 16 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "company": "Hostelworld",
+      "headline": "Check-in, check-out, checked by hackers",
+      "title": "Hostelworld data breach exposes guest bookings",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Shared dorm. Shared data.",
+      "details": "Online booking platform Hostelworld is notifying customers that attackers exploited a vulnerability in its IT systems to access guest bookings and contact details.",
+      "impact": "Guest booking and contact details.",
+      "mitigations": [
+        "Patch internet-facing systems quickly.",
+        "Expect booking-themed phishing after the breach.",
+        "Limit how long booking data is kept."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 16 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "company": "Cisco Secure Firewall ASA",
+      "headline": "ASA? More like ASAP",
+      "title": "Cisco firewall RCE flaw under active attack",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-131524",
+      "teaser": "The firewall was the way in.",
+      "details": "Attackers are exploiting CVE-2026-131524, a maximum-severity remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance software.",
+      "impact": "Remote code execution on exposed Cisco firewalls.",
+      "mitigations": [
+        "Apply Cisco's fixed releases.",
+        "Disable the VPN web server where not needed.",
+        "Hunt for signs of compromise on firewalls."
+      ],
+      "references": [
+        {
+          "title": "Help Net Security – 17 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+          "type": "press"
+        },
+        {
+          "title": "NVD – CVE-2026-131524",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "company": "SAP NetWeaver",
+      "headline": "Signed, sealed, SAP-ped",
+      "title": "SAP NetWeaver signature verification flaw exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-120017",
+      "teaser": "Trust, but don't verify.",
+      "details": "CISA added an improper cryptographic signature verification flaw in SAP NetWeaver AS ABAP and ABAP Platform to its Known Exploited Vulnerabilities catalogue. Under certain configurations it lets attackers get past SAML authentication.",
+      "impact": "Exploited against SAP NetWeaver systems with affected SAML configurations.",
+      "mitigations": [
+        "Apply SAP's security note.",
+        "Review SAML configuration on NetWeaver.",
+        "Monitor SAP logins for anomalies."
+      ],
+      "references": [
+        {
+          "title": "NVD – CVE-2026-120017",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+          "type": "primary"
+        },
+        {
+          "title": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "company": "US Department of Justice",
+      "headline": "Justice served (to hackers)",
+      "title": "US Justice Department confirms cyberattack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Order in the court. Disorder in the servers.",
+      "details": "The US Department of Justice is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack, reportedly through the NemesIIS vulnerability.",
+      "impact": "Emergency communications system compromised; data taken is under investigation.",
+      "mitigations": [
+        "Patch NemesIIS on every IIS server.",
+        "Isolate emergency communications systems.",
+        "Hunt for webshells after exposure."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek – 17 December 2026",
+          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Abbott (Cancer Diagnostics)",
+      "headline": "14.5 million results are in",
+      "title": "Abbott Cancer Diagnostics data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Not the test result anyone wanted.",
+      "details": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The breach reportedly affects 14.5 million people.",
+      "impact": "Reportedly 14.5 million people's data.",
+      "mitigations": [
+        "Segment acquired businesses until secured.",
+        "Encrypt patient data at rest.",
+        "Offer identity protection to those affected."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek – 17 December 2026",
+          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
           "type": "press"
         }
       ]
