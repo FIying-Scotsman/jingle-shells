@@ -255,7 +255,13 @@ def is_social(c):
     return all(r["title"].startswith(SOCIAL) for r in c["references"])
 
 
+def is_kev(c):
+    return c["references"][0]["title"].startswith("NVD")
+
+
 def same_story(a, b):
+    if is_kev(a) or is_kev(b):  # KEV titles share boilerplate; only the CVE says they match
+        return bool(a.get("cve")) and a.get("cve") == b.get("cve")
     shared = words(a["title"]) & words(b["title"])
     shared_names = names(a["title"]) & names(b["title"])
     if is_social(a) or is_social(b):  # posts are noisy: need a shared name and wording
