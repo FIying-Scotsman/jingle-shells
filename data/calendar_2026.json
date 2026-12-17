@@ -1332,6 +1332,35 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "added": "2026-12-17",
+      "company": "PSG Financial Services",
+      "headline": "PSG: please stop going online",
+      "title": "PSG Financial Services client data accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Assets safe. Data, less so.",
+      "details": "South African financial services group PSG took its websites offline on 15 December after detecting unusual activity. It has since restored them and said personal information of a limited subset of clients on its local investment platform was accessed. It said this was not ransomware.",
+      "impact": "Personal information of some investment platform clients. Number and data types not disclosed; client assets safe.",
+      "mitigations": [
+        "Take sites offline fast when activity looks wrong.",
+        "Notify regulators and clients promptly.",
+        "Watch for investment scams using leaked details."
+      ],
+      "references": [
+        {
+          "title": "BusinessDay – 15 December 2026",
+          "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-15-psg-financial-services-suspends-access-to-websites-after-detecting-unusual-activity/",
+          "type": "press"
+        },
+        {
+          "title": "TechCentral",
+          "url": "https://techcentral.co.za/psg-back-online-client-data-accessed/289692/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1454,14 +1483,14 @@
     },
     {
       "date": "2026-12-16",
-      "company": "Yotpo (Liverpool FC, Wimbledon, Scamp & Dude, Meshki)",
+      "company": "Yotpo (Liverpool FC, Wimbledon, Ann Summers and more)",
       "headline": "Yotpo-ver the place",
       "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "Liverpool FC, the Wimbledon online shop, Scamp & Dude and Meshki warned customers after a breach at Yotpo, the e-commerce platform that handles their product reviews. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
-      "impact": "Liverpool: names, phone numbers, addresses and purchase details. No passwords or payment details. Number affected not disclosed.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source and Robinsons in Singapore. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
         "Map which suppliers hold customer data.",
@@ -1477,8 +1506,14 @@
           "title": "Drapers – Scamp & Dude and Meshki",
           "url": "https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit",
           "type": "press"
+        },
+        {
+          "title": "Yahoo News Singapore – Robinsons",
+          "url": "https://sg.news.yahoo.com/data-breach-robinsons-loyalty-vendor-111000741.html",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-17"
     },
     {
       "date": "2026-12-16",
@@ -1532,360 +1567,70 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Online food retailer hit by cyber attack as some customer data is stolen",
+      "added": "2026-12-17",
+      "company": "OMEGA",
+      "headline": "Time's up, OMEGA",
+      "title": "OMEGA customer data breach via third-party component",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Online food retailer hit by cyber attack as some customer data is stolen The Wiltshire Gazette and Herald",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Wiltshire Gazette and Herald – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS0RSVGVVN0l6YUxNOUVhNV93NDBtMmVlbWxWQVJQZ1ZjcWZ3N1IxcWZRM0Uzazc4OTkyM2FkeUU2dG5YaFdfYl80YzllOTRlampvMWppbHNRNzE1Z1BJRy1pTjZVTHJDQkFqclR3SnBBeHdjT2kwck5RcmhaSl90QXIwbDI4R0kydmtLTTF2V0RlaVRPcXNYTnBNTnN2OExJZC1CaVEyOHAwQkZUNlppUFhVdzdidzA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Theresident.co.uk – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWRSUWJrR3N5N3pZaHJGNzVMdkVXZ2hUUEkxbkQ0VUUzWU1qaDdxdlNMVjNwcDhUUFF0bk1ncXFBWVY5ZGpHSjlKRC1hc0dPbkFrTmhuTHZwMTRjSGlTanBSUlJSZktBZzVGWU9XOWJ1c3U2ZGhvRnp6QVViNVd4bks4akt0cm9ZT2pLQmMwV2dFMTEtT0RFYlQ1RXpzMmx0aWNpejRLcXV5STl5RFhQUw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Helensburgh Advertiser – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVVlTFZ6SEFZMXBfSnpWQWtZOEpqbktIaUVnZ0V5RmNjc0RpQjJNcEY5WVloRHhaUEtlcXVLUnBMUXNnZWxEWG1LdXMxbmY2Y0RBaVlJQXlsZkZuU0w0UDhmczlZNDVWQU5KZU1JU0lWV05od3VjLXVhaTlLaGhxekdzdHNZZmxZLXBFaFVqUENIZktyTjd0TFJOWXVWZzJXbVBwLTRmYjJ2bGF0aW92WV9sNl9jTnJvdmtYeld3?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Oldham Times – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlc1ZV9DQ0hnQTFramJFTzhTR1dlOERMbkl2MVFWZEF3eGlteTlJRjNXQk93NFN2b2p4aXNVeEh2dGd0aFI3ZWU4Rm9FdUMwc2RoWndXNWp2c1d1aWc0RXBKVVJpSGM4UGdrNHdmbF9ET3ZmWjQxa2t5bDdJMGhpU1V0eE9JckU4RmJFbnEydmpfOE9ndW5JamFVUlJNN3l1Q01EU0pqeUVTMjJFSDhNdDEyeFE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Salisbury Journal – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2dkeS1jX1haTHZnLVgySFRJR08yQW5vcFJZVlBJaDRIS1dFcXFXbHl3RnNJdFlkcnB4NElYLXdNeWNqY21maGdyNm1kSUZ1YTZTYXVVT0ZlZ3JfTFVQYlhkZGZyS0NFYkQ2ZFNxcHpkaEk1Ym5obTdXTHZfNERpRzk4MldWOTBjdThGY2U0dzF5eEJmbERIMUJtWGl1czBOWW9vUEpGeHVISDFLODAwUEFneGJRaUU?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "headline": "TODO",
-      "title": "SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-      "category": "vulnerability",
       "status": "confirmed",
-      "teaser": "TODO",
-      "details": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NVD – CVE-2026-120017",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2025-29927",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2024-38474",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2024-37152",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2023-45648",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-          "type": "primary"
-        }
+      "teaser": "Swiss precision. Swiss-cheese security.",
+      "details": "Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
+      "impact": "Customers' personal data accessed. Number affected not disclosed.",
+      "mitigations": [
+        "Track third-party components in customer-facing sites.",
+        "Patch component flaws as soon as fixes ship.",
+        "Warn customers about luxury-brand phishing."
       ],
-      "cve": "CVE-2026-120017",
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "impact": "TODO",
-      "mitigations": [],
       "references": [
         {
           "title": "BleepingComputer – 16 December 2026",
           "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
           "type": "press"
-        },
-        {
-          "title": "TechRadar – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVy1fQ2M4SVpiUURFWmlhekdxNU5saFhlSzEtRTdVZklzM3hsRmdlXzJDc3pYSkxTMXVVS3JYb29OMGJXNTZ1eEJ2SzQ3ZFZzaUgzdnVhWDg4NVlWMW45aUhpNGZWRHZmN293dVFfY1I5YV82Y21ZcG1EWGYtMG9SVU9Jd0RiTHJvWkJGb2RHYVJxSEQzN0s2aXppQUZ2cjZVeWlDbWRDczFjZVN4NElLRm9tc2tFVVFKeDlxQ3FFaVdTT0V4MHc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BleepingComputer – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3VXQnhfRjdSWC0zNHlZUTRPLUR3cEVrQnUtbUtXV2tHRnZ5bmxnX2Z0UVFDVlpoYzJ2RnZVWWxzT1dTVmVYUldaMEdQSkJmRm1sWUlicndPUzJEdEJtN3VMczdWLXc3T1RnaWpwSENKNVozcWs4V28xaG5BWkNHSVdXVU5BanQwLVV5bWtTWnFfLTNoRHc5Vzd1RDlMTHdYOWVTcWYtN05DeEwxYmFsa1ZNNA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Neowin – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGt0TDFxd2g1VWJnY0sxbElSR2JTem1GNFFkSVU5YWhZZy1nY2tzMEhFQWc1ZlVxclhpSXpqZEZ4enFMbU1jVkxFYjdldDRVdG5ZOUpDdlpmUWpwVS1FanU0WTNVbW8zVFg1R2RrNG1JSmx2NllWZ3Q5NVFGcDZJcnh1MXRUVTdPUVNYMk5fWFcyczkxaHdGUjgxVFJYRV9ZdlBDZW1VNm9JLUJNMTRSdUdB?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-17"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "added": "2026-12-17",
+      "company": "Hostelworld",
+      "headline": "Check-in, check-out, checked by hackers",
+      "title": "Hostelworld data breach exposes guest bookings",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Shared dorm. Shared data.",
+      "details": "Online booking platform Hostelworld is notifying customers that attackers exploited a vulnerability in its IT systems to access guest bookings and contact details.",
+      "impact": "Guest booking and contact details.",
+      "mitigations": [
+        "Patch internet-facing systems quickly.",
+        "Expect booking-themed phishing after the breach.",
+        "Limit how long booking data is kept."
+      ],
       "references": [
         {
           "title": "BleepingComputer – 16 December 2026",
           "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
           "type": "press"
-        },
-        {
-          "title": "teiss – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWlSUjRrZ3lQejA2RHFuOGthUlVZRHdVUmxidmNTX0o3bUh6S0J0NjZQNzZMTDdYLUVzOTBEYkp5ajZRM29BUy1WYlRtci1vODFsZlBvNEpuVWRGOVh2WUJKMnlOclVWcEh5SEVKZ3VJUHY4UHdXNHFJQVg4bFZhWDBrekZJalV6bGVMWU0yOHNXOHJkUHdwNGRiTWhpb0Rram9lZnJB?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BleepingComputer – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNG15Y1hnWHlQN2t6RnhsMEJqMWg4S0RTQWd2dDZyTTh0a1FBNFhxTEpKdnBmOGhwUXIyWU1FTkJsS2EwTXdibVVFTHhVVnFmSzJ3NE53Sm0wX1V6eG5BNHhsdVNCbWI2dGREZ3lnRllNcHJIeWtZSTRDdG51VnM0Y19SZ2tXdDBLcXlRbG53VE1YVk9tcFhFUjdwWmdsT3czLWhhZEpjV3EzWURBWFdr?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Digital Boom – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwdmp5OUZTTjlZb0dQdVo1T1gwclhOVjExOHVEYVJEN0xxRU5IRTlmcHhnSk4wUHc4WktWZVZUZ09TVHhWLTVDa1dRS2gzSlFueU1GMHQ5b2F1UlVMSEhzY2pmN2c?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-17"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-16",
-      "company": "Apple Multiple Products",
-      "headline": "TODO",
-      "title": "Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "added": "2026-12-17",
+      "company": "Cisco Secure Firewall ASA",
+      "headline": "ASA? More like ASAP",
+      "title": "Cisco firewall RCE flaw under active attack",
       "category": "vulnerability",
       "status": "confirmed",
-      "teaser": "TODO",
-      "details": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NVD – CVE-2022-32793",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2022-26771",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2024-3157",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2022-0342",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-          "type": "primary"
-        }
+      "cve": "CVE-2026-131524",
+      "teaser": "The firewall was the way in.",
+      "details": "Attackers are exploiting CVE-2026-131524, a maximum-severity remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance software.",
+      "impact": "Remote code execution on exposed Cisco firewalls.",
+      "mitigations": [
+        "Apply Cisco's fixed releases.",
+        "Disable the VPN web server where not needed.",
+        "Hunt for signs of compromise on firewalls."
       ],
-      "cve": "CVE-2022-32793",
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "Liferay Portal and DXP",
-      "headline": "TODO",
-      "title": "Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "category": "vulnerability",
-      "status": "confirmed",
-      "teaser": "TODO",
-      "details": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NVD – CVE-2025-4576",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2025-4123",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2025-4388",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2024-25608",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-          "type": "primary"
-        }
-      ],
-      "cve": "CVE-2025-4576",
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Ann Summers becomes latest retailer to suffer customer data breach - what we know",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Ann Summers becomes latest retailer to suffer customer data breach - what we know The Independent",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Independent – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdks1NDJUeFpLR0RDVTNwbGhtOUdjYWx3RkhRQXowUjIzX21ic3F1S09wYVVLdE1MZVZrbjBFS0laSG0yOHlhcjNyYjBnZnJ6bkxHWGk0dFdDeVV5YUpBQmR6bG9kbjRRcEpLSmVPNVBKLWNCekRfMDdRMnlaaTdNWW81SkEtZm5BU1YxdGJnMHFldGttR0JObA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Independent – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmRyOVFYQ2JOR25zdzJLMmRTNjFVSEtzVkQtVjlmZlgyWktqb2MyUTJQZ3RpWHZkR3gxV09FWGVxME8teWxqUFRudHhzWlJUUEdZaXFTYXM3VU1EdWNiV3MtRFppNUgtWFRic2RtdEZ4S0xYQktDTFJDVUpjcDBwZGl6Yl96b2VsT3FCNUx5bHV3UTA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Sun – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkxVelU0aDFqVk1ZT2h3aU5vdFJxVUdZU0RhQ0JkajBnQ3pvLXNzVW1zUm5PRmVzQUx3VUVDUVhCWlBQNnplMElRaEp3NjJERVZ6V2xKOWtFcF95Mi1yaW1BWTdCWGQ2akVTVGhVS05YTHBWVkczWG1lRUtpTHlOS1Zn?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Robinsons’ loyalty programme service provider hit by data breach",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Robinsons’ loyalty programme service provider hit by data breach CNA",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NVD – CVE-2026-58072",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-          "type": "primary"
-        },
-        {
-          "title": "NVD – CVE-2026-58073",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-          "type": "primary"
-        },
-        {
-          "title": "CNA – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHkyZURIWS1BMmlzSnBTb0VLSWE0UFRIM1BmWW5SSUlBcWlPT1dyYjVQd21ZRlBDRmNQSW1tbE5tVU5YX2ZERW9IbndHSjdYX082Tk9mVkpMWWRBczNWS2Ewazhuc2t5cmpYam9fc2VrOFJFYk04c1M2bUNjTURQTVdiX1pfZFBQNzVZSGlwTVg4TTNGVTBGOXpabw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 17 December 2026",
-          "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-          "type": "press"
-        },
-        {
-          "title": "Hong Kong Free Press HKFP – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUd2N2R5cXB3ZmFFcnVDd1M4c0l1NENaaW9vT185dTdHc0J3Tm5KdXZIeG1zZDM5SVpBN1FHQnVHeFVaNmR6SE5oQXEzTkJPdW9MTThUUi1Bb01wOVUzRlpLX0lWVzBUZnVYUDRkeDNnR2RqMnFIUzBzT05xSm1QSVdjd1E5TTdXb01Pc0wzRVNMY2ZEVnl3VnFGVFNiWjNxNFFWZUdTQ1dmRjNBVGJ3WDJMd1BQUHhLSmIyUjdITE9uajNXTC1nSGxSdFNPQ0M5VFh3dGd3?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 16 December 2026",
-          "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-          "type": "press"
-        },
-        {
-          "title": "The Record from Recorded Future News – 16 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM25Jc0NQR050M1c5T3FneFFFeEtRbm5HRWtFcnlGajBZYWVGTEEtcjEwcy1FNkg3V0phb2Nyc1QxWHpHaTZFdW8tcHJLSE1iSTAzd1ByTGVNV056Ymg2Mldtb0hEM0xPTndZWU4xcXNQUkszb1ZwWHlWbFBTU25mR0lTZS1qbGxQWXh3bHVR?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-16",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-      "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affec…",
-      "impact": "TODO",
-      "mitigations": [],
       "references": [
         {
           "title": "Help Net Security – 17 December 2026",
@@ -1897,84 +1642,53 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
           "type": "primary"
         }
-      ],
-      "cve": "CVE-2026-131524",
-      "added": "2026-12-17"
+      ]
     },
     {
-      "draft": true,
-      "date": "2026-12-17",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Molly-Mae Hague’s company warns customers after data affected in cyber incident",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Molly-Mae Hague’s company warns customers after data affected in cyber incident The Bolton News",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Bolton News – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV2pSMlpMbFJBV01JN1lzeG95ZldudVlQR2NmdW5NLXRPcmh3djVRRVY5ckdRMGdrYkxQUXNMMWYxWEloVHVsUlhPWHlDRkdiNGxYbDFkUUE3eEpsZ0NhS3VLbVg1S3NPTDdwVWRiM3JlVTJDcm55SVYyamRiUzgwNXBSNkhjUUVnODJHNFk1Um5CamNuTVk1U19rUE9aUjAyb3BYM1FUcWM3QmpKR3pLeA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Howl.Link – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0YTdQa2w5d19FSTdXQnpvdnBPdDl6ZlVXUjg1WWlEQVRPajB2V0NsZV9uY1VNclNHSzQ0?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Howl.Link – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YQVo1ajEyeGhPak1HYU9IWGMwa081eXNndUVrZnE1VWVyTkM1Ti1WVUdxS3RBT1FMT3Jv?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-17",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "PSG data breach: client information accessed",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "PSG data breach: client information accessed DNE Africa",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "DNE Africa – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGUDlFLTNYTXZTai00UlZLY2kybjk1N1F5MnVrdnhoOWtXd2ZMdFhhNmdpdUVrOUFlVkl2N2tNTy1KQzJmWnExLWI3RzRzTFJIWml4akJ3ZG0wT0k4dW80?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The News International – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVU9scTlFVi1FSjJTWXowa3loZ2MxcEFfc21meEQwRWdSbVlrRWpjMWdoNkVaOFF1d3Y1N2czUWREWVJsd3Q4Qmp6M1NjSzd3OWZ5X0hReUhjX0U3VVhnQXhEUjJ2MXM4aE90U0RWMEZzaVVYSGZtWk40TW50Sm1YV2FiQWNTTVNsb3FRbDRQVS1CZk1yeUdUUVNibzlldG1RTVUzcXhnYjZ4ZWUtblpMdjduSHUyQzlzc0N1ZtIBuAFBVV95cUxOM1hHamcyY1FsYl9jSGNWLVd1Q3ppekVuQW54NndqT2NNeTJScDI5RHY3NlB6QkZJdU1pZ0N2bHI4VVFtcDkxc3ZCM1ZHSmZDSVI4cmVBSzZuS2hlQzE0dm1KeFgxeWxDRFhZaXdlNS1SSGpwa0lKSmtWZ2tBNUo4SVlvb0huYkdpbXV0S3V6cVByYU9QckxaMTFTNjlpSXVKT0liYkdNWnU4eVFiRU5pM0x1ZWJ0SUxp?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "businessnewssouthafrica.co.za – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcGM2Q3p5YXNrOE9UaW1LSGZDM3daMW5oczV1TjJ3aktZTXRJVWtJY3dJaG1BRWhkblB0ajhrRTk4VVQ1eENEdXFjNU9Vc3hGVlRNRFVyTC1wRjN3QTE4ZThxRXJhRGtOQkk5YlZQMVFoUGtRRFBmUEp1Z3ZnM1hGZ3oyWFZDX1J5QXFwb2FTa2JqSzRPakd6UTdURF81V0lSYUFiNVQ1ZkUyd3pyREM5NHdVVFBsV0p0OC04OXNsYTdLVlZRN0E?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-17"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-17",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "company": "SAP NetWeaver",
+      "headline": "Signed, sealed, SAP-ped",
+      "title": "SAP NetWeaver signature verification flaw exploited",
       "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "cve": "CVE-2026-120017",
+      "teaser": "Trust, but don't verify.",
+      "details": "CISA added an improper cryptographic signature verification flaw in SAP NetWeaver AS ABAP and ABAP Platform to its Known Exploited Vulnerabilities catalogue. Under certain configurations it lets attackers get past SAML authentication.",
+      "impact": "Exploited against SAP NetWeaver systems with affected SAML configurations.",
+      "mitigations": [
+        "Apply SAP's security note.",
+        "Review SAML configuration on NetWeaver.",
+        "Monitor SAP logins for anomalies."
+      ],
+      "references": [
+        {
+          "title": "NVD – CVE-2026-120017",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+          "type": "primary"
+        },
+        {
+          "title": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "company": "US Department of Justice",
+      "headline": "Justice served (to hackers)",
+      "title": "US Justice Department confirms cyberattack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Order in the court. Disorder in the servers.",
+      "details": "The US Department of Justice is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack, reportedly through the NemesIIS vulnerability.",
+      "impact": "Emergency communications system compromised; data taken is under investigation.",
+      "mitigations": [
+        "Patch NemesIIS on every IIS server.",
+        "Isolate emergency communications systems.",
+        "Hunt for webshells after exposure."
+      ],
       "references": [
         {
           "title": "BleepingComputer – 17 December 2026",
@@ -1986,34 +1700,30 @@
           "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
           "type": "press"
         }
-      ],
-      "added": "2026-12-17"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-17",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "company": "Abbott (Cancer Diagnostics)",
+      "headline": "14.5 million results are in",
+      "title": "Abbott Cancer Diagnostics data breach",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Not the test result anyone wanted.",
+      "details": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The breach reportedly affects 14.5 million people.",
+      "impact": "Reportedly 14.5 million people's data.",
+      "mitigations": [
+        "Segment acquired businesses until secured.",
+        "Encrypt patient data at rest.",
+        "Offer identity protection to those affected."
+      ],
       "references": [
         {
           "title": "SecurityWeek – 17 December 2026",
           "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
           "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 17 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2c0endOYUtZdkdhal9ILVBPcjJkTHltOGM2b0tPRldPRk5WRU95OWY0MmZJTnpyc2stZDNIT3JDaV9MU0tBMnZIdEdjSUxKc2lyZXM3czZycUpxemhwMGFfRERQUnh1MTJuUFMxWDJWWXNXUEdjWnpWUjZHaGNUZjlEYmdjTUEwaS0tM01zSFrSAZYBQVVfeXFMT3R5SU4tR1Bqa2NJRVNaUnhnT3RZbWVpZEpSUXFPT2dsSmZTZlNxUlZ5SzFuWVE2TWhCbU5ucTZhUjh0RGMyU0U1enFDdFA3QXQwMlZOWDM0SEg0TXJ0MjRwN1VMZ2JDZzFwOUtXRzM5eWk1cmxzS3REYlV2ck9Vb3hBaHlENklaQV9zMGlLMENxMy1pYjFB?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-17"
+      ]
     }
   ]
 }
