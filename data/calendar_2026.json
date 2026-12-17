@@ -1675,6 +1675,32 @@
       ]
     },
     {
+      "draft": true,
+      "date": "2026-12-16",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "category": "outage",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 16 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+          "type": "press"
+        },
+        {
+          "title": "DysruptionHub – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WUlNxd0JJWmFDOUxkbEVmekZQa0NTSm9yQWc2ZnNJXzdWWDNwclYwYXZ5ZE1wS21OYzh3T0NYSl9Bd2ZqVi04bzRuQ0cyU193S2RyNEE3Y0lpMHRQSGptTUxNVnRxdU1OX1lHaUY4SXFLM043dmlXeGVR?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
       "date": "2026-12-17",
       "company": "US Department of Justice",
       "headline": "Justice served (to hackers)",
@@ -1724,6 +1750,390 @@
           "type": "press"
         }
       ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "category": "supply-chain",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+          "type": "press"
+        },
+        {
+          "title": "Mastodon #databreach – 17 December 2026",
+          "url": "https://welley.social/g/hndigest/@best/posts/pt_01ma2nedc6emk90apd3pev8m3f",
+          "type": "press"
+        },
+        {
+          "title": "Mastodon #databreach – 17 December 2026",
+          "url": "https://infosec.exchange/@securestep9/117802638204426646",
+          "type": "press"
+        },
+        {
+          "title": "Retail Technology Innovation Hub – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeWMwRVFheTJHeWlHTmhUb2FEdjlxWUtuOGo5dG14QjkzQXBMUHg1c2dCRHVsSFdQTHZRQXh6VzVKSXl6eWx2MWxjYkxRY2NTOHp4S29Rc3pNUEJldE51X2JoVTVURHc0MmZ3VUxHc0I3ZlFSSmI5aTZHWkxENVIwdTVrNnZfMjB5akVjYXpNRkFHSTUzWmxUN0tCb1NQSGpMbjdIaHQ5bDFhUVBKaTlXTTdvM2xNbFNZTnBZVUI4eEZpSnR5Q0d0RFhmRG5hd1NqOGVyV2dYaV9GSHVJdHJFcw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "NL Times – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVURMc3k4RFhSbjk5eVIwOXFJeWxHdnRFQ1AzNmlwMzlwNUs3Q1ZGRTBZczA1U2lyNXNpVEd3cU56b0c4Tlk0UUVOeFItb1RtNjVWOE8xazVRRmVpLUQ3aV9wckdrR3RYbERoUmJPNUMwLUdiU3hLMDdZbEJMS09HTVJyV3JPLXh5Mk1QX1VTZDZ0N0NPRWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek – 17 December 2026",
+          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+          "type": "press"
+        },
+        {
+          "title": "SOCRadar – 17 December 2026",
+          "url": "https://socradar.io/blog/redis-github-breach-ci-secrets/",
+          "type": "press"
+        },
+        {
+          "title": "CSO Online – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZmJxLUwzYVVOY1VDbzdDb0pNZk8zbWw4SUV6YnFwWmM0clJDeHRrbXRSNHR0eXNpMkMtSzlrX2tnZ0hDN3pTY2VBNW81WkoxMHVoOGxSWkJUZG5uQTMzZFpMYkJzdER6c2ZvSWtkWGhfdUg0YXpQMHg4SzdEODduZnVYTEtvUWdiRGQ0eDB1RWlKUVFibEl6bkRaY2QwM29Tck1qTFdQVDc5dTRsa2lsVkRLTlk1MmtJTE1FdTRmRQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTNvRThyM3JaMVFXV21ZWUduU0ZCenNXc2pWRk5Cc2xxaGxNS200UlFRakZaRVdjemV0Qi1hTmtIakhONUx5QW9BWnBTcm1pYzE4SGtybVJYZkx0TW9wWm5GcEJydzg4Tk9yMjhQeGtZRTZmMFBud2U4VENRV1VxdkRhRjRIR0lFaTZjY1NVeEY5YW1NYnVaLWdnN2lnTkRIWFlWMUdB?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Hundreds accessed patient information in ‘data breach’, GP confirms",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Hundreds accessed patient information in ‘data breach’, GP confirms Cambridge News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Cambridge News – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnVKOERJV3FRVW1pV19SNnAzMC1QTUQtTHJhSFVPa2JKV3E5V1BzbVdFTUpxazAzaWV5U1VyS25BQ3lueElRYlRyelpaZFRNMWFRUC1NbzhzOTBaaF95cXdXdXB3LURKYVBKUVR2dkxyREZ6Y3N4aUJfRl9hWGxhNUVKZW5SbHNyNlZEUE53TVVocnlISER1UV9ESDFZY0l6UFHSAacBQVVfeXFMTy1BTmJVZXBLZFhNa1V4c3hWaU5hT0hOem90VmRfRXRKekFvaU1RMlR5eWxuYnk5VE5KRFdTY01kOXRZWlhoamZjalVHcGU2eVJKSHNIOFVEekJGdDlELVJCOUYyNFlsY3lKYWU5Y0pOMlZMcWdDQ0ZCc2puSUFlLUg1UXYzVjVfZTZPakN3UjNQMkhDaDN3SmxjZmNsS3I5N3loYUp6MzA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "DNE Africa – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGUDlFLTNYTXZTai00UlZLY2kybjk1N1F5MnVrdnhoOWtXd2ZMdFhhNmdpdUVrOUFlVkl2N2tNTy1KQzJmWnExLWI3RzRzTFJIWml4akJ3ZG0wT0k4dW80?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Dedeman data breach exposes emails and password hashes",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Dedeman data breach exposes emails and password hashes Bitdefender",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Mastodon #databreach – 17 December 2026",
+          "url": "https://infosec.exchange/@AAKL/117802600368330902",
+          "type": "press"
+        },
+        {
+          "title": "Bitdefender – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTEVqcUYyeU9vS3ZiTVFabE5MbnhaVW0wd1ZoZVZ6T0loeFR1c3J3bE1heTJWeUk0S2ptUndCNkJGRHB4d2dJVHk2NENxNmRPRHBIWjdZUHU5aDhLaXJUUWxic3dPdVgtRXNPeUhMX2NqTFo2dUtnRlZWT2tyVUx5dVJYVy1hRlhSVWQxZ2VRSnN3ZzA?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "BREAKING: FTC Discloses Enforcement Action Against Online Platform For Data Breach Cover-Up",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "BREAKING: FTC Discloses Enforcement Action Against Online Platform For Data Breach Cover-Up Legal 500",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Legal 500 – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWp5dFQ5TmhpdmVvbFg2aUd1R1dpM0kxMFI1OFhhV20ycVVoVEFHTzQwOUhVOXptT2dYempVeVRTdVJ1Zjh5RldpMVI2MEFYZEFENkFEVnFrMFhjcEVJcGdoVmh6NlFDck9kdGp1ZEpSWUh5c3UtOW95Q0xIdnU3WlIxbUlXWldPUFd2NHpnUXRLTVc3MEl2WXc1TzV2LVVxRko5OUswa0I1VnlaeC1MVS1oa1BYcmdKQmRoZGtQYmd5SkJCbVBRMFhKV2JXSWZVZklpTTVsVUQ5Z3ExM1hKWDJXd1c?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Ludlow & Tenbury Wells Advertiser – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkthYnpaTEJuWXJ3dUlyZ25kWnM4OXlhY1djZFRDblMtNnZmMHdwaUV1YTZadXpPZWhXLTdBaDBucndTNWpuQmJMZnhpZ2Fnbkt0WFRpMW9hSUtINk11UElCelB1blMxV1k0dmlVSzUyOFo4SmpQVHIyQk9lVUpydy1LMXBpZzU3WU5jVmFnS3VIS2ZvbUlQSmpDdm5WaEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "WhiteArmor ransomware destroys data, even after payment",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "WhiteArmor ransomware destroys data, even after payment Techzine Global",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Techzine Global – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTlLTmdCbTZUeXhxeEZXQUFzbm1xUDkzYkxNalVyNWdJb0Q1ZDRJcjhGaVQwQXNLRTU3eGh4U0twSWxyc1FHOUFXQ0lQYzdrdDA4OW1Gc0U1OE5ieWtQSkVMenVTbmdsZG00eWdDcnNEMGdmaDdxYmxEd3p5eWE5bEptSGFzeEJqbmhkeHlrZHlWSDRmTEMtWEFlX3djRVA0Z0E?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "CloudSEK – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanFSS1FjZzlSVlVuenpvSDdQOHU2SFIyVE44UEJHNUJyZHRtaUlNNkg0QS1nVG1fekhoeEpTV0cwbWZwMWdES3lTelQtd082TGYwUGVsY0xpcmN4dHRRVGI5dDlsMmdCU3NnU1pxaEZQWW81aGdESkd0a1lhdERPU3NSNTNibjU2SC1lSU8ySWlwVEl1bl83TzAtdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Amazon data breach claim: n0n hackers threaten to leak 102 mn records",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Amazon data breach claim: n0n hackers threaten to leak 102 mn records Beinsure",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Beinsure – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdTM1NnNKRlBVZkU0WUpWMWpYVWt0ekN1SFNzRHJJWXdEQXo4LU5uTmlrYUZ6NU1yOURUeHBkWnAxNFdqNUlkOS1hN2JrVnQyQnNPdkpXTEtsMmtjamN0S0l0Rk1JNlktdGk3clRobF8?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Cybernews – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NaWxHRy1TcFBoWjZDVzdUTk5yZl9UUXNzaGpJUmJIUE9LNGVtRkotWXZNV3g1Z09IdGgtVkkyd0VvMmZ3MnpfcGRDcG81VkZCeGNUbVhyM0w3RlJZYlJ4WTJPSnhWRDl5NnpzcjV3Szg?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Linxo data breach exposes bank account details of up to 400,000 users",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Linxo data breach exposes bank account details of up to 400,000 users Escudo Digital",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Escudo Digital – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGZRZXU1WllYWE5vMmhoS0piM2p4ajJzVlFQRVliWENmYjEyaklWbWdfWVV2X2pMYjZIaHZUdDJzMm00UEpEQW5LSUV4eVB1UjFzTU1FT3JHdmVGZXBxUW9lRGtRZlR3ZWc2cWRVbUMwQzRBWERnTVM0c3JVbWU1ZjBPczQ4a2dCZ1FnbkxPN2NGc2syYmRmdDlTMmk0SU1OMVkxSkZGWVBGSjZSUzA5Rnhtbm9WR2hQQzlucA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Cryptonews.net – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BbGpHVmdEQkhIUDVDcGpaTm5HNlEwdTVpSzhzWVo1NnNfQW9wRWxaWmJZRVNQTF9iOXEyNVg5OHdjZ2s4R2JkcU9IRUNfNnI3ODlsS2V3YTVrZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "AG Insurance discloses potential customer data breach",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "AG Insurance discloses potential customer data breach Coverager",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Coverager – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0hiZktGTEFERzFpNVZQN0JINnNJVTN1N0s5TzdBVUxPVVMxWWx6bi01dVBpTV9WMWdOdnA5YlJRa1NITUVJSU15M2FFV2poS2hjQW9QZGI0NTlaUmhPUmYzWE1xYk5mU2p2Z2VmZzhxZi1pVm5WZlRESk10LUpRMjVB?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "ClassAction.org – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWpuc0l3OEczdTA0bmtNS0JsdWFWZDZsNE5Kb25jUmVIT01iSlNCMEczZEQ0XzFWSkNzMV9zdUVvQThzRHJqU012VmtfUFRLaVJFRFotVURBRWhjWTcxQXB5ZlJQVHMweUd3Wk1lSkxEbjF5MDhTeXhLRlcxd3dvOFhtZ2xKMUFRazJDQlAxbw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Utility Data Breach: What to Do If You Were Affected | GOS",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Utility Data Breach: What to Do If You Were Affected | GOS globaloilshock.com",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "globaloilshock.com – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHhyTnRZX1UxTTlpSUx3Q0VqZkFLMUN4d28tQThfQUN0U3Jubmc3NW1jMmFUdWFCM3ZwOEhBQlJXUFJGQmZ4NDQ2LVpxSVZKNlNaTml3aHE4QnFESWQwWTJ3RjZVSExQVC1BYVlNT01tSllIcXJLVW90dTZseDltYUFpZWQ5bVVqNFcyVXdn?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "RNZ – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZHhSb2pDZ1Y2LXFuSkZyMDRYSVBSUkZkNHN3N3Y0VTRTck9JelZzZ0ZQSHFKaXdfaTMzdGprT1Zyd3dCLUozRVpvOFpETkFVVVZLdkRadktyZGNmXzNZUExhcFQtVVUtbENiOS1CTzItdVdIYlpVeHBZRUdlSDFNNkNqaTY0YkZvREptVmU5TGlZX18ybk1MZzBXV0tHd011Mkk1WC1rdHh5SGg5SkxPbmI4UGN5QWc3TVVVZzFB?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Nova Scotia says alleged ransomware group behind cyberattack has made contact Global News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Global News – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVW9JUlZSYU81MjBvQkkwRk1YZjZOdjNuMWZTbVhjcElOTHNLYjA4bi13eWRrR2gtazVKRzd4U1BsYUZNcUdSLXdld3dwRlpQQWN6eEo4NDFwTkJnNExwdXF6cWFRREMtUm9NaVg0OTZ4eFhPeXc?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Halifax Herald – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWVGeTJNTjEtZzk3RVpkcXFnZzVURjlSRFJEY1RjaURfWFlhOXBVX1E4TDJmQWVKeEdDemFMZWd1MGhITUJiZUNDSU52ck1XVy1yUmdXZXp5X2lreTk5Q0NkQU5wcDNERFpJOWt6d0JZcklGOEZwLWN0WGJibkV4TV9SRk9VV01FeGdHeXRaQ1VVckRFWXE0ckJvQ3hFTDZEaGhqWWxYbjEzSDU1T3VV?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Associated Medical Professionals of NY Data Breach?",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Associated Medical Professionals of NY Data Breach? ClassAction.org",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "ransomware.live – claimed by Thegentlemen, 17 December 2026",
+          "url": "https://www.ransomware.live/id/QXNzb2NpYXRlZCBNZWRpY2FsIFByb2Zlc3Npb25hbHNAdGhlZ2VudGxlbWVu",
+          "type": "article"
+        },
+        {
+          "title": "ClassAction.org – 17 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkp3Z2RQaGhrcDBkdXMtU1RRVXJ0M0gxUUFWZ0VJSk9IWXJBLUlpcFVrenV4UGVELXAtYmw5SU93THpuWGE3MTRpRG9IUDRnZTBIMUlIRU5JMHBHeGZjajJfWWVCVjBwV1N4RWZZTHZ6R0pDejliVkpsZGV1N0RFV1pCTkVaOC1CRmxtVFkyVDNFUVJvaDkzZ3ZLdkVqNzlibUpJ?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-17",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Record – 17 December 2026",
+          "url": "https://therecord.media/canada-alberta-cyberattack-data",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-17"
     }
   ]
 }
