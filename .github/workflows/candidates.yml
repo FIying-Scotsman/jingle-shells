@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "7 18 1-24 12 *" # 18:07 UTC (= UK time in Dec); off the hour, when GitHub drops/delays fewest runs
   workflow_dispatch:
+    inputs:
+      since_hours:
+        description: "Look back this many hours (raise it after a missed day, e.g. 50)"
+        type: number
+        default: 26
 
 permissions:
   contents: write
@@ -41,7 +46,9 @@ jobs:
       # script exits cleanly outside 1–24 Dec (covers manual runs)
       - name: Fetch candidates
         if: steps.open.outputs.skip != 'true'
-        run: python scripts/fetch_candidates.py --summary "$RUNNER_TEMP/pr-body.md"
+        env:
+          SINCE_HOURS: ${{ inputs.since_hours }} # empty on scheduled runs
+        run: python scripts/fetch_candidates.py --since-hours "${SINCE_HOURS:-26}" --summary "$RUNNER_TEMP/pr-body.md"
 
       - name: Validate
         run: python scripts/validate_calendar.py
