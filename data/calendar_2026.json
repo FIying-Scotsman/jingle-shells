@@ -331,6 +331,30 @@
       ]
     },
     {
+      "date": "2026-12-08",
+      "added": "2026-12-18",
+      "company": "AG Insurance",
+      "headline": "AG-gravated cloud incident",
+      "title": "AG Insurance customer data possibly stolen",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Policy covers everything except this.",
+      "details": "Belgian insurer AG reported a cyber incident on 8 December affecting several supporting cloud systems. Copies of customer data may have been stolen.",
+      "impact": "Mainly names, postal and email addresses; for some, bank account or national register numbers. No contracts or medical data. Number affected under investigation.",
+      "mitigations": [
+        "Audit access to supporting cloud systems.",
+        "Minimise national ID numbers stored.",
+        "Warn customers about insurance-themed phishing."
+      ],
+      "references": [
+        {
+          "title": "ITdaily",
+          "url": "https://itdaily.com/blogs/security/ag-insurance-data-breach-cyber-incident/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "company": "Hargreaves Lansdown",
       "headline": "Account data accessed",
@@ -1675,6 +1699,54 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "company": "Resy",
+      "headline": "Table for none",
+      "title": "Resy taken offline after security incident",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Your reservation has been cancelled. So has the website.",
+      "details": "Restaurant booking service Resy said it was investigating suspicious activity on its systems that knocked the service offline for more than seven hours.",
+      "impact": "Bookings unavailable for over seven hours. Whether data was accessed is under investigation.",
+      "mitigations": [
+        "Have a manual fallback for bookings.",
+        "Keep customers informed during outages.",
+        "Investigate before bringing systems back."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 16 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "company": "Linxo (Crédit Agricole)",
+      "headline": "Budget app, unbudgeted breach",
+      "title": "Linxo data breach exposes bank details",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Your spending report now includes the hackers' reading.",
+      "details": "Linxo, Crédit Agricole's budgeting app, confirmed a 14 December intrusion and emailed users on 16 December. It suspended its services while containing the attack.",
+      "impact": "About 400,000 users' names, email addresses, IBANs, account balances and transaction histories.",
+      "mitigations": [
+        "Watch for payment fraud using leaked IBANs.",
+        "Treat bank-themed calls and texts with suspicion.",
+        "Limit how much history aggregators keep."
+      ],
+      "references": [
+        {
+          "title": "BreachNews",
+          "url": "https://breachnews.com/breaches/linxo-data-breach-ibans-balances-transactions-credit-agricole/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "company": "US Department of Justice",
       "headline": "Justice served (to hackers)",
@@ -1721,6 +1793,83 @@
         {
           "title": "SecurityWeek – 17 December 2026",
           "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "company": "Booking.com (ID verification provider)",
+      "headline": "Booking.com, booked by attackers",
+      "title": "Booking.com third-party ID verification breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Please present ID. Everyone's.",
+      "details": "Booking.com warned of a data breach at a third-party identity verification provider that exposed potentially sensitive personal information submitted for ID checks.",
+      "impact": "Identity verification data held by the provider. Number affected not disclosed.",
+      "mitigations": [
+        "Delete ID documents once checks are done.",
+        "Vet verification providers' retention policies.",
+        "Watch for identity fraud using leaked IDs."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "company": "Redis",
+      "headline": "Cache me if you can",
+      "title": "Redis breach exposes customer database backups",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "In-memory database, out-of-memory security.",
+      "details": "Redis disclosed that attackers gained unauthorized access to its development and software release infrastructure, exposing customer database backups.",
+      "impact": "Customer database backups exposed. Release infrastructure accessed.",
+      "mitigations": [
+        "Rotate credentials stored in Redis backups.",
+        "Lock down CI and release secrets.",
+        "Verify the integrity of recent Redis releases."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 17 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek – 17 December 2026",
+          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "company": "Government of Alberta",
+      "headline": "Alberta-ted records",
+      "title": "Alberta citizen data stolen in cyberattack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Five million Albertans, one bad Wednesday.",
+      "details": "More than five million residents of Canada's Alberta province were warned of a cyberattack on the provincial government that exposed personal data.",
+      "impact": "Personal data of more than five million residents.",
+      "mitigations": [
+        "Watch for government-themed phishing.",
+        "Segment citizen databases.",
+        "Monitor for bulk data access."
+      ],
+      "references": [
+        {
+          "title": "The Record – 17 December 2026",
+          "url": "https://therecord.media/canada-alberta-cyberattack-data",
           "type": "press"
         }
       ]
