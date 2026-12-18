@@ -200,6 +200,35 @@
       ]
     },
     {
+      "date": "2026-12-06",
+      "added": "2026-12-18",
+      "company": "Transnet Port Terminals",
+      "headline": "Containers contained",
+      "title": "Transnet declares force majeure after cyberattack on container terminals",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Ship happens. Unloading doesn't.",
+      "details": "South African port operator Transnet Port Terminals declared force majeure on 6 December after malware detected on 4 December led it to take its Navis terminal operating system offline, disrupting cargo handling at five container terminals. It said the threat was contained and no company data was compromised, and has since lifted force majeure.",
+      "impact": "Cargo handling disrupted at five container terminals during the pre-Christmas peak. No data compromise reported.",
+      "mitigations": [
+        "Plan manual fallbacks for terminal operating systems.",
+        "Isolate operational technology from corporate IT.",
+        "Rehearse port recovery before peak season."
+      ],
+      "references": [
+        {
+          "title": "IOL – 7 December 2026",
+          "url": "https://iol.co.za/dailynews/city-watch/2026-12-07-transnet-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals/",
+          "type": "press"
+        },
+        {
+          "title": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/transnet-port-terminals-cyberattack-force-majeure/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "company": "Nestlé",
       "headline": "$80M ransom, extra cocoa",
@@ -2024,6 +2053,118 @@
         {
           "title": "Help Net Security – 18 December 2026",
           "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "Orlen and Tauron",
+      "headline": "Fuel for thought",
+      "title": "Polish energy giants Orlen and Tauron hit by cyberattacks",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Pump prices: unavailable. Pumps: also unavailable.",
+      "details": "Polish energy companies Orlen and Tauron were hit by cyberattacks that disrupted operations, including gas station sales in three European countries, and may have compromised data.",
+      "impact": "Fuel station sales disrupted; possible data compromise under investigation.",
+      "mitigations": [
+        "Keep forecourts able to take payments offline.",
+        "Segment retail systems from operations.",
+        "Prepare for state-linked attacks on energy firms."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 18 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+          "type": "press"
+        },
+        {
+          "title": "The Record – 18 December 2026",
+          "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "HMRC",
+      "headline": "Taxing times for 8.5 million",
+      "title": "HMRC hacked via unpatched flaw and never told victims",
+      "category": "data-breach",
+      "status": "confirmed",
+      "cve": "CVE-2017-10271",
+      "teaser": "HMRC always finds out. You, apparently, don't.",
+      "details": "The Information Commissioner reprimanded HMRC for failing to patch CVE-2017-10271, an old Oracle WebLogic flaw, which attackers used to steal data on 8.5 million people. HMRC never told those affected.",
+      "impact": "Data on 8.5 million people stolen; victims were not notified.",
+      "mitigations": [
+        "Patch internet-facing WebLogic servers.",
+        "Track years-old CVEs, not just new ones.",
+        "Tell people when their data is stolen."
+      ],
+      "references": [
+        {
+          "title": "The Record – 18 December 2026",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "Coinbase (via AU10TIX)",
+      "headline": "Know Your Customer. Know Their Hacker.",
+      "title": "Coinbase drops AU10TIX after ID verification breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Identity verified. Identity shared.",
+      "details": "Coinbase cut ties with identity verification provider AU10TIX after a breach there exposed data on a limited group of its users. AU10TIX said it detected the access on 25 November: an attacker used valid verification links from one client and a software bug to view data from other customer organisations.",
+      "impact": "Limited Coinbase user data plus other AU10TIX clients' data. No SSNs, bank details or credentials; Coinbase systems and funds unaffected.",
+      "mitigations": [
+        "Review what ID vendors retain about your users.",
+        "Test multi-tenant isolation in verification flows.",
+        "Have a fallback verification provider ready."
+      ],
+      "references": [
+        {
+          "title": "crypto.news",
+          "url": "https://crypto.news/coinbase-au10tix-customer-data-breach/",
+          "type": "press"
+        },
+        {
+          "title": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/coinbase-au10tix-security-incident-customer-data/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "Fenwick",
+      "headline": "Fenwick, fen-wrecked",
+      "title": "Fenwick customer information accessed in cyber attack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Window displays: festive. Customer data: on display.",
+      "details": "Department store chain Fenwick warned customers of a security incident in which customer information was accessed in a cyber attack.",
+      "impact": "Customer information accessed. Data types and numbers not disclosed.",
+      "mitigations": [
+        "Warn customers about follow-up phishing.",
+        "Review third-party access to customer systems.",
+        "Reset exposed credentials."
+      ],
+      "references": [
+        {
+          "title": "Chronicle Live – 18 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1E2LTFBN2s2NHp5QzNRaGo0ZDhtdVplZmJKWVk3US1lMUJFR09qMjVSMVJEREdRdzYzelpiSWlKalc1RTcxZDdadFd0blh4VzUweXVLeWFPSlpSdFZnbWstVkF1eWE1VHhZb2dGWHZ3S0FOOVJONnVWbkthNVNWVFhZUHlQRENFZndMcUlWRjdVWXdqVU9lc2pGSTdhU0lqQWs5WtIBqgFBVV95cUxQNW5Fc0wxaTY2QUdSNU5OT0FSYW5pWTVPRE5COFVjckRSb3E4bkRRaFJDRjlxdERyQmhLUmhrT3EzTEg0ek5rVDgtRzVpVVFpVUNpR05lckZ2WTVuYXpxemYwYW9iUmJYd3RFNjdOU0dOOTZMYU81OFJWbGF1aDhqTDVFM3pPd05lc1BOVFh1ZVo4bXVUQ1Ayb3FHanVSMlFnN1lBbV85RUpIZw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Journal – 18 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFBMeUNheHZfejg1cy00emxqR2l0ZmtHRFo3dTZSckVKNk5STUI2clVlRllud3Z0S1lnN1ZYYVE3SnctVVQzNVBGbFAwQVk3clBFbDRMQ2pwN2ZJaFE1LVVEb3p4OXlTc0FLRmlaX0tpSHpDUm80cFZCSW5mVjJiUUVrSS1CV3c1ZVppY05VTW9EX2UyNlhPQjJNdXpaM2t6WFF6QTdPcHhrMS1uVmJwMkJXdG1ZbHJpdlNfcWdRRE1QLThEYmR6VG5UM0txR1U?oc=5",
           "type": "press"
         }
       ]
