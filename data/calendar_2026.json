@@ -2029,207 +2029,21 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "1Password links November security breach to fake job interview",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 18 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 18 December 2026",
-          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 18 December 2026",
-          "url": "https://mstdn.social/@Hackread/117809084733419260",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUQwbVVIV2cyaHZRcC1tcnJfU3F4ajMzSmlfS1ByMUlUMEc4SEtVUi1meng1bzVjZGdkV1VLUUJ5U1hYb2I5Q3EzcmpFb1h5U0lwOWE2VV9jeGR3NXpVc0UwMFk0TmdHMktjLW5YbWd6WEkya3pkRnNDX2FKRFpya1BVNNIBiAFBVV95cUxOLUkxenB3QW9xd0RoNUpDTmVmeGxhVGVlODBlWWx3RGVaNzBiSzYyRTdIVFRWd1hIMXdXZWI5Z0FibHpQeFQ1LWVXZDgwYV9mSnVheXV1NlpyWTlfQ1YxOE8xZlJzYjBhOUpsMXpUZ1ZEM2FGUF9mWGpOUFNkbmdqWUlaSzEtTjlN?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Neowin – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3pMZHpwb2M3YWhSRWlMNGF5WGhTU1NmNFk3czIycFJzSUdRM21tRUlrOXl4MU1zcV9yLVN2VFZydWtUSkVOUy14ZE5WYkY3QzM5akF3RVlGaVZGSWRxQ3dSZGwwTDhhSUFSMVIzNzJGQkhHWFVleDVWOU1kQ3UwNkh6UEd1Q3l0NXRNRWlSTEtfc0l5TXNXamJkQVJUeWdxY3djcQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Coinbase Drops Identity Verification Provider After Customer Data Breach Decrypt",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Decrypt – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1FMUnQ0QkRLeExSMTB2aVZrUlc4ZVVabUN6UkJuYU14c2txclFzdXp6ajNreVIyM0RsNWo2LVR4VmMxdGlxaG1RMnJUVWFhenBMNVhkalRXT1pFWWJqajNXVjhoeGM3WTZPM1ZWcU95RzNKaE9veEtkZmZ0TXR5UzMxS2ZydUNqOVM1UnlmZU80M0dMb1ZN?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Crypto News – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41RUNhSXQyZDZfRDMtUVFuX3pTSDR5SEFkbTZJRV9KMnVGbVpiU0dtVUw0RlJ0by01VjZVQmE3VGNZdWh0VWxMcjFtekZ1ZHdWZ3VJay10MTRHSzBTN3pYOUdYYTVQR0NGSlE?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Defiant – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Bitcoin News – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzZMTzZKSG1QRklsNjFLSThvdHhtN2NqcW9MRjdYcENBZm1id045VnktcVp4UzBIMXZjeWFpNWJGRkVhS1BfZXpodTJLbjBjaTJTa0gyM2d1ZDhrNU9kOE9sWklacng5M2dRNlduTC1xR2dPRHF0V3JrRDRuSFBUZWtaWkp0UzkzaTdtSndpMzRNQ0w3SG9WekxhME45RVppajYyeDByWERpSzNGQzgxbXNYOWhVQQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Yahoo Finance – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDZZZ1RSeWNXTU8wSEpPelE0X253N2g3Vm1CX2ZrQlMwLTBBaWxpWG1xOTRjYzBoTS1veWFGNDhNNllXbndWSmF6YU5VZzJlVVZIME1vV0lxOElNNGd4TVJIR0VzX0RRT21TNUJ2bWQ2Q2NUUU40bjM1aGFSUjF4Zjg3bFpJdDE5Rm5MTFo5NlJraHFVM3NXalREY0RwblBsRTFwZGxoamFvOVVRZUZr?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Cyber Attack Hits Orlen's Operations in Three European Countries",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Cyber Attack Hits Orlen's Operations in Three European Countries Crude Oil Prices Today | OilPrice.com",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Crude Oil Prices Today | OilPrice.com – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXdwdVFKM3pBM1Z2eGd0WU81ZlJTSXF2cGN4bFVwV180UW44VjE5V0xpaGxBcWd2OHBNN1kwald1TTdBSGV2dzJFWkFkZW5zQzJtQXU1MkdEX2N4THcxUk5UVGV2VXdPcmtXbE96RWlwZW93UVNmMzFQSnp6NEJGYkJsanRGanVmaXlNX2lnbHE0TG8zc3pVaURoVFFHWXFuNXhuVkVxOV9OX2lkUGFyNkE3dWhIa2NqelFV0gHAAUFVX3lxTE1OVUdWcE8wQUtBSS0yeUxFc0FVN2E1UUs0LWNHZktqdmhqRHFSTWkyenZ0M0VrT2dWakhXRkRxcGVsYmg3R2ZSZG5kMDFaNDlwM3JoMnAxc1dWRUlGNXhvclJqSDE0dGZMUi04aGx6ci1kdDRJdktveU9HZUw1WEowRmtFdjRpSzYyZVlGT0dyNGRlQm0yeDVkN2tLNGdwZVVseFZlSDQyNHRtNjhZdlh2QkcxZERkOS1xMG9PejRFaw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "CEO Economy – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWdlczgtT2JBRVZ3UkxIQmg4VGZCa0dGWWZIdmhwMTFRal9TRXdYTTA4Yi1qa0V2cDl0dkQ0T1NNT2FIekpDaHUzcXpSckRwMUNtNk9PZTVnSnlSSjd6SUpCZ1JsTGFJX0VVTUs2ZEh5Y2xnWTBJak5ySExnR1d6TGZnLVhicXBGY3dWRzNJUUlLT09uX2Vwc2E1Z0dVbF9NRUx3?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Yahoo – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXp4VkR1WF9WTmttajR4b2ZzSkJmUnQwUDYtMHZ6V2NXVmZIbDB5cXA5TFVUNWo5WkR3Z0h5eUg0Z2ZHbmg0VUMwT2hzTE5aWXRydVN6Q1FYTXBuMmN6dHptOVZBRjVub1doVXJXMl9LWTZfcmI3TEliWHJKVksxblRNYXZ5ZVIxbHlQeDE2ZnI3bzQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "SOCRadar – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZaDlrVEVDQzBHalRIZnVfU084YWRTb3dXQlRGVDAya3pITzkyemhETzZrQnJiXzJJX1FkWV9uMmQyZ3cydTNPelF2dms5dTlNN19MdjM4M0tkTHhmVjFmaFBianQ4eU5vMzk1bFdFUm9yY28?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Suppliers scramble as Woolworths cyber attack causes chaos",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Suppliers scramble as Woolworths cyber attack causes chaos Fruitnet",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Fruitnet – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWlUVUtWYnRIeHc1T05EU0h0YlE4VmxaRmVYdldnQlNXXzhPMS1TdW40SUdPcUhxYmV3MV9HVV9Kckw5ZGFpV0szbDNPTjhGSy1DQm9taEttWkQ4eXRZU01PaTk2clIySHZKMDZEV2xGZWh4SFhycGdOSnJsSVBGOVI5M1FPbEgzZTdva1BkelNxU1lzTndzQXF0TlR4ejNBRE9Qblg5cW5CZ0QtQmdjSw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "1News – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMVdiVm1GQ2xReXVNOFA0U3h3NTQ2dGhOOHdEQURDY0RDYWhWelFIbHlvc0tud1JwUzYxMG9YVTllYWYwUXk1dV9xSTJJYWcxUG5vbms4cE9CNUNTOHR1UU9JMTFRcE81QjFXMkZrVnZKOVpnU2FrcFdma2R3cUI0U0RJdHdiNDJWNFVCaWItV3BaQ2ZJVk5KYWIwS2ctS3M?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Senior – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHFrRjZZY1RPaGRBaVN3Q3QtZjlDOTV3Q2tjWG5NNUFwNDNiOHJ4cGxvZG11eEoxZDEwYmFkNVc4WWZNTGF4QXZlNUNMYjRhbHREU1JkdmdwRVJlcThqMXNsbGNkQ0dtVTdNa09YY3hXaGQ3U1pRNi1HZTM0b042Nmg5T05xcHI5OU5WVzNidFRrcF9pTTV6Zmc1VUpCQ0ZRQ3lqckRpWQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Canberra Times – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHB3YWxQMC02aXdxcjlPR2ZYaHZYX3FYZGt2NXM1QVlSY2piOHhELWt6Sko2X05GTXdScy1kTU94SEdjSVpxc3hBN00xZHNqaEs0NWZkQjhTUXdRV1NWZXNXRGY1YWNWb1ZIeDBFa29KQ1V2U1VnQmIwRi1tM1BPZUpKVWZaSl9GYVNzaXMwY193MTk4VGcwdkZDeFhnd2J4d0RnbGIyYTVFQW1Y?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Five Valleys Urology Data Breach Lawsuit Investigation",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Five Valleys Urology Data Breach Lawsuit Investigation Claim Depot",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Claim Depot – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0ZMcVEyTFJuZGpocjFPdU04UThvdWpadjlCSHFpOWh0dnBETE5vR2U5eTZGUWU1cFZ2NWJjbDB3UGYzZ1kwWU5qMXUxOXllZlB0eldJUk80NWhMNk9FbEpWRE1aRDh4cU1PbFRmRnlrWEM4Zm9ITGxRRGtmYmFqTXRqMUhTdw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Claim Depot – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5U3hfSmhHdnl1ZkF0d1YzVnIxYVR0NktjVmpHaXRQbi03SVVfSGlxVkZPZEprU2dTRlcybzNRcW9VMmVmNW1jQTBYRW1xcEljWEgxOHhxNXdwZXVuZENLX25qd00yS18tRVBPeGN3blhFckh6UGc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Claim Depot – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeE9vUmcxWFFqQjRsdTFCeE56UzJqR0tQOGdJR1VZNE9JZlVVQW9MbTdaQTlTV2Faa3ZkMFgzWWlHYVJwX1VVTm55akhNR2Z4SW5vRDdFRENfQi16SmRIODZRVkU5cC1FaVk3SzFHcDZVZ1FaaVFFdDJ4N2Nad0Y2eXhBOE5ZZw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Claim Depot – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObkEtWFNIVXdUNDhPRWJBMUR5UjdBTUwxT0RxY1ZaZTU5MXJVQWRkRTczS0pVd3JxTndGWnRFUzVzdDFNQ1Uwa0wxYkFqZk9NMXNPWWZXVDVSQWVhNnhWS3dPY2QxNk9GT21udk9MLWN4Z214c3B5ZkV1aE1CTi14Nw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "added": "2026-12-18",
+      "company": "Orlen and Tauron",
+      "headline": "Fuel for thought",
+      "title": "Polish energy giants Orlen and Tauron hit by cyberattacks",
       "category": "outage",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "investigating",
+      "teaser": "Pump prices: unavailable. Pumps: also unavailable.",
+      "details": "Polish energy companies Orlen and Tauron were hit by cyberattacks that disrupted operations, including gas station sales in three European countries, and may have compromised data.",
+      "impact": "Fuel station sales disrupted; possible data compromise under investigation.",
+      "mitigations": [
+        "Keep forecourts able to take payments offline.",
+        "Segment retail systems from operations.",
+        "Prepare for state-linked attacks on energy firms."
+      ],
       "references": [
         {
           "title": "BleepingComputer – 18 December 2026",
@@ -2240,115 +2054,79 @@
           "title": "The Record – 18 December 2026",
           "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
           "type": "press"
-        },
-        {
-          "title": "The Record from Recorded Future News – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jOEp5Tkk3ZWNOeHNRZ29GSkhVamRwUUlWdWpmbWh2TGRVNC1oNElfMDhNclR2NUJJRW1tbkcxY2pWMl9samdBazA0eUR5UHNlTmZQVkFvOHJFRlhoYTFocVVSbUFkVmVPR01zSVNKOWt5N09YVWJlUF8zZw?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-18"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "UK cyber attack reports set to hit record high in 2026, privacy regulator says",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "UK cyber attack reports set to hit record high in 2026, privacy regulator says MLex",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "MLex – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMWMzRTZobkFjeGFaWm45bmNfblhQX2ZNU1BXZXUxNFhNOGZoeVZUWS1KQkVYMVdMb2xmR2VaQVFhWFZ1dVJTR0NsQmZqckFjWXAwNGRPSjhtZWQteUwycG9nRkkxd0xCQi1zakhqN192OW9wT1RlN3Y1UHJIRHc3VTZvVnpsTlc1YVRIMnBVb1hpRTZxSVhLZnlHV2ktb0h2MVV3LURvNTNEVjhrUUZlMnR2bU02bHRSSWhlbGVCN2VKc0h6WTlfZXFsOFBnSkg5T0M1dVdRX2dzUdIBWkFVX3lxTE9RUkhPS1ZVaDJwQjlFX1ZwcE9YVDZ0NkdHMkpOTU1tblZibks3X1BLYS05cEZJRFMzQzBpb1NRQVpwTTNQeEJTbGRQWmxIOHNlMDNZaktVaTlMQQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "MLex – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUkhPS1ZVaDJwQjlFX1ZwcE9YVDZ0NkdHMkpOTU1tblZibks3X1BLYS05cEZJRFMzQzBpb1NRQVpwTTNQeEJTbGRQWmxIOHNlMDNZaktVaTlMQdIBWkFVX3lxTE9RUkhPS1ZVaDJwQjlFX1ZwcE9YVDZ0NkdHMkpOTU1tblZibks3X1BLYS05cEZJRFMzQzBpb1NRQVpwTTNQeEJTbGRQWmxIOHNlMDNZaktVaTlMQQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Colchester Gazette – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOS15TGxKLU1DbnFiR0hQMEgtWVhsNEJHbE43OFZ3bFFUdE1pX25VRTFWSm9ONUw3TE84TVJyTFlrMTlvRzFxTU5aMWk5cm9rZ3NPaUNzSkx3ZmpBSFRKc1VjbElWMGtsYlNnOUtVMTF6cmVsVDhSR2gwS0ozNThSWnRGTnkwMHhQUEhmNzFoaUdWcTAwbFdLVndtYkJKdHM1d2NrVE8zbExkZWU2TE5vTF9IbXlNb29Ccl9MVlZn?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Port of Rotterdam traces cyber incident to missed update",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Port of Rotterdam traces cyber incident to missed update Port Technology",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Port Technology – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnprWVItMi1hV0RuZEZkcW10QmNhVzVBQjFOVVVFYjJKUENMRER2T0NWQXJibjVmTkd6NHQ4WFVCR2RTMDYwdEZORjNEUHJPWmNqSDRLWVhERnRGRS1RelZoMUN1a25nblZaSDZIQUY3OXhWYjM5eGtNM2ctbll4ZGYzMmZNZlVxVzlhUmh3TQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Port of Rotterdam – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2RrZzN1M1dlMHdJWmx4aThLZV9yUWI2eUY3eEhYSFczcjJiVlY3cWYxSXRnTDkwUzFYZndRVDRSNjBrcUZYR185NEFTUVdYanRBc21pRF9KcVNVWHVaVGF6dGlndVZpRlFCTWZreGdWSmV2N19VWmgtNGxqZFZJVmlLR1pib0tEa3ZEX2lCUDh5UnQtZF9uNWJWazFvZ1l0Zlg4ZmZJdkJaWkFvS2VLQWFvbmJzWmczdHc3eWVDNA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Data Portuaria – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMjlDck5KZzRaZzIyRm00ZV9rV21jM0lQdkE1dm9SekpqMTM4al9SeS1KU2xETy1tRjJZb2ZaUFRPWFAwNTVIejVyOFdIMjAwR29pdDdnQXVZSEdheW9YWWxabkhHWEM1OTBwT2t5VlBVYXphNFYxVWo0cDdYUzFPNTNlVW9IcHlpTEVjRVlrNFZma0lMQV93ck5RVjE0cm9SZWZlMERadWpyZFV3OFhmOFdnQ3NkRGcxX0VrT285anZheDBtNGlWOEtMZzI3d2VKVFZfZXNNZw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "IBU statement on cyber incident at third-party provider for membercenter",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "IBU statement on cyber incident at third-party provider for membercenter International Biathlon Union",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "International Biathlon Union – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORENrU1RhUkt0MXQ4RFQ4UkEtNEZQdXpDUFJwUE15UnVnYjZta1JWZi1JalRYUE1CV2pnV0VZWkdSZ0VUYS1wSWpNbnJCRUcxZDdfUUo4bU1adnV4MUFjSlZ4Z2x2d2psX2JCakU5N1dPYjNEOHRfSmxabmFYMGJzZWlFZ25aaDdOamhlYXF1QlFULTRMd2ZrVUhCazlzY21scEwwd3VXeHUzUzRWYWVKc3lqOWNiWG1nbXJSVlJNX08wWnlZRTYtOU9R?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Bloomberg – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3dKWGJETmJvTE1JZVZUMkljU2VPVTJ5WlRuODBZTm51YThrdXdFXzJsekJMM244bGpwNFBpaUxJQm5uLU9hUmhuVm5FbHVFOU1vRGtoN0VyNkt0SmhYSGNWdDU0OGtJRE1Ta0lzMk9lMzMtMHQtR08xaWpfSVNLXy1FYWhTVFduYUszUFB2NmVqOHRCSlhiY0ZKZWdJUGdRa2E3di1uMzdBUVlOSjNObGgxQQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Fenwick warns of 'security incident' as customer information accessed in cyber attack",
+      "added": "2026-12-18",
+      "company": "HMRC",
+      "headline": "Taxing times for 8.5 million",
+      "title": "HMRC hacked via unpatched flaw and never told victims",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Fenwick warns of 'security incident' as customer information accessed in cyber attack Chronicle Live",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "cve": "CVE-2017-10271",
+      "teaser": "HMRC always finds out. You, apparently, don't.",
+      "details": "The Information Commissioner reprimanded HMRC for failing to patch CVE-2017-10271, an old Oracle WebLogic flaw, which attackers used to steal data on 8.5 million people. HMRC never told those affected.",
+      "impact": "Data on 8.5 million people stolen; victims were not notified.",
+      "mitigations": [
+        "Patch internet-facing WebLogic servers.",
+        "Track years-old CVEs, not just new ones.",
+        "Tell people when their data is stolen."
+      ],
+      "references": [
+        {
+          "title": "The Record – 18 December 2026",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "Coinbase (via AU10TIX)",
+      "headline": "Know Your Customer. Know Their Hacker.",
+      "title": "Coinbase drops AU10TIX after ID verification breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Identity verified. Identity shared.",
+      "details": "Coinbase cut ties with identity verification provider AU10TIX after a breach there exposed data on a limited group of its users. AU10TIX said it detected the access on 25 November: an attacker used valid verification links from one client and a software bug to view data from other customer organisations.",
+      "impact": "Limited Coinbase user data plus other AU10TIX clients' data. No SSNs, bank details or credentials; Coinbase systems and funds unaffected.",
+      "mitigations": [
+        "Review what ID vendors retain about your users.",
+        "Test multi-tenant isolation in verification flows.",
+        "Have a fallback verification provider ready."
+      ],
+      "references": [
+        {
+          "title": "crypto.news",
+          "url": "https://crypto.news/coinbase-au10tix-customer-data-breach/",
+          "type": "press"
+        },
+        {
+          "title": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/coinbase-au10tix-security-incident-customer-data/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "Fenwick",
+      "headline": "Fenwick, fen-wrecked",
+      "title": "Fenwick customer information accessed in cyber attack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Window displays: festive. Customer data: on display.",
+      "details": "Department store chain Fenwick warned customers of a security incident in which customer information was accessed in a cyber attack.",
+      "impact": "Customer information accessed. Data types and numbers not disclosed.",
+      "mitigations": [
+        "Warn customers about follow-up phishing.",
+        "Review third-party access to customer systems.",
+        "Reset exposed credentials."
+      ],
       "references": [
         {
           "title": "Chronicle Live – 18 December 2026",
@@ -2360,124 +2138,7 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFBMeUNheHZfejg1cy00emxqR2l0ZmtHRFo3dTZSckVKNk5STUI2clVlRllud3Z0S1lnN1ZYYVE3SnctVVQzNVBGbFAwQVk3clBFbDRMQ2pwN2ZJaFE1LVVEb3p4OXlTc0FLRmlaX0tpSHpDUm80cFZCSW5mVjJiUUVrSS1CV3c1ZVppY05VTW9EX2UyNlhPQjJNdXpaM2t6WFF6QTdPcHhrMS1uVmJwMkJXdG1ZbHJpdlNfcWdRRE1QLThEYmR6VG5UM0txR1U?oc=5",
           "type": "press"
         }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Leon’s says cyber attack hurt Black Friday sales, but customer info wasn’t breached",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Leon’s says cyber attack hurt Black Friday sales, but customer info wasn’t breached Financial Post",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Financial Post – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR1RCS213RnY0SWxXMHFFWlhGQnVwTkgxV0lrZGxTQ3BWVmFEOXBheGZveUxYM1NIMUVod1NYOE1LR0o4blkyQ25zMkdpQ2ZtS2poT2p4WU5fTFQ4VzNtMkhUSTVQNGR4MGJ1RG1rTGM1SkY3OTNUTnM4dFhmVHZ4b3F1X3dhRU1H?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Furniture Today – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaW5kbEZQY19NT2JaY3ZyZUJxRnJsa2JVMk42b0RUUFZKQjlVelEtQTAyQmxlV3N5aUpLcFc4OUVDcVFzUFRwYUNVMzBCN2lRRjJsMUozUy03VUJCUVBUTWhOWGNwWlgxVGJQYmpqV0lIckUzcVFObjdKWkx6WXBOOFd3enhfMFR1RXRYVHJyMDY3STZkekhxeWQ5M3JGQWI5Y1ZUbnFxYVJOTEREUy1xVGZmMU1WWldTaEE?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Ransomware Disruptions, Supply Chain Attacks, and Mega-Breaches Define the Week",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Ransomware Disruptions, Supply Chain Attacks, and Mega-Breaches Define the Week eSecurity Planet",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "eSecurity Planet – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0tobTRGaEdTVVR6WTJDaTJZb3Frd2xNc2YwSmZid0xSNjQ5b2xyb2o5ejVZS3o3dHhfbmRDczU0Vmk4RUl2bGVBWGJSRTJ0Q3l6b2lwSVdmWm5ZMEkwTUQ2SjdjVDJRWnp2RnVtcF84Ymp3SnEyQ3czTWNwWUp3ZkZOUmZuT0xMclQxOUxVNkhXYWVWT2tyQS1Pa21iSUFUQ3pnaXZNM1Y0aDdVc0NfOTlEVWRHajVrS2x0UUZRWGpValk?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Cybersecurity Insiders – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHRJcm12NnpHalNsYmVTdXhlS2gxWFNVTHFVc2t1YkQxMXdyTlp4NmgzaTNONlFNTUdyejJlSVJzWDhDRHNhUnNHbVFzOVlJWjB6VEtzQVlxTzkwZU1lTlpsdzVfYWRNNkFyME5hSTFGWmJEQTR0MTJRcnNOeDlBYnNibWdSZFJseUFZVG92bGtDeS1LSXpIQU9mQ1d3bnY2OEM5dnFseE9vQ1Z0aW1xLWpqU0ZKUkxyN2tmZVMzTlVfaks5VkYwWWgzZW00YW9kTC1QSA?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 18 December 2026",
-          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-          "type": "press"
-        }
-      ],
-      "cve": "CVE-2017-10271",
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "DWP issues major update after cyber-attack as most online services return",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "DWP issues major update after cyber-attack as most online services return Telegraph and Argus",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Telegraph and Argus – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDlZTVJLMmd3MFI0R3hvN3Fvd3VKWExudFN2YklOVVBCS0JVeFRQVER2MDlYM1lncjlVbWpUcFBwdDVsQ3A4UGFraWZHWTV0QUVuMmpOMTV0ZjhDMzBERm14RE95R0lIbFVha0ZzSmo1MEJOcjhhRzllQldialBDRml3TTc3TnhUUkF0QjVYNnB5S3hKLUlZVUFFNDhscFpPRUdkMHFQeFJnYlkyQjdvM3ZsSmJkS0JXNlJFQ3g0NlJFZw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Transnet ends force majeure at container terminals after cyber incident",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Transnet ends force majeure at container terminals after cyber incident WorldCargo News",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "WorldCargo News – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDNOdTJwdzFxbzZUeHhTeHlabTh6blJ0dzlsRFB5WEswLXM3Mm13UEdHTnp4M3JhcTNYYmpPMGxkMlE2MnBpTUlTdEtlcVJkNG4wZjR0YzZ6c0NGcmh4OUtFYWh4dHFlVVkxUWthWWxxcWs1bnBVRk1mckp0alRnZmFRSTZVcWdYUkkxSm9pWW5JTklhaGl5N2hwZDlKaklYd1FqalJQUGtLU1FwcGExZ0JlRWdmRWM?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-18"
+      ]
     }
   ]
 }
