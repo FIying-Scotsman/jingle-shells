@@ -1385,6 +1385,30 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "added": "2026-12-18",
+      "company": "Kosé",
+      "headline": "Kosé-ly does it, attackers",
+      "title": "Kosé beauty consultation service breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Skin analysis, now with threat analysis.",
+      "details": "Japanese cosmetics company Kosé confirmed attackers accessed its DECORTÉ Personal Beauty Concierge online service. It has suspended the service and reported the incident to Japan's privacy regulator and police.",
+      "impact": "About 5,700 customers' names, addresses, dates of birth and phone numbers, plus 3,644 skin analysis photos. No passwords or card data.",
+      "mitigations": [
+        "Treat facial photos as sensitive data.",
+        "Delete analysis images once no longer needed.",
+        "Suspend services quickly while investigating."
+      ],
+      "references": [
+        {
+          "title": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/asia-pacific/japanese-cosmetics-giant-kose-confirms-customer-data-breach-following-cyberattack/4160241",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1870,6 +1894,136 @@
         {
           "title": "The Record – 17 December 2026",
           "url": "https://therecord.media/canada-alberta-cyberattack-data",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "company": "AMP Bank (via Simpology)",
+      "headline": "AMP-le home loan data taken",
+      "title": "AMP home loan data exposed through Simpology breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Your mortgage application has been approved. By someone else.",
+      "details": "Australian financial services group AMP said a breach at Simpology, a third-party provider whose Loanapp platform supports its mortgage lending, gave unauthorised access to home loan records.",
+      "impact": "About 4,950 people's identity documents, personal details and mortgage applications. Savings and transaction accounts unaffected.",
+      "mitigations": [
+        "Map which brokers' platforms hold your customers' ID documents.",
+        "Require breach notification terms from lending platforms.",
+        "Watch for identity fraud using leaked documents."
+      ],
+      "references": [
+        {
+          "title": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "company": "US State Department",
+      "headline": "State of emergency (IT)",
+      "title": "State Department takes systems offline over potential breach",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Diplomatic relations with the network: suspended.",
+      "details": "The US State Department took multiple systems offline while its Cyber Incident Response Team investigates a potential security incident. An official said no data appears to have been inappropriately accessed. It follows an earlier breach of the department's SHIFTS file transfer system.",
+      "impact": "Some systems offline during investigation. No confirmed data access.",
+      "mitigations": [
+        "Isolate affected systems before investigating.",
+        "Patch NemesIIS and other exploited IIS flaws.",
+        "Hunt for persistence after earlier breaches."
+      ],
+      "references": [
+        {
+          "title": "The Hill",
+          "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
+          "type": "press"
+        },
+        {
+          "title": "ABC News",
+          "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "company": "Leon's Furniture",
+      "headline": "Black Friday, blacker Monday",
+      "title": "Leon's Furniture cyber incident disrupted Black Friday sales",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Doorbusters, meet door-busted.",
+      "details": "Canadian retailer Leon's Furniture disclosed that it detected unauthorised activity in part of its IT environment on 27 November and took store and distribution centre systems offline. Systems were fully restored by 1 December.",
+      "impact": "Black Friday weekend sales disrupted. No evidence so far that customer data was accessed.",
+      "mitigations": [
+        "Plan for incidents during peak trading.",
+        "Keep stores able to trade with systems offline.",
+        "Restore in stages after checking for persistence."
+      ],
+      "references": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4684165-leons-furniture-says-cyber-incident-disrupted-black-friday-sales",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Nevada Health Link (via Vimo)",
+      "headline": "Nevada Health Leak",
+      "title": "Nevada Health Link data breach through vendor Vimo",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Open enrolment, open data.",
+      "details": "Nevada's health insurance marketplace said an unauthorised party accessed personal information through the enrolment system run by its vendor Vimo on 10 December. Vimo found it while investigating an earlier multistate incident.",
+      "impact": "Personal information of about 41,000 consumers. Free credit monitoring offered; enrolment deadline extended to 31 January.",
+      "mitigations": [
+        "Audit vendors after any multistate incident.",
+        "Offer credit monitoring promptly.",
+        "Warn enrollees about marketplace phishing."
+      ],
+      "references": [
+        {
+          "title": "FOX5 Vegas",
+          "url": "https://www.fox5vegas.com/2026/12/18/nevada-health-link-says-data-breach-affected-about-41000-consumers/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-18",
+      "company": "Barracuda Email Security Gateway",
+      "headline": "Barracuda, bitten again",
+      "title": "Barracuda ESG zero-day exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-151754",
+      "teaser": "The email gateway let in more than email.",
+      "details": "Barracuda Networks released patches for an Email Security Gateway command injection vulnerability that attackers exploited as a zero-day.",
+      "impact": "Command injection on exposed ESG appliances.",
+      "mitigations": [
+        "Apply Barracuda's ESG patches.",
+        "Check appliances for signs of compromise.",
+        "Replace end-of-life gateways."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer – 18 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+          "type": "press"
+        },
+        {
+          "title": "Help Net Security – 18 December 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
           "type": "press"
         }
       ]
