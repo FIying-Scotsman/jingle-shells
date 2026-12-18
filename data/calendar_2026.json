@@ -200,6 +200,35 @@
       ]
     },
     {
+      "date": "2026-12-06",
+      "added": "2026-12-18",
+      "company": "Transnet Port Terminals",
+      "headline": "Containers contained",
+      "title": "Transnet declares force majeure after cyberattack on container terminals",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Ship happens. Unloading doesn't.",
+      "details": "South African port operator Transnet Port Terminals declared force majeure on 6 December after malware detected on 4 December led it to take its Navis terminal operating system offline, disrupting cargo handling at five container terminals. It said the threat was contained and no company data was compromised, and has since lifted force majeure.",
+      "impact": "Cargo handling disrupted at five container terminals during the pre-Christmas peak. No data compromise reported.",
+      "mitigations": [
+        "Plan manual fallbacks for terminal operating systems.",
+        "Isolate operational technology from corporate IT.",
+        "Rehearse port recovery before peak season."
+      ],
+      "references": [
+        {
+          "title": "IOL – 7 December 2026",
+          "url": "https://iol.co.za/dailynews/city-watch/2026-12-07-transnet-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals/",
+          "type": "press"
+        },
+        {
+          "title": "BreachNews",
+          "url": "https://breachnews.com/cyber-attacks/transnet-port-terminals-cyberattack-force-majeure/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "company": "Nestlé",
       "headline": "$80M ransom, extra cocoa",
