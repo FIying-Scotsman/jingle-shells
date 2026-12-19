@@ -581,7 +581,7 @@
       "status": "confirmed",
       "teaser": "Auditors, meet your new auditors.",
       "details": "Deloitte's US arm confirmed that an unauthorised third party accessed internal data tied to US employee payroll records. The intrusion reportedly occurred on 21 September; staff were told on 10 December. Deloitte says client data and systems were unaffected.",
-      "impact": "US employee payroll data. Number affected and exact data fields not disclosed.",
+      "impact": "Payroll data of nearly 390,000 US employees: names, SSNs, dates of birth, bank details and compensation. No client data.",
       "mitigations": [
         "Restrict and monitor access to HR and payroll systems.",
         "Shorten time from detection to notification.",
@@ -592,8 +592,14 @@
           "title": "Tech Startups – 11 December 2026",
           "url": "https://techstartups.com/2026/12/11/deloitte-hacked-big-four-accounting-giant-suffers-cyberattack-exposing-u-s-employee-payroll-data/",
           "type": "article"
+        },
+        {
+          "title": "BleepingComputer – 18 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-19"
     },
     {
       "date": "2026-12-11",
@@ -1560,13 +1566,13 @@
     },
     {
       "date": "2026-12-16",
-      "company": "Yotpo (Liverpool FC, Wimbledon, Ann Summers and more)",
+      "company": "Yotpo (Liverpool FC, Ann Summers, Kmart and more)",
       "headline": "Yotpo-ver the place",
       "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source and Robinsons in Singapore. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
       "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
@@ -1588,9 +1594,14 @@
           "title": "Yahoo News Singapore – Robinsons",
           "url": "https://sg.news.yahoo.com/data-breach-robinsons-loyalty-vendor-111000741.html",
           "type": "press"
+        },
+        {
+          "title": "Canberra Times – Kmart and Aldi",
+          "url": "https://www.canberratimes.com.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/",
+          "type": "press"
         }
       ],
-      "added": "2026-12-17"
+      "added": "2026-12-19"
     },
     {
       "date": "2026-12-16",
@@ -2165,6 +2176,29 @@
         {
           "title": "The Journal – 18 December 2026",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRFBMeUNheHZfejg1cy00emxqR2l0ZmtHRFo3dTZSckVKNk5STUI2clVlRllud3Z0S1lnN1ZYYVE3SnctVVQzNVBGbFAwQVk3clBFbDRMQ2pwN2ZJaFE1LVVEb3p4OXlTc0FLRmlaX0tpSHpDUm80cFZCSW5mVjJiUUVrSS1CV3c1ZVppY05VTW9EX2UyNlhPQjJNdXpaM2t6WFF6QTdPcHhrMS1uVmJwMkJXdG1ZbHJpdlNfcWdRRE1QLThEYmR6VG5UM0txR1U?oc=5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "company": "Aldi Australia",
+      "headline": "Aldi-n a day's work",
+      "title": "Aldi Australia security incident hits supplier systems",
+      "category": "other",
+      "status": "investigating",
+      "teaser": "Special buys: one security incident.",
+      "details": "Aldi Australia said it is aware of a security incident affecting some internal applications and supplier systems, amid a spate of attacks on Australian retailers. It said no customer data was affected and supply chains were not disrupted.",
+      "impact": "Some internal applications and supplier systems affected. No customer data or supply disruption reported.",
+      "mitigations": [
+        "Segment supplier portals from internal systems.",
+        "Review supplier account access.",
+        "Brief suppliers on invoice fraud risks."
+      ],
+      "references": [
+        {
+          "title": "Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/",
           "type": "press"
         }
       ]
