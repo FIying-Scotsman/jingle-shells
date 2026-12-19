@@ -43,7 +43,7 @@
       "status": "confirmed",
       "teaser": "Your order of customer data is on its way.",
       "details": "DoorDash began notifying users that attackers used automated AI tools to exploit a vulnerability and access its systems. Data was taken between 22 October and 25 November and the breach was discovered in November. Users in the US, Canada, Australia and New Zealand were affected.",
-      "impact": "Names, email addresses, phone numbers and delivery addresses exposed. Passwords and payment cards reportedly not taken. DoorDash has not said how many users were affected.",
+      "impact": "273.9 million unique email addresses, per Have I Been Pwned (DoorDash hasn't confirmed a count): names, emails, phone numbers and delivery addresses of customers and Dashers. No passwords, payment cards or driver ID numbers.",
       "mitigations": [
         "Patch internet-facing vulnerabilities quickly.",
         "Rate-limit and monitor for automated abuse.",
@@ -59,8 +59,14 @@
           "title": "ABC11 / CNN",
           "url": "https://abc11.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/",
           "type": "press"
+        },
+        {
+          "title": "Engadget – 273 million affected",
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-19"
     },
     {
       "date": "2026-12-04",
@@ -1633,13 +1639,13 @@
     },
     {
       "date": "2026-12-16",
-      "company": "Brunello Cucinelli",
+      "company": "Brunello Cucinelli, Gucci, Prada and Loro Piana",
       "headline": "Cashmere, ransom-ware",
       "title": "Brunello Cucinelli investor website hit by cyberattack",
       "category": "ransomware",
       "status": "claimed",
       "teaser": "Quiet luxury, loud extortion.",
-      "details": "Italian luxury group Brunello Cucinelli said it learned on 15 December of an incident involving the server hosting its investor relations website. A group calling itself Emperador claimed to have stolen data and made a financial demand. The company said operations were unaffected.",
+      "details": "Italian luxury group Brunello Cucinelli said it learned on 15 December of an incident involving the server hosting its investor relations website. A group calling itself Emperador claimed to have stolen data and made a financial demand. The company said operations were unaffected. The Emperador group has since also claimed Gucci, Prada Group and Loro Piana, demanding a $1.55 million ransom. Brunello Cucinelli confirmed a cyber attack with no direct impact on operations; Loro Piana reported no evidence that sensitive information was compromised. The other claims are unverified.",
       "impact": "Investor relations site server affected; whether sensitive data was taken is unclear. Shares fell about 6.6%.",
       "mitigations": [
         "Host investor sites apart from core systems.",
@@ -1651,8 +1657,14 @@
           "title": "Il Sole 24 Ore",
           "url": "https://en.ilsole24ore.com/art/brunello-cucinelli-cyber-attack-has-no-impact-on-business-operations-AJRF0tnC",
           "type": "press"
+        },
+        {
+          "title": "SC Media",
+          "url": "https://www.scworld.com/brief/luxury-fashion-houses-investigate-suspected-ransomware-attacks",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-19"
     },
     {
       "date": "2026-12-16",
@@ -2199,6 +2211,57 @@
         {
           "title": "Canberra Times",
           "url": "https://www.canberratimes.com.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "company": "KNVB (via Sportlink and web provider)",
+      "headline": "Own goal by the supply chain",
+      "title": "Dutch football association KNVB data breach via suppliers",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Red card for the IT suppliers.",
+      "details": "The Royal Dutch Football Association said cyber incidents at two suppliers, its ICT provider Sportlink and the company that manages its websites, led to a data leak. Sportlink took systems offline, disrupting amateur matches. The KNVB has reported it to the Dutch Data Protection Authority.",
+      "impact": "Personal data of members possibly exposed, such as names, addresses, birth dates, contact details and photos. Number affected unclear; the KNVB has 1.2 million members.",
+      "mitigations": [
+        "Know which suppliers hold member data.",
+        "Plan for club systems going offline on match day.",
+        "Warn members about football-themed phishing."
+      ],
+      "references": [
+        {
+          "title": "NL Times",
+          "url": "https://nltimes.nl/2026/12/19/football-association-reports-data-breach-cyber-incident-site-provider",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "company": "Galaxus (insurance partner)",
+      "headline": "Galaxus far, far away",
+      "title": "Galaxus customer data stolen from former insurance partner",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Device insurance didn't cover data.",
+      "details": "Swiss online retailer Galaxus said a group calling itself Syntax claims around 450,000 customer records. Samples point to a former device insurance partner that stopped selling through Galaxus in 2024. Galaxus said it has seen no evidence its own shop or systems were breached and has informed the Swiss data protection regulator.",
+      "impact": "Customer records of device insurance buyers, with IBANs in later samples. The 450,000 figure is the attackers' claim.",
+      "mitigations": [
+        "Make former partners delete shared customer data.",
+        "Audit what claims data partners keep.",
+        "Warn customers about IBAN-based fraud."
+      ],
+      "references": [
+        {
+          "title": "Digitec Galaxus statement",
+          "url": "https://www.digitec.ch/en/page/cyberattack-on-galaxus-what-you-need-to-know-44777",
+          "type": "primary"
+        },
+        {
+          "title": "watson.ch",
+          "url": "https://www.watson.ch/digital/datenschutz/564989948-digitec-galaxus-bestaetigt-datendiebstahl-bei-servicepartner",
           "type": "press"
         }
       ]
