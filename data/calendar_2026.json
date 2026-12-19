@@ -581,7 +581,7 @@
       "status": "confirmed",
       "teaser": "Auditors, meet your new auditors.",
       "details": "Deloitte's US arm confirmed that an unauthorised third party accessed internal data tied to US employee payroll records. The intrusion reportedly occurred on 21 September; staff were told on 10 December. Deloitte says client data and systems were unaffected.",
-      "impact": "US employee payroll data. Number affected and exact data fields not disclosed.",
+      "impact": "Payroll data of nearly 390,000 US employees: names, SSNs, dates of birth, bank details and compensation. No client data.",
       "mitigations": [
         "Restrict and monitor access to HR and payroll systems.",
         "Shorten time from detection to notification.",
@@ -592,8 +592,14 @@
           "title": "Tech Startups – 11 December 2026",
           "url": "https://techstartups.com/2026/12/11/deloitte-hacked-big-four-accounting-giant-suffers-cyberattack-exposing-u-s-employee-payroll-data/",
           "type": "article"
+        },
+        {
+          "title": "BleepingComputer – 18 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-19"
     },
     {
       "date": "2026-12-11",
@@ -1560,13 +1566,13 @@
     },
     {
       "date": "2026-12-16",
-      "company": "Yotpo (Liverpool FC, Wimbledon, Ann Summers and more)",
+      "company": "Yotpo (Liverpool FC, Ann Summers, Kmart and more)",
       "headline": "Yotpo-ver the place",
       "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source and Robinsons in Singapore. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
       "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
@@ -1588,9 +1594,14 @@
           "title": "Yahoo News Singapore – Robinsons",
           "url": "https://sg.news.yahoo.com/data-breach-robinsons-loyalty-vendor-111000741.html",
           "type": "press"
+        },
+        {
+          "title": "Canberra Times – Kmart and Aldi",
+          "url": "https://www.canberratimes.com.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/",
+          "type": "press"
         }
       ],
-      "added": "2026-12-17"
+      "added": "2026-12-19"
     },
     {
       "date": "2026-12-16",
@@ -2005,27 +2016,6 @@
       ]
     },
     {
-      "draft": true,
-      "date": "2026-12-17",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 17 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
       "date": "2026-12-18",
       "company": "Nevada Health Link (via Vimo)",
       "headline": "Nevada Health Leak",
@@ -2191,433 +2181,27 @@
       ]
     },
     {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 18 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 18 December 2026",
-          "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-          "type": "press"
-        },
-        {
-          "title": "SC Media – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUJQc1hhYXFtYjlJVU40Y1JTUEFGU3RFZlFXWnBWWFQ4ajAzOUlpVU4xbGpnQU9hMVVOY3FkZURER0lwM3JZbkE2QUVQaDAzUFJsN19Nd05QRWZuSnFUWVRwZE9rcWg2dTZRRUZnakNESFI5aTVOTENDaThldVFMd0UyNHR2d3RYTEM5QTZyeUVHWEFNclBiTjMwQQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "https://www.big4news.com/ – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83XzFxdGI0OWxBcG1kVVFrdk4zbjVCam1xZUhhaVRmX0kyX0UtRlNxaHhzclp4cy1ES0pqU1RGWlFNcHlaM09BbkJUcU9KV3hkM3hzU29Rc1VuMGw3V2dicUt4b2hSaFlKUkx1bG1fdzA?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "https://www.big4news.com/ – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "DWP issues major update after cyber-attack as 'vast majority' of services return",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "DWP issues major update after cyber-attack as 'vast majority' of services return The Northern Echo",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Northern Echo – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamc0eVVYV0diM21MN1hmTkNMNk43cEZmaElkMmpjc1hwdkdJSHNuNk5KNG1uQmlwUmRUazZBOHh2YWFQcmFSYmdvQWtjckxGTGpobXlDMHV0YXRFaGlsQm5MQ1NhUWFWb01pYlp6NU1VWG1HWnVFN0NjOU9ub2h0YTdWRm9VZDJwcER1N2d6Y0VQejdBQVFKQmNqMGdFWWxZdkY2Ykgtaw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Leader Wrexham – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmpWRGtmLVN2dXE2MFJFajlWa1NJbWtzNU1wNHRsb1dPNjNhaVhCQnNUXzR0ZC1OTS1PbVI1SG9QQS1sWnRUeHlvR3lLUGtEQzFNdFNESHBBTGFISW1RX0tGM1lCeE9MX1FkejVWOUVVVGxTUnB3ekVSYmR0eFBWTjVmTlNrWGctbko2LXJ5emhTbF93WTJzX3NWaEw0MHdWNUxrQktzYksxYm4xU1NDMk9zOXM?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Worcester News – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUG1tT1Y0SVJsX3E1V1pDcTBMR3p0WTJNUzJXQXpnOG1yT081NklpWkIxYkgxZFFPbFlxMW1teDBiZmV0RHUtd0VTNm5OMkZEMTRaYnlxdWpzbktmRnV3TXFtMmF2aHQ2Vi02THFfZ0ZsaUo5ajNsR2lZSzZSY1ZaUkd4QmFIdURhbnhQS29BemFuUHVMb0lWRUQtenh5T09NeGVxSE9idzdCYUZ0MmFwQkROSFU5WXFo?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Reading Chronicle – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZWNGY0RvYXI5M1E5WnlxYmF2eVVrVVVRNV95eEg1aE5CVUxsdFBBYXVKT0kxWHJhdFdHRjFadTNJY0sxSDFRdnhjRkxlWG9ndklVV2JpQktQX3VwWVdCdDNoY0NuOHdrdGh6eEtrUERBVGZ4cDRPTW1SQkpYNmJxS25RZWtiMlM0U1hhTlpoTVBiRUVVZ282aWN3UjlWb0JXWlNIdXQ2YjRIWlFPMDY2bFRKSjFtLXNnY21XSg?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Salisbury Journal – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXB5SVBFLURyVXdiMFZqNXZSZ2pfeFhoazh2MjZxNS1jM1BiSjZQallIYkUzdEFsUHB6YnRYcjNLT2RYcjhjWUtTWlA2VkdiRVVxVWtIWXgxTWRiVGdmeDdpM29uYzFSbzlnSDJGdmRUQUhMZVRlODJSRmwxcU5SQjFtN1g3NDktSG4waEVUaThwQnY1TE5PblVHdEd1N255WktDdTdwZi1kRExBZlpzaXd2RmhCajg2MVBCNw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 18 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-          "type": "press"
-        },
-        {
-          "title": "The Standard (HK) – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelhNSEhuZ0FkUVh1SjZDNWJUQlM0TGdtOWlwYkZQR3BoZmRxX2F3OFkwWEhSanpCNU9rVWwwYmRRbzJNLVdoLWU2YnMxdGJ5VjFMRlN3M0gxc0FqU2hiY2NlSEdOc3g2ZmRjT18zV2lQUjZBdUZXVXVlME9YRHRrak9WeGR1ZEJBX200cFZTcm5yaHc2LTZKeVJ2WmVnZ0tTX1lObGQ0d1AxYXU2M2VYOTdrbWRvWnduMVA5VzZPSzdCdw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ET HealthWorld – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWi1LenV3cmlYWENGVWlyZWFQNGJERjN4bVdrYVc0QkNwRzBlS09yTXZYXzU2WFplWHMtOHRJOTlZS042Qy1nT0VGQlRSNk1pRzJkRTZmR2dJc01oQjllUjV2ZTRzX01GVzBBTHVrSUhUa1d4UnIweEZSUmU4MlZ2Zk5wWmRDSzM5akY4cXVuZGFKTl84LXg3UnZpNmxKMlRmdnREYy14TTdORWxFaTNfOTBkLU5rX25GYmJ1eUJ3bU1qRnd4cC1FTHdRWFZ5d3ROM3J1M291WWN6UdIB3wFBVV95cUxPeXRHYU1kcVZ5ZTV4YzZGQXRjNS02MDNUdk9Pc1RKYWtZZXNYXzl3VVhTRGhQZi1kdm1ZRll2bzVVYVA3X3ViMlVRYUl4bDFnSS1GeGdpYm5kRGdiZ2dzSWFOMDZYMUY0LVIxMHp1YkppY0Mtc3k2T0RuZHM3VFN1eTZkanNfbERxXzdtd28xblZlaWVUbjRTMzYtTTJHS2JPTjlFcHVkNGFYUzdsc3hXdTBtMlBFRE1WWHQ2cHJiMUw0V1VrRl9NSVNYYkMyaXp4c200eVVNZ2txSVdOMm9V?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "TradingView – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "1Password links November security breach to fake job interview",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 18 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 18 December 2026",
-          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUQwbVVIV2cyaHZRcC1tcnJfU3F4ajMzSmlfS1ByMUlUMEc4SEtVUi1meng1bzVjZGdkV1VLUUJ5U1hYb2I5Q3EzcmpFb1h5U0lwOWE2VV9jeGR3NXpVc0UwMFk0TmdHMktjLW5YbWd6WEkya3pkRnNDX2FKRFpya1BVNNIBiAFBVV95cUxOLUkxenB3QW9xd0RoNUpDTmVmeGxhVGVlODBlWWx3RGVaNzBiSzYyRTdIVFRWd1hIMXdXZWI5Z0FibHpQeFQ1LWVXZDgwYV9mSnVheXV1NlpyWTlfQ1YxOE8xZlJzYjBhOUpsMXpUZ1ZEM2FGUF9mWGpOUFNkbmdqWUlaSzEtTjlN?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Neowin – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3pMZHpwb2M3YWhSRWlMNGF5WGhTU1NmNFk3czIycFJzSUdRM21tRUlrOXl4MU1zcV9yLVN2VFZydWtUSkVOUy14ZE5WYkY3QzM5akF3RVlGaVZGSWRxQ3dSZGwwTDhhSUFSMVIzNzJGQkhHWFVleDVWOU1kQ3UwNkh6UEd1Q3l0NXRNRWlSTEtfc0l5TXNXamJkQVJUeWdxY3djcQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "APCOA UK data breach exposes personal information of Blue Badge holders",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "APCOA UK data breach exposes personal information of Blue Badge holders SC Media",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SC Media – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRzUtVHRRYmFBV0ZaVm5NX21HY0pwMHpUTURNYWUtdzhQQm82NzEwREl0SnhmN3JTOUstdHJfQk1ha3RzTHEzVmhXT1VxV2xqa09fQUJBRllWZWJURC1LOHJqSDA1cldMcnpnbzN0SklUVHFGTkJRLWNlQjVwMEVUMU8za2FYS3Z3UW9fWEJPdnpvck83NXpNM2hYc0ppbmdWNlpN?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Straits Times – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcS1WM2V1NWNOZ0ZFeTlITzVhMUpSbUk3T3NVb1JsdWQwQ3o0LUlTZ1UzRzJxVUMtZHZOS2t2SzFiaTNKWnJXYnhDazhaUTU0TlFkS2hZN0VRR18yd3l4eWxMcHpZck0tV1pIWEJXR1kxRmF2WjdWMkU0UEt5NG8wemtlMXFvRXBBbUxSRmJQQndQYkhONGRYM3NhdE5EUHI5YjNTTWc2dUJNSW9WbmpJUzYxVjBqdndfZ0VKNVI2TnF1TlRCUzEtVVJR?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "WJAR – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQSmZQNEM1Y0hFaEE3MEYyaVJoMEhBX0Nnb2V0eXlCWE1zajJCbk80VDBkNmpvMGVMWHNENFdEckl0eDhfSzBSeXc3QzhYSm1QSkc3aUFER3ktTkFtdFZlUjRjTF9rRzRNcTJqYXdiRmRDdThIT1hoLXZpWThOeUloVVQ0Z21JMi15WDBRN3V4VVlDWENfbWZRLUVIUTM3eWRZSjJJOGFDbklsSVQzTzlSTy1XaDRkblh2TW9tLUtGZkJEbjFXVE9kcWJtcmtzWFY4cjJUTkpxMFpPVFcxUHJhTkd2ajFac1lLczQxZEx4S3JGaWtYeTJiR0RxTHNVWVJEWjVkdzBjMGIxdHRWTXd3NEZzZV96YUZvWjJtaFktQjc4R3ZmYW1mYks2NWJ5MGxTd0JiaWJnRmtybV9wUUlTOW9tbHJ6bmpSWU5BaGdDN3ZCVDkt?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Data Breach: How Much Compensation Can You Get in the UK, and What Is the Time Limit to Claim",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Data Breach: How Much Compensation Can You Get in the UK, and What Is the Time Limit to Claim Reda KOHEN",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SOCRadar – 18 December 2026",
-          "url": "https://socradar.io/blog/cve-2026-143945-nodejs-json-parse-rce/",
-          "type": "press"
-        },
-        {
-          "title": "Reda KOHEN – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlExZERMeUVkM0lRSDg1X3BsOHBNRXRXdWxYamZxNjBMWXRya0hXMTR1R09vYlpLcnNOSkVYbXkxRVJiaTR2aFhUeG1KektCQW10emNXOGF6aHhhY245ZDl1dG56MTlpUEZoRzFSMzFOQ1lFNGxPX01jc19OZTQ1dUhsZGEtejRYeTdnM3FJcWdoekZ0U0lUdkRYUQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Gridinsoft – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04R1NSU0Z5MGJTRlBuNjk1V1A5dE9YcXFJMjBaRHJNOXFvMngxVllyc0kzS2tPX0dXajBGOFdlejNLVDQyRTRFcHlyMWZzTTgtRXdvelBhUU9XQS1TTGt1V0dyeXFpM3ZvejZr?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Woolworths cyber-attack: NZ customer data may have been exposed",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Woolworths cyber-attack: NZ customer data may have been exposed 1News",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "1News – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMVdiVm1GQ2xReXVNOFA0U3h3NTQ2dGhOOHdEQURDY0RDYWhWelFIbHlvc0tud1JwUzYxMG9YVTllYWYwUXk1dV9xSTJJYWcxUG5vbms4cE9CNUNTOHR1UU9JMTFRcE81QjFXMkZrVnZKOVpnU2FrcFdma2R3cUI0U0RJdHdiNDJWNFVCaWItV3BaQ2ZJVk5KYWIwS2ctS3M?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Senior – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHFrRjZZY1RPaGRBaVN3Q3QtZjlDOTV3Q2tjWG5NNUFwNDNiOHJ4cGxvZG11eEoxZDEwYmFkNVc4WWZNTGF4QXZlNUNMYjRhbHREU1JkdmdwRVJlcThqMXNsbGNkQ0dtVTdNa09YY3hXaGQ3U1pRNi1HZTM0b042Nmg5T05xcHI5OU5WVzNidFRrcF9pTTV6Zmc1VUpCQ0ZRQ3lqckRpWQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Canberra Times – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHB3YWxQMC02aXdxcjlPR2ZYaHZYX3FYZGt2NXM1QVlSY2piOHhELWt6Sko2X05GTXdScy1kTU94SEdjSVpxc3hBN00xZHNqaEs0NWZkQjhTUXdRV1NWZXNXRGY1YWNWb1ZIeDBFa29KQ1V2U1VnQmIwRi1tM1BPZUpKVWZaSl9GYVNzaXMwY193MTk4VGcwdkZDeFhnd2J4d0RnbGIyYTVFQW1Y?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Retailer’s late-night apology after breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Retailer’s late-night apology after breach NT News",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NT News – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRElJd3NtV2pYdnlPM1A4TjRqSUtnOEtMUUlQTDNDeVl2NHJSRktEaU1LeXdvaWhGR19UQ0ZCMWxSV2FPMWEwNDA0Q2FXYnVBWWwtVTUxOGV3Rzk1Vkp5TnhvYTFzWUR6TVpPZHRMNWxpT2xyemxVSWUyMTVmc0FHWkZYc2dYMWxQN0liWU96YVViWDJUVFljUGx0X0NITUNQdmloa2hNWHM5bG1MS21QOXpOdmV2d0J4RDc5U18ydWlGdWF5RUJwS08xZWpZWDJwMjJCWGQteW16LUdoZklvVDR5RQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Australian – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZE5kYUtZZWlRTkVlNFY5NFJIUXpBQndYRFBjTk1mXzFESHNrY0VxY09VNENHelhjWVJXMEhyLU41Wnhua2JrZlpHbUJpRGRfUHVncDAxZXhuWDdVVU9SM0JSWG9nOG8yLVlPY244YkU4S09UaHBjRGZaUW5pSXNPNUdxTWREeGliT0tEUGpXZVNVQ210V010VDdwMGlEcDRQU1lDTmp0N1BocVhWNGZaLUJhMlAxRzZwV1RNMlJYNEhrcElxaVM2NFR4WGk3VllQSmNjUnYxWnZRbFFLb2EycFNzc2pxVGs?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "News.com.au – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSE1vX2ZPalRCTU5JaGhpRW5vanNNTlV4QkgzczZfZ213QVNGeHdqcDNmdk1Yd0VmdnZJNDk5QTkzVWhXNTBHY1QteDZreFVYakNzelBrdkdFZ09hRUUxRFdVRnBHSkxkNUN6WXVfa3dOcXA1WEJLSmZVUUJKakxXMU1HZ2lveVhkb3dlOXk4alRNbHlYVXJMOXpwb25FU1p1ajYyWEgzNXl1aHVoMVhCUldESWVodlB3UHhqbVZiM2NKak5mRFo0bzMxcDZGaWx3X014eGlXTDduRGVvbjdZQkpIMEl3Wks4M0xJ0gHwAUFVX3lxTE9TQkpwNmpXQkEyVkRfbHlfa0o2M0dhSGp5aV93TGVKbENqN2Q0cjVCWE1JVUQzUmc1WEFLTkpCRGRUY1NLUjJPZmJfYVpXbHozWXAwdVZvQzdFV1JuX0plX2dwdFNrdnp2YUtxTnJvWTA2RktuTzhROFZVQkFzRGZFN1FQdjBPUUdVdmNBdkZBR1o5S0ppM2Q4TGlqQ2VUaG0wTjZuWU9oQnYzTkZVb0ZJdVFWTzVRc0VUbzJSV3BoOVQ0TGw3cWJ2Tk4tanJJbUV2LVNDNkd5WktFV3puLXNGM3dLMUNWRmw1RHJ3ZUF1Vg?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "IBU statement on cyber incident at third-party provider for membercenter",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "IBU statement on cyber incident at third-party provider for membercenter International Biathlon Union",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "International Biathlon Union – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORENrU1RhUkt0MXQ4RFQ4UkEtNEZQdXpDUFJwUE15UnVnYjZta1JWZi1JalRYUE1CV2pnV0VZWkdSZ0VUYS1wSWpNbnJCRUcxZDdfUUo4bU1adnV4MUFjSlZ4Z2x2d2psX2JCakU5N1dPYjNEOHRfSmxabmFYMGJzZWlFZ25aaDdOamhlYXF1QlFULTRMd2ZrVUhCazlzY21scEwwd3VXeHUzUzRWYWVKc3lqOWNiWG1nbXJSVlJNX08wWnlZRTYtOU9R?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ABC News & Headlines – Australian Broadcasting Corporation – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Kmart apologises after hackers reach customer data through a vendor",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Kmart apologises after hackers reach customer data through a vendor Daily Voice Of Asia",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Daily Voice Of Asia – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUt4MUFURGExMWhLc3ZLVENtbm1HOUU3d0hBUWl1azhDeUU5amRwQVlzVGdRN0RyUE80eUNHdzU0UWlVSVdvYjN6aWlDQ3pyM3Qycy1XbXoyTk9reXVzZXZTVEwtSEV3R2k1OVVwWDhKS2lwVUNFdl9iZklCQmdUOFpJd2ZINUZnemhXQzZuOTJ0LTRMNjg3MmdvaTRPRnpHV0Fj?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "SBS – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSG1YSWhDQnlsSFlPUGQ3TzBBLWx5eFNxSEJhcnd3UlZZVXBpSWdtTFJpaTBybzVxblItcW1GYTBBWkFnbk01S3oxX0w3MmczaEVNS2F0QURVb3QxUzZxSTRGY0phTEY4WGpxSldlbDN5cEtZNUV2RmU2WUtTYVQwcGRKTDlBTmpqcGZoZnlFVTZQYWQ5aUtNLUZNeVl2bGxBOWtIemtR?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Tennessee Adds Technical Requirements To Its Data Breach Notification Laws",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Tennessee Adds Technical Requirements To Its Data Breach Notification Laws Legal 500",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Legal 500 – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaTR2cjJidVptMG1taUZvb2F6bFB5elh5Q1o3YTNlY2ExT0RRVEpRaThXWTl1aFhxX3pUT0NjUktMazJveUQ0X2NwbzJKUWRZTHBWVDdXVzRweG9QaVRFXzI1RVF4TlBUbXVVVTluaVczSDlSblpQcmxhR3Rnakg0V2lDd2VyUHlib2lLa0xyWG93ZTdBZTFhM2NYQnN6LVZrbFY3ekdEYW85b2F1WDlSdy1CYVl6RnYwb3p3VElVYUJZSDdFTkhuRVM4ZnEyM1U?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Mena FN – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDJWcUZBXzVqSzdwR29jQnR4ZnhGZ2NfWWZ4LWFWa3pkRi1jeS16ekltTGpJanlWcTZDb1R0M200VU5OUmdTRE90c2ExR2NIdnRyZG5qSkUyX0hZXzN2R21TN0ZfdS15X2RpeDZnX0VsUG5PV0JSUGk4QWJtUkhhSTR6YTZZRHVBdzQ5ZlBDQUNQLVlyN1B2clNZNndRZnM?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Five Valleys Urology Data Breach: Health Data Exposed",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Five Valleys Urology Data Breach: Health Data Exposed Claim Depot",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Claim Depot – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5U3hfSmhHdnl1ZkF0d1YzVnIxYVR0NktjVmpHaXRQbi03SVVfSGlxVkZPZEprU2dTRlcybzNRcW9VMmVmNW1jQTBYRW1xcEljWEgxOHhxNXdwZXVuZENLX25qd00yS18tRVBPeGN3blhFckh6UGc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Claim Depot – 18 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0ZMcVEyTFJuZGpocjFPdU04UThvdWpadjlCSHFpOWh0dnBETE5vR2U5eTZGUWU1cFZ2NWJjbDB3UGYzZ1kwWU5qMXUxOXllZlB0eldJUk80NWhMNk9FbEpWRE1aRDh4cU1PbFRmRnlrWEM4Zm9ITGxRRGtmYmFqTXRqMUhTdw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-18",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "category": "outage",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Dark Reading – 18 December 2026",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "draft": true,
       "date": "2026-12-19",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Grocery chain Aldi hit by cyber incident amid spate of attacks in Australia",
+      "company": "Aldi Australia",
+      "headline": "Aldi-n a day's work",
+      "title": "Aldi Australia security incident hits supplier systems",
       "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Grocery chain Aldi hit by cyber incident amid spate of attacks in Australia CNBC TV18",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "investigating",
+      "teaser": "Special buys: one security incident.",
+      "details": "Aldi Australia said it is aware of a security incident affecting some internal applications and supplier systems, amid a spate of attacks on Australian retailers. It said no customer data was affected and supply chains were not disrupted.",
+      "impact": "Some internal applications and supplier systems affected. No customer data or supply disruption reported.",
+      "mitigations": [
+        "Segment supplier portals from internal systems.",
+        "Review supplier account access.",
+        "Brief suppliers on invoice fraud risks."
+      ],
       "references": [
         {
-          "title": "CNBC TV18 – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaldRV2VaWWthcUV1aUozVVVFYXpreURKY2h2X3hSVUR2UFB3aThqZkVIMGdtYWxkX3EzcmRDTFJySDdhRFM5Z3NUUXAzX09ZdGZVWFFaRGEyQ2NrWHpHdFVfLVRUdGZaQ0ZhMWlOUHFuaGhoSjZGSi1RY2M0X1d0N2VZNXgtWFc5d0c3YldXSEh1aVdFMFVWSDd6MkNfbXBOdWRwd1lWeE9jX1QyeTEyWnZIUWlwdkhiM1ZF0gHAAUFVX3lxTE9BOGVBMzc4V1VLOE1XUUJOMnBYeUpoNDdiS0xCbWVNVERYU0QxUFd4c3VjLS1rSWRyZDlhZF9VazZwWWw5SzZmUzI5OGs0WWZPcFNIWE1ucm5uTUE4YjdZbkp5MnJNdU5JOXBmQVA5MVlzb2RTZzEyU3hORkRycVh5OU85Rk43a3JDV21BQW5ZU0I2S2lEcktKcVVuSjBtN0g5M01WOE51TmRNODFxU0NEMHU5REpHbTJYQUZCWGJTcQ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Australian – 19 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS3pGaFRBU0Noamk5N29TWHNjWnppaUVsMk9EbVRHeHlkUlhxTGY2N3hLZWlWMWhGZGcwZl9jNjVoSEFjWGhmZnV1bG1NSUY5dXZwSS16YUlpQVhGckUzUG1MX3BoSE5HMU9ycU5ad3pSbWdLdDJTNzJDemczUUVVamJINEEzRXphRW5vWXc1MFcxYmV6WDlNc29oVkIxcVcyUW9GQkxjdWhkUmx6V2ttVnZHR1ktcldVZ2d5MFZ0LUphM3dxd1RjeUFMVGR1Y3R1MHk0WW02LTlrVHFoN1pRY2RmM2w4TVRBYTAteHYydE8xcG8?oc=5",
+          "title": "Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/",
           "type": "press"
         }
-      ],
-      "added": "2026-12-19"
+      ]
     }
   ]
 }
