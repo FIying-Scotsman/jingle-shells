@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 YEARS = DATA / "years.json"  # site's list of calendars
+SEEN = DATA / "seen_urls.txt"  # every link the bot has suggested; reviewed or dropped, never again
 SOURCES = ROOT / "scripts" / "sources.json"
 TZ = ZoneInfo("Europe/London")
 USER_AGENT = "jingle-shells-candidates/1.0"
@@ -269,7 +270,15 @@ def same_story(a, b):
     return len(shared) >= 2 or bool(shared_names)
 
 
-def dedupe(candidates, calendar, today):
+def load_seen():
+    return set(SEEN.read_text().split()) if SEEN.exists() else set()
+
+
+def save_seen(seen):
+    SEEN.write_text("\n".join(sorted(seen)) + "\n")
+
+
+def dedupe(candidates, calendar, today, seen=frozenset()):
     known_urls = {norm_url(r["url"]) for i in calendar for r in i.get("references", [])}
     known_cves = {i["cve"] for i in calendar if i.get("cve")}
     companies = recent_companies(calendar, today)
@@ -295,8 +304,9 @@ def dedupe(candidates, calendar, today):
         else:
             kept.append(c)
 
-    # drop claims and posts nothing in the news backs up
-    kept = [c for c in kept if not is_social(c)]
+    # drop claims and posts nothing in the news backs up, and stories already suggested
+    kept = [c for c in kept if not is_social(c)
+            and not any(norm_url(r["url"]) in seen for r in c["references"])]
     kept.sort(key=lambda c: len(c["references"]), reverse=True)  # most-covered first
     for c in kept:
         c["references"] = sorted(c["references"], key=lambda r: "news.google.com" in r["url"])[:MAX_REFS]
@@ -352,7 +362,8 @@ def main():
             print(f"{name}: skipped ({err})", file=sys.stderr)
 
     found = [c for c in found if in_calendar(date.fromisoformat(c["date"]), cal["year"])]
-    candidates = dedupe(found, cal["incidents"], today)
+    seen = load_seen()
+    candidates = dedupe(found, cal["incidents"], today, seen)
     print(f"{len(candidates)} new candidates")
 
     if args.dry_run:
@@ -363,6 +374,8 @@ def main():
 
     for c in candidates:
         c["added"] = today.isoformat()  # drives the "updated" badge
+        seen.update(norm_url(r["url"]) for r in c["references"])
+    save_seen(seen)
     cal["incidents"] = sorted(cal["incidents"] + candidates, key=lambda i: i["date"])
     calendar.write_text(json.dumps(cal, indent=2, ensure_ascii=False) + "\n")
     years = json.loads(YEARS.read_text())
