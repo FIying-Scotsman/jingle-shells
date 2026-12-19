@@ -304,9 +304,9 @@ def dedupe(candidates, calendar, today, seen=frozenset()):
         else:
             kept.append(c)
 
-    # drop claims and posts nothing in the news backs up, and stories already suggested
+    # drop claims and posts nothing in the news backs up, and stories with no new links
     kept = [c for c in kept if not is_social(c)
-            and not any(norm_url(r["url"]) in seen for r in c["references"])]
+            and not all(norm_url(r["url"]) in seen for r in c["references"])]
     kept.sort(key=lambda c: len(c["references"]), reverse=True)  # most-covered first
     for c in kept:
         c["references"] = sorted(c["references"], key=lambda r: "news.google.com" in r["url"])[:MAX_REFS]
