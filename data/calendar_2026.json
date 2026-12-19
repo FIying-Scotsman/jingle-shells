@@ -2193,6 +2193,73 @@
       ]
     },
     {
+      "draft": true,
+      "date": "2026-12-18",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 18 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+          "type": "press"
+        },
+        {
+          "title": "Mastodon #databreach – 19 December 2026",
+          "url": "https://infosec.exchange/@cloud/117814662073234595",
+          "type": "press"
+        },
+        {
+          "title": "Pasquale Pillitteri – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "ET HealthWorld – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWi1LenV3cmlYWENGVWlyZWFQNGJERjN4bVdrYVc0QkNwRzBlS09yTXZYXzU2WFplWHMtOHRJOTlZS042Qy1nT0VGQlRSNk1pRzJkRTZmR2dJc01oQjllUjV2ZTRzX01GVzBBTHVrSUhUa1d4UnIweEZSUmU4MlZ2Zk5wWmRDSzM5akY4cXVuZGFKTl84LXg3UnZpNmxKMlRmdnREYy14TTdORWxFaTNfOTBkLU5rX25GYmJ1eUJ3bU1qRnd4cC1FTHdRWFZ5d3ROM3J1M291WWN6UdIB3wFBVV95cUxPeXRHYU1kcVZ5ZTV4YzZGQXRjNS02MDNUdk9Pc1RKYWtZZXNYXzl3VVhTRGhQZi1kdm1ZRll2bzVVYVA3X3ViMlVRYUl4bDFnSS1GeGdpYm5kRGdiZ2dzSWFOMDZYMUY0LVIxMHp1YkppY0Mtc3k2T0RuZHM3VFN1eTZkanNfbERxXzdtd28xblZlaWVUbjRTMzYtTTJHS2JPTjlFcHVkNGFYUzdsc3hXdTBtMlBFRE1WWHQ2cHJiMUw0V1VrRl9NSVNYYkMyaXp4c200eVVNZ2txSVdOMm9V?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Standard (HK) – 18 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelhNSEhuZ0FkUVh1SjZDNWJUQlM0TGdtOWlwYkZQR3BoZmRxX2F3OFkwWEhSanpCNU9rVWwwYmRRbzJNLVdoLWU2YnMxdGJ5VjFMRlN3M0gxc0FqU2hiY2NlSEdOc3g2ZmRjT18zV2lQUjZBdUZXVXVlME9YRHRrak9WeGR1ZEJBX200cFZTcm5yaHc2LTZKeVJ2WmVnZ0tTX1lObGQ0d1AxYXU2M2VYOTdrbWRvWnduMVA5VzZPSzdCdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-18",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Is There a Cyber Attack Today? US Check, Dec. 2026 | GOS",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Is There a Cyber Attack Today? US Check, Dec. 2026 | GOS globaloilshock.com",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "globaloilshock.com – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakR4bWZtS0xlYWpHclRRQmJDWTZTZUxvYVI5aUtlV3AwWE1PWmpWZmJpYnpaN0xYTE5pcFJ0R3hOWmFtSzlCSXI3RDJlOXF1MUVXUHlhcmpsamFOODZiTG5WY2wtZkhJUnU0Rk1rb0dFUGNwMjRGVlpKRkYtSEVXTFRRMUNUOUM2SzVMYQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "News24 – 18 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFlhdWN4Y2dUZDV0SkVQZUU2dGZIcW00cUQxa3RkRTlVVlhqQTV2S2h5aEVwMlZLOGYzNGsycTN4bVlsYW5WUlhwdUJ0VW5SMU41UnRSNTM3c3RRVlYzVTVaZ0hXdjRaY3JTSlpCTGtOTnhINWVRU0VGWHdpbVNfZ1ZoOTl5Y0ZuSWR3anM5ODUxVDc5QWxtSzdmdllwdlQtTWh1TnVEU2Q2bUZjakwzLXVIV1VnVDM10gG-AUFVX3lxTFBFMkFSR2VqSnVGUFg1SWZoaEtKWXY1aW1VSWZIbi1aRk82dTItTlVGX1AyMFVlbWNnNGhtbFRFM2ttTFpjVVBiZ2NHVU1JUk1jVnZRNTFwMDFSVHdTQjZWU2pKdktsSm1vc1Eyc2tTQTNkdWtjam8wNl9POFoxM1VZMmpzbnlMWDFydHZfMmtXMVljLXZ2T251NzVzMG1EQ25RS09xdnpHakxUOGgyV0N5STF4NFlrNU1oUGZXeWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
       "date": "2026-12-19",
       "company": "Aldi Australia",
       "headline": "Aldi-n a day's work",
@@ -2265,6 +2332,359 @@
           "type": "press"
         }
       ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Alberta data breach could affect 350,000 people, provincial government says",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Alberta data breach could affect 350,000 people, provincial government says The Globe and Mail",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Mastodon #databreach – 19 December 2026",
+          "url": "https://mastodon.social/@itsalreadywhen/117815003118034537",
+          "type": "press"
+        },
+        {
+          "title": "The Globe and Mail – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Castanet – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEVfTkdtYTdKM2xuMGtmQnd1cjRrXzFlcDNkR0toX2czQ1ROOVpVOE9VU3RLU2VWOUZ1NVgzb3lmWFZqRVk2UTFuM2ZWdTdBTG9VWE80VDd4VjIwNWxlZGNBaEJGMEF1dlpIVkExeVJaTzhfSTBYOVFYNTRhMGpHcWtyOGE0enN1TzB5R28yaEZJYmRTQkdZM1Z1RmMwVUxfejBDUEt0OFQ5VHgy?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "CP24 – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcE94UHlQRnMwdmtTUHRqLTZTSDJoRmpJOGhRS21JTUlfWEdWdzZIQ1JXR0NGTzBZWi1kSGw0WEhKT3NJNHMxaldfbFZCdWJESXdGZ212NWxaemZuWDdVd2JXb3ZhSWN6VWxRVGhPLS1tWF9ONGZON1FtR2FueFRfN2ZjSjBrZFk1WG1rTmFwLUpXRDY5VzV2WTJtT1A0Tm5CQTNMSVJCOEtLWFE?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "LakelandToday.ca – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM1o1V1ZaVGlYN1p4T2tzUWF4WUVnSHlOd2ZnWnpqaE5ybHFoS0dMMHNVX1ZKUzZPeHJkeFoyU0pWa09td2lTLU5EaWs0SHoxY2RpMFFnaDdBVlFvampfRUt1TFBNVlduX2FIMkdsZGhKem1ZSHZFV25OclJoNnZUMnpqZlhmb05GYURwaFhELTYweDItZm5HS0lwY0RCckFOMkxaQ0R0TnNzTFBNUWVRdkVSQXFDSXd2anYxbXdxR2l3aTgw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Seedly Data Breach: Linked Bank Balances and Transactions Exposed for Some Users. What to Do",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Seedly Data Breach: Linked Bank Balances and Transactions Exposed for Some Users. What to Do https://www.misslobang.com/",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "https://www.misslobang.com/ – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTENGdk4xMUR5bkw5OXdMMmxoZG9JTkd0Ym54OXA5NUJpSmdIbTZVRnMxNnZ0NjFDek9QZkJuV2wwOUtuVTRfZGZaNExxTkk4cWhHYTRZcERtMmpab0JpT1ZBMWNmVXlySUJ0MjJsSnRDMlgtSmFMWDk5NW1hMThkRzNyd0Z2SVBfdWR3eTlZcw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Reda KOHEN – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlExZERMeUVkM0lRSDg1X3BsOHBNRXRXdWxYamZxNjBMWXRya0hXMTR1R09vYlpLcnNOSkVYbXkxRVJiaTR2aFhUeG1KektCQW10emNXOGF6aHhhY245ZDl1dG56MTlpUEZoRzFSMzFOQ1lFNGxPX01jc19OZTQ1dUhsZGEtejRYeTdnM3FJcWdoekZ0U0lUdkRYUQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "NDTV Profit – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUlENlN1QXkxRUxGZlBEVlVzM2JXTjJ4TmNyN0lpcEZ3WC1qS3RsMElGUGFJRjBfTWpmTzJJNVNsRllvODRTZDdQeWVGeGRvb2FmNElLY2xEbF9ONTFxSUFGejB4c20zVnF2aXowQ3k3V3NzUU1kYWJQQ2ZhcWdXWGRsZVNzSHVzQUxmYXFVN0M2NUNMSUZhbFNhSklCZlFNQ29XaWdpd0VIbUhBdV9NRVFoM01ubW9VNXFFWWQzSzJBNGRjOW9qaXo3eTZIVU1U0gHYAUFVX3lxTE9oUjdZRWdUbXBEY192cWllWkt1OG93NFdZT2lPazhXdjZ0X0dZNVdsYk91Y2hlN2lQYmpYR2d3SmdVRVlWM0dXN19fTDlyQnBmUmxHcGFMeVR3MlBfWURzdW9xT0JvQUYxZzhfQ1I3R2t1YVlPcFgwTUg2QXRvWVVDX2swOUxLZnNNSHlhWnZKVk5TQkN5ZTJSODJDdUdENjBldGc0TTY2ZEdFZjZYalFuZEVGNFNRcWhWak9meWl2eXlPMXNmYTNwYkR3TjRXUE1ycmQzb2VjTw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Bushwick Daily – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Fortune India – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjd5T0tPY2d2U0tVenFqVTNhYy1LOV9yLXR6U2NNVlFzTWhBdGNlUW1SVmRvSG1WX3QzX2MyeDE2WnJnR2FRSnJFb2JLR3VncGJsWW40Q3RxRzZESDlNa1RuWGJuRW5ZS1gyVEZCYllBOXJEaEJsX3JxdlVQQUJOUkJ4SGRxLUQ3aTVIaFZGSnZHLWEya1VyLTF4dUtwV0pYb0lGYS1yLUZKM21qTE05dURBSEhtUWZSQ3NhSUlwQ1ZneloyZ2l6LUNIcnpSWWR0M1J4M0xWdFhZc1hJQm1PMmRxa9IB8AFBVV95cUxQbFAyQU9JRGhMM0hkdWg0cHkzVWYzZVhranpNWGdpc29US082b1hnLVJhdzFDdTNZXzFSeHhEc0V5YVFveTRZbjdQTzJDUUk5OHVnWlA2V1FQejFIa1BIaTJ3djl4WXRiYmZRWTAwTUlMREY1Vm9YRHh0LTVwRDMySHpiVHJVa1hJSHI4T3g4NUNWRktnZUdjR1BROGNHRHM0ZlNabVk3YmdwcUxxSmxrOFk5dnVQdGpRUU02WENXdkkzdk5XQkQ0QmFqaTJpRk51QjBIRk5wNFJMUGtXMFhXaTF0d2RkcUtaSDVNMWhEWHM?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Wallstreet Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Wallstreet Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "SOCRadar – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NcWxEVy01OWtJR2I2WUlyOXJQenQ1aENxMTVweWNnd0NCVHV3UkFQTi1RYkx3QlpUaTNibDl5Yk9lZ0NJWDBKMElRLWRHRDhURHB1cWJsYTNkSW1MZGRFaDBaY29xOUY3Tzc0LUpzZnpfSjBPREtoNm1QcVk?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "SOCRadar – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85Y0tIcWt5dXFybUFFWHRqZTM1cU9BRjlEZUJubmIwZnJfdnFsTHlMcjZYNllDVHhmWXdTSW5fcUVyU09WNkphWC1Zd0tJbnFRRGhhX0tiX3lfdV9CMjg4bW9Xa3BRQkVkQzJGaUVOVkVYR2M5MlE?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "SOCRadar – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPalpPcE1velZmOWZHVF9lcElNeXBTWlJyTlhuUkxTN0NJSWVBMWZDb1JuNldPdGdrbjhJc1BpZGZ4ZzdNbG1yVUJTZWRSMFBVUGpWMFhIeENEZl9wNTN3aWpldWtKUWZuSEM1elVzMUhJTE5DWnBRVjlib3kwMGp2bA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "SOCRadar – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OYW51S09fQlZfSGdBVWFNd1c4Y2VSVHI4cGktR1U1ZEkwZ0NHTE5KUXFhV0dIUDVESEprZVVjWmQwT0xUY1NBc0MyTFZzMGdIbUtBWlZVcjRyWHphUlZPZVc4bjA2QWNVTzc4SzdjdW9YdE15cGc?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "SOCRadar – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WbGlCN2FOOEx2M2tKY2VQSHNHYVJGSGhnZEJVbndUeXRTY2xxSzRVb3dyX2NpWHZzLXpQLWVCNVZvNjFTRVJJdW91a29PdmMxME9UMENicHBEczljNGtRRkFTQ1M5WE9OR1M4WG5YVFdBRUc5a1Vj?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 19 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "type": "press"
+        },
+        {
+          "title": "Mastodon #databreach – 19 December 2026",
+          "url": "https://infosec.exchange/@cloud/117814184439407789",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Hacked before Christmas: Australian supermarkets struggle to restock after crippling cyber attack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Hacked before Christmas: Australian supermarkets struggle to restock after crippling cyber attack PressTV",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "PressTV – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbENRTHNuaDBGTGpEVnpSU0FpTWpralJ4RDRQUzJYd19iTm16VlNad2I5QndsR2k4X1NGUDNqUnJtUG9vZ0NMQVdDcTBVR2hwQ2YzekNpUzB0SFJaaGxLLUNlSTlqQ0NfQmdRRXFUSjZRUE5IR29HRlg3ejNrZzFZX2c2VUxfdllCVGh2ZWxldFhCOW5SUEswYmVFeWh0dXhIUnI2UHBQWkVHTEtfR194aW81Nklfd01fZGRxUzFHS1RRWlVzbDM5b09aZFotdG9PaDJtdzNpSW5lRWF4bkJZRmVqQjcwZw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Beinsure – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUZGaFNjWUY4T0pYQy1DUWxnS0lBX2RQMGRJcWdUQVpEWm1Tb3RXaU12SVNNVWJTdDM4UUNyX2U2UjdIU21RLUpxbzNKdEw3VFQ5R3c5c3F2d1BySW9YaGJjLUNRaHNlRnJaTUNFMWlvejgxNkIzeXNxNnAwaWpxTjdEMXhrRXJOSndnbkhRUzZkem1wVER4NjhyY3NSVUFKTWc?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Spain's rail operator hit by cyberattack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Spain's rail operator hit by cyberattack Gulf News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Gulf News – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNld0RE5kMEpWNlFCOFlMRzZ6SV9SZXhzREoxak9NNldlelplbWd4bE0wNHRidUVITTlrS2c5OTQxY1R3X2V3RnM4aWZVc3ZFZzlWMDRKVEdNMnlLckxDZkljUFpGZVdaeE80d2IwZHk2MzV0eDUwRTh1ZC1XSUFhSTY5eDZjcWNfbEhnYXZB0gGgAUFVX3lxTE9FX3hxbWF0NkhXNHpIUGt5Sk8zSWl6Q0pXM3RGd0JfeEtQaHdwbm5HSF90R3ZtVmwyeVBvcjR1UElaZFJEZFRIamhrdUhIYlFmNWIzbGs2aG1NcktNaC1UN2JMdFZucGxIVnFnejFsS1R2SWRwd2luem11ejBqSlNxSTBzbk54VG5VTXp6YlUtLWlEdzRRTmVEaU9uVENONy0?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "todoalicante.es – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNalN4SFNjajNpSURaSVh0eHJRSmFlbk5WQ2pGMzBEWDBFTVZDeWN2STdaZGxIckQtZFRLMHpralItajhIc2RMemVKUWNudDJCcGI2YWg4WHhjOVV0ZC1ISDljRTVXR3l2VlR0RGowTE9zazhrSFVsZ0Z2amxZa3ZGaHFRaV9SbUhBdXo3X1lR0gGTAUFVX3lxTE9qQ1ZUT0xFVjdvWFNWZVdBWThOaDdtOC1nVWpENkFFZ1RIQVYtTUl1dHZxTHBuMHhsYThVdXBuTFYwaDBPako4eTk5UjdEdmY4UkVOZnVSMnZmOEUxYXVOWE1nRndsR1E1SXIyQ0FwM3k4MjhYZGJRQUQyY21jR2pQYjZqMENIOV9TZU9oeWtRWUFNVQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Kentucky to receive nearly $900K in AT&T data breach settlement",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Kentucky to receive nearly $900K in AT&T data breach settlement WHAS11",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "WHAS11 – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWGlzZ2s1Rkl2LUVMM3NUMUJaakRLMlNmYVFjc1lPQVd2RmtGMWc4XzdYWVFpak91cG1YeUx2RUVSNXMyQzFFYUd5dnBSbDZlajNXb3NpZHBzWUlYVHBTc3RsS1YyMWlVQmRFMmRldlF5bGpKcnNNbENqX2dndGlDaVk0Y0xEaDF0dFpUV3c5ai1EYkc4S1NPYzAxOFVDTTdMRlB4clMzejhWckduLUlEQmJoNzRhcEtZUk5kZl9tQnNwWk56R0NBN3Ytd0phbzdWZTdGVmxxVndEUQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "WKYT – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGpuM2hyX0dHSm8tYjhNOUdFRTYtMk5veHdmUFlIYWxZdUdUa25OaXE1Q0h0LUI1Y1ZlaXBHV0hYTUxlbjdxcDRZNTBIOWhoVHpILUIyTHU1UW01Skd0N3RUeG01UWEwY05LZDE3eHRYVl8tclhtT2NVU00tblFnaXRJUnlQT0M0dVpmT183Q0dGSEk?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "DWP issues major update after cyber-attack as 'vast majority' of services return",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "DWP issues major update after cyber-attack as 'vast majority' of services return https://www.birmingham-now.co.uk/",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "https://www.birmingham-now.co.uk/ – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNjRncGpBaVEzLXNtRUpPOUZnWFAwSWI1bVVXclpyNFhNREtVZWdPb1BBd29iN1ZOYkhSN3E5TTQ4emx1RXQyM3ZLNk13UDI2dXZUX0twamg5V0JzZmVoSU9SSV82S1ZoQTNwNkNCMG9rTDRFQWc0bW9uMHpiVzVwc1BDS1NsS0FrZERzU3JoVmVBVVVMTkt3aXdWMENOcnlZM3c?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Artex Data Breaches: Why AI-Powered Hackers Could Steal Sensitive Data Without You Ever Knowing",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Artex Data Breaches: Why AI-Powered Hackers Could Steal Sensitive Data Without You Ever Knowing International Business Times UK",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "International Business Times UK – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zM21LQnp2RUZXYXdaUTJoc1dvaTMtak1TU190QlRFdVhVdkRlTGhpQTdjQ1RobjN0c3FfdGc5bUdkc0wwM29tOXlfOFZQLUktMVJnaVV1N0dVY1JYY1lCT3RrOVR6YWRTempXcEd4b3l4dWRZdk8tTWdnalA2MFk?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Preparing for emergencies when a cyber attack can clear a supermarket shelf ABC News & Headlines – Australian Broadcasting Corporation",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "ABC News & Headlines – Australian Broadcasting Corporation – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhoSjNVem90eUpXWDRVV1A5RmxUV2I2eXplWHpnNEkxbHVNOG1LRUNqTE1zZGhYQTJoVDkwN3pSbkxxZzcydVVRTFJZMmx5MDI3SE9WakVJanVXRmlndUN2Z0plWTFXYUtFcXRRUE5qN18tMEEzMzNZLTJsVVFrNnhmUW9RdzZULTBoa0hBb3JaYlJhb2xHYW41OXc2YkZPMFVMdGo5em1YQQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Wockhardt Confirms Ransomware Attack on IT Infrastructure Medical Dialogues",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Medical Dialogues – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGFVTEVBMEVEUjdMc2FOcUZoemN6eGhRX3pxdktyaTJxMlg5TDkzYWx4VG5iVzIzSVVxMXlibkxfVEd4cThscUpSZVNaTlpsVl9ESmN4cDN4QXpycV9mY29QcGFzN2ppaXJicTdyTWVYcm1kd2Jodm1ZZjVDbWc5MEJIYkNqQmRBWk43TW9MdlZzMU5xWXhoRUtSdVY4eG15N3ZfZUppQkdITzVtWVVsUmxTc9IBuAFBVV95cUxNWVp6TG9YN0pkdjdkeVJ3TWdEZjRkRkZ2WXZGcFN1b0RZTm53M2xPLVd1UDI2UDh2RWN4NDU4MUxlOVpGcnhUbDVMblBLMERlWUdOampoZVlJU24tc0diMTA3cTFJVm5KR3N5MWd0TzItWVNvQkJ2OEpOejh3UC1EQlZTcXhFcTRoSEtLdzNtQmpRQl9BU1Fic2ZKa2E2d1UteGJZSE9CMURwcG5CRUVUUTFUNWY5WEEt?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Oxnard Union confirms data breach two weeks after cyberattack Ventura County Star",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Ventura County Star – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOExra3Q4dFdtdTNOeVAxak9XdHFrcWJkLTVWYTQ2SzJraFJsVUNXM2pzbGw4VVRrRWs4Q0pVbVV6ZEN2dTVUSUdQR3pZejE3cl9NdEZralFiWkszNGt2ZUhVWjBLX0dwenlMU3dUU0JrcmhkM1N1MWVEejl5bm9mdTh3Y3EyYk5LU0ZQdTVpRVh5R3RUY0dJYzJhR1ZOVDdRUlRWWDZDdG1ScHZjSHdjaWlUVHlrNUJ6Tjg2enRsV1JGYmYzNzdJV2NWQjN4bnFwRVZ4NWNoOEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "And Now, The Maine Event: Mitigation Costs Constitute Damages In Data-Breach Case",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "And Now, The Maine Event: Mitigation Costs Constitute Damages In Data-Breach Case Legal 500",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Legal 500 – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZ3VYQ3lxNm9GMWgySC1UZWZ6WlowWW5vMVpCVWJ6Skh2bWQ3YzlQRWtyWC1kaHUyd0JVVmxpVWt0aV85ME1xZTkwUmhpWHFfeU4tV1FDajJLcXdlZjJtc2NRQnQ1dXp4V3pnVEtmanllQUE2RGs5djVTdU96VC0yVHpiX1U2QloxbTRweXFrcDNVbGpZOXpjbGJUT0x6WUJHM3R3amlWaElXUWNjWkI1TWo4ZzlmVlpNQXNNTUxvQ1gwZ3lfT1lNQlZqbWtvQ0V5akY2QXBaN1dfWS1oQ3oxVUVsdU1EeVlxWG5N?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-19"
     }
   ]
 }
