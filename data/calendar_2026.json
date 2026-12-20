@@ -2685,6 +2685,461 @@
         }
       ],
       "added": "2026-12-19"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-19",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Alberta data breach raises identity theft fears as criminal group publishes stolen records",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Alberta data breach raises identity theft fears as criminal group publishes stolen records The News International",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The News International – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaURrc3piZHAxOUNmcTZkZXhXYl9MZm5rUG85M1ZUSkoyaTdTbnN0aVlJU21EOXVYZlR3Zk5MckFycTJGYVFSWnRrQzVlNEMwdnpZY1ZkWm5vUVh6NUVxa3FObXJTUnVEOUhCOTQ2Z2VZM3JhLWZnWG9zRHNDclk0Uzh6QTJVbjZnZ3V0dUhBWEpWV0dwVjh0NmlIZWZCMWV2M2xwZUhzcEZ1MDJHN0U2RVpyMzVSazQ5M0tjZzQ1UEdsNEt0UDhnVHBteG_SAcgBQVVfeXFMT0VtV3U3MFpacF8tZUltZmtWUmswZjBXcWh5LUFGbDVJVnlrMmptMmlBZ0JnaGFOOHhRZXBUVGNVOFh3WUN2Ynlab2FXTWxiTnBsZDlrZVZHTjhWNXNrdUVSZW5FRXdkeVc3Rm1Hb1RuN0V6aEpPRkhOeTZmaURWNjFENERQYnVNampNQ1pCNVQ0QXVROG1YTTJueWQ5VVpNa1YzRFd5VUZISWVpR25TemIwV3NhamVfSV90RTY3UlZkb0hYRjVZUVo?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Gulf News – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMTRVd010ejgtcE9GbWFiRXZwZjdsVV9oaTgzZjhwNHNRbGViS2VQRG5mSzlfcjZQRFZUblpfYU1UODNGUXFnbDBXaW1ITVUwZ25jN2YzWlpPeWZCVVpRaVEyY1Q2MXQwUXpseU9lRWpwV2tyc09TSnJYYjJqd3cwVFlZT3FGckM1Snp4VUhjaGQ4TjM3ekUxS29DalZkM3BabFRQb242ektQMW9aMU9pT0NPV0TSAccBQVVfeXFMT1FBMjhfd20xT2tDZmFzR0QySEVUR1Z4OWhwVVFuMlNRS3JBZkFzY05ndzRJTXRXOG50NzhGRXVITWg3UUJQSmFzUWp5aXMwOEhNT0V4eDl2c2plaEMwU2ZnQmM3STVzelU0RGluZ2p1WFlmQkJtTzV3T244VWlKei05TEc1dUQ5Um91czktY191LWhDc1FSMnVMeENVLUxacEtRUm1RTDVvamNETkY0Mm9XR0UzX213eWJLa00yQ3laSXcyUVNiYw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Culture Alberta – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTlyaUJwTl9JMUVMV3JDOXBPWk5CR29YVGdIc0NvMmVGS1Nrd3VtMU91NFpUY09DTmRya05IMnMtQkZMa2ZYM0NmMkxKUG1Ea3A5UTJKZWJ1WWZDS3o4M2kzVmM1NkJKVzlEME82MGlrRVNfV0pDWlg1NDQyRnU5aFdxbE53T0JheXNPaE5FQ01rOFo4UERUZkhSSVc5UDVUREtkZmR2VDhjcjZkcktKM1M5dTNCdmp5TVVoMkFkck9DeGFrbHcxcE02TnFWNTc0bHdPeG92RQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "MLQ.ai – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkhENjd0V2JhQmRjTUJ0VjdPMWhPZHlZOGhFM1RxWUlIWnBobHB2c3FLWVV4bTRtdm1tak1lcWNjaW1nZGYyQUdvbVZ6c0JpSlhxV2RIRW02S0dmcE1sR3RwX0VpSWV6T21zSDY0S1h6VlFnR283U3RuVDE3VW1hcVozTVBZTHI4REdQYlNxSTh2aVJkQmRjVjNsTQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Cochrane Eagle – 19 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODVkX19HaXBFbnoyZG1mUDl0U0lYZHJXV1R1Mjd4N3I2b0FVbUx2bzRTTTdiMmkycVhtek1uYXB2LXVlbDBTZF9sV3U1NGs2SWpBTmhscXJDTW5zcE5jTEV3UDExT3VrWXpkUnJId0tJS3lxUUZmNHBidUNpdUxTYzhpUDFQamJKOFZ4WHdjTmZRRkJvQ2NJVzk3bUpfYWctY25uTENZMWdhR0l1Q3pJQXZfVDVvWlZ3MUVaNjRxRXRhRzRs?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Australia's department for national security hit by cyber attack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Australia's department for national security hit by cyber attack Sky News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Sky News – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW93eFJQMzdYZUVsYzE4aXJBeExMVE13cUd5T0tnQm5NSmxUQXJZMnpfM29pYS1WMklqR0lXN0RLQjd2b0pRTVhHNDlwZ2M5eDN5WjVteVBEclMycWJUOUQ4TkM3VXJUY1VSOVVqZ25QQVJPS1JORkRZaDVuamdLU3BwWHFYQm5fNHZEN2tDTU82bERQbXNPVTJBQllsdmNV?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Tech Digest – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYkZoN0J6NElrNGItbEpBOWhmRUdNN2NNaF9uWmxENThESU9pcTV4aG1NZy1aLTc4TEotdG5zOVFGYzJuZlhmT3JBT1FVcVZPd1JvQ1phQ1kyR25JVU1MSWNFUk5Ccm9mNmRXQ0pzVWZkRmxJTUQ2b1htOWhYZEZJQk05ekQ4eVFIYVhWaWxZUUVjRzBhRm1yNDUxOVNBdUhrcHhPNFFFLVN0TUlfdllPOVZRT2RwWW40TlY2bFJJU2tqNTRvU0RvVjNSZnl1OVl6bWRDZk1nMUFQbkJX?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Independent – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2FSbDRlbXUtM0NNVU5NRWloOG5FNFJxQzluY3pGajIzdVpFWFppczA3aVdZYmhTcVFLZFpMYlRWWW9yenJsQ1VFQkZHTVlDOUN0elZQZnduUDN2VzZ2OUpKM05HMTBBU1FIZkNudG53VmZMcXlFTmx1VzMyOEJUdmVMSE1SZlpuQ2RwSzBBT1o?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Reuters – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Forbes Middle East – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmJTVnB0TWFFYWxXa190c3Q4Q1ZEbW13Q043MXBQTUlFRXloV2wxZ3FMendFMmxFSVhSaW5IYXN6cXU0OFU0VDJ1dnlpRjFzd21hMTN2clVDa256V1ZSRS1BSF8tQ2FnakcyY0dpRGszd0hpUEtlTzRJTnJ1R3pIdW1GTTYyNDVQSFYxbmE2emRLZV9ORDIzeV9kY0l2dU5yREkwbGpTRDc0T2lqQi1aRHpROHc5S256N0JNcHh2QndyV29CSGFKMEVXQW9kVXVvVnl3dGoyeHdURVhiVHNkMkFBcElPS1B2Y25FaEpvcldPZm9MVVNKYUZiMjVSNGtkeWxsR19KZ2ZGTWlETl9ONzBwVlE5azdldXFxeGxYMlBRMFJW?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "BCCI statement on Bank of Maharashtra cyber-attack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "BCCI statement on Bank of Maharashtra cyber-attack Cricket World",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Cricket World – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXZJZ0pwc1drbXhlSldhazF3bWlyekp6bFhkNGdyc2hFSndmSnRLdVVMbEE0WWd4OGtjelBXV3lHZkVhTDEya1pJT1gta2I1N2Z5NVNRZ2Zqb0dWQnBmT2JRdm9xQVR1V09qc0ktUjVkNnB2V2YzbU1Ta3ZqZ3ltREtRVDUtMldZZ202Nkc1NzU5eENF?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "NDTV Profit – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX0g1cTBuekpKeHBRVWJrcUZWcUlpQ0RzYXd6NmIteHZuWXJGeV9SeWJRSWtZYmRBd2xQMWROT0tRRVVuT2cxdHJ1YVJhTEpBTWpjbERNUndZY3Uxb2NUclVXV1JFY2hBWllMeGpuanNaUDFfd3M5bTcxNXBiVnppVGJIRVFOWkdDR2RYemczX2ZxR3Ezei1QaGt5N0pfc1R1SDJ3V3VxZG5OSTVXMXVJbGVBT3gxUGFVaHJ3TU5lbUdnXzJWaTBaWUpR?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The New Indian Express – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGJkVG9NNVJIQWpKRWtnMVZUV0ZwZjYydm90Qlk5cGEwZmEtd0hzcmtUMS1KUGY0Z29fVGhFU0hEUl9oSk5kV2syYlR0a213OFY1dmVJbHJ4TXpJaVVBRDlKVVRWZmlkbkNEd2dPdVRZaU54WWUxckpMb1E4ZHJJZUNlazhYLTdaTUtTX3l4eVA4bFh4ZTNqVDhHZE12cmtqRHREVXhMZU11bmJrWG4zd2xGaGVBYVFITTVKS1hBcVloU2hjMGp2am5mcnp5ZTlEdGl2TkNYUjNCY2VrSDZmT01wOHFNV2s1Ql9v0gH4AUFVX3lxTE9UYjZqd2xEc2VYaWlPLW5GcjY0UHlOd0xNbDRncVYyOTdsVmhUREVjdW1YdW9Uek1pcTBtUEZiY3dGajhlaW5WbGxTRWZYMlgzNDg3RHdlbGphdG54eEhrR0xQTkRDaVpBcDhUYTFjRW5sVS1xYW0xVW1UWW8yZGVJZHB4bGxwQjNRbERHc09TNjRxdTJ6Z1h6a0YxcTFQb24zLXNzSGl5TW83b1NOWkJVQnFUOHZJTGYwcS1TS2pPNkt1WW1RaGx3aGN5Nzd0NUI5SC13azVIZS1mTkllbHQ4VUdCSGo2X1JqdlF0XzU4SmlfU2lnZ1RK?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Indian Express – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlBHQVJzcmVsUkpEckpETXh6NThmMkYzU2FqMjlVQ0MxZncySURxX19DQWt3VDdlTGJ2VkhNUm5NMHdUTU1xM3gydThmcmNBb01aQTA0MGFUVnFlNWVWcF9BRVZyN3laRnVqRjl3UGVYYXBJME03QmVBa0xWcnNaRUxkUmMwUXBSWm9qS0kzZktNbVRBU196NEtfMDgtWVhNV3ZjOTUxSlNZTEtheVNERm9YaXM3R0lWZWJ2bHR30gHEAUFVX3lxTE1YMEliUVBKODFnZHNfSVlJOG0tWmxlNTRickEwZHZVZUxCUmt2U25pamtON2lPUWFSRE4yMV9iV2kwN1RzbEhoMTJWYXNTTG5DWHhITEQzVDA4UlZnRlhqMkpxd1dEQlFUNFMtaVB4Y0toRFpQbHo3cG5sUGljUDNNOGZkMFNUVU9STi1zeWloMFlvbHlmbXZSUzU4OUpUOXAxSzhldmRCcTdTNFluQkVLSThVVkRFclYwOGRIYTdSVG1ZM18?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "www.indiagazette.com – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2pwQlk2QTJ4ektLdEF4TTJRM2N1elhPYUhyemlUblJSUDRqT1oySFp6UzBoT0NDbDRLZ0g3bXBlTDVrVTJwY0pOeFY3dG9CT2x3aFhWOFhYTkp5YkNwODBXc2RMZV9jalZqNzFwZHE1dUJrdEZvS0szUktMaDhOcDVaclczVGs0MF8wUmdyc0ZSZTdTeklmaWJWSG1iTGczMlB6LWptSV9Nb181OUpCTUxpMDZmZVhOcHFQSnFSRGs?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Australian Department of Home Affairs hit by cyber attack as wave of attacks continues",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Australian Department of Home Affairs hit by cyber attack as wave of attacks continues www.systemtek.co.uk",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "www.systemtek.co.uk – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVGxQWXVFa2ZJMGZQSDdaQ0RIUXdIMTZwMGUxeVZvUnk0VUdScHlubXZud0dnalhmY3NZQmczdE1FWFAtQkllYmRUeFNJVVk1ODBEa0VhaUVtZnJ4TnZDX0d6anQ2TTlDRGplRjlrelFPU2lxcFVxUTlZRUZ4blhUMjZhZVBldkxGejZMQTNEenpkQ1RqS21jMzhkZGlaNHhReDRpRms3cm11SnJjTGdDU0VGRnlQam0wRGg1X3U2d3pMX3VtMHRPSHJaRzBFV25aYnp2SEtCdw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Ticker News – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tUl85UGVyaV9hSVMyQVhFbFF5bmdoN1Rad2ZnQVlwbDhfMXFOSHowV085Z1ZOYkVkWEprWE5qVkt5cXh3LVNoNnJtY1A3aHQybHlmdkhuS05BUC1WenN3ZV9HZ1lkTXQ2LXRpWHc3bjJEeUtJQXF4blpTbUJTZw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Oz Arab Media – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZcU1tbVFwdXJIaURUcjVjcGNROXc0dnJVUjBSWkZNaEstTTdOY2tMd3p2RFo4bjJUVVZQb3BtVWxYcnprc2R3M0I0LW5OM2d4WVoxMzNBdnFMLS1zd0F1UDhOQlRRX3czaU81TmxuYXYxLVBuR3JJS3VnVnA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "SBS – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1U0Y1drRnhJMDN6WkF4QUdHMkZ0Z0d3Ny1BYXU1cFNMam5BOGNrc3lfNFlZR01VZFZSbmpDWWtxelM5NTAwYmpLMXZGTC1sMk53cWh0NlB5SFRmNTdqM211dWoxWFkyTlJEc210a1RDNkd1UXI4Q05ndTRRZzdYbTZQQ1lVLXNjWWx6dkswMmRqZmhrdENGNHVvVFVRclNIbHJKMmxYdl92WVlYRmVkYzVNQU4?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "UI investigates alleged data breach, says no evidence student records compromised",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "UI investigates alleged data breach, says no evidence student records compromised The Guardian Nigeria News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Guardian Nigeria News – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRTFEWm1XZy1DQXpQNGJZVGl4aUw3QXpwWlZ3QjV5b3lWRi0yRVVkVDEzMkN3anY3MnJ6Ri1XZjE3UHNMZGRGSmZURUU2TzVlRXQzZS1QY2hVclFVbzZleE53S2ZKM2N3VjJkQVFwa2J6V3o3dlNid2phRkZuR3l0WUU1VDFPRWlpdlVOcC1scFR2NzBNZjVOZ3lHTzBhb253Z0NhSnhHWW9tZw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Sun Nigeria – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNE5xcHc0ZGJZalp2SjFhYmRDNWs2UDdNdGVOMlJ1ZUdoZ3NsZjIzMWt5S0cwUGdnOWwtcU9HdHpTUlNkNlhZWUV5bXRjQzRvQVdOVmgxYU1fYktGQmYyRTU5d0NJcmYwSG9sMldxbkZPZkZVR3Rpb1dKUUZ0VDhqU29rUF9Vbkk?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "PM Parrot – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNdnNjWFpJS0FZRzIwSDd2VWFQOW9uWGNrOXJ6akxXaXQ5TlR5YjBDV0xicUp5WmRTMmtST0ktekhNUFZOUXZxT3hXckNBVU1vNy15aGh1a0VRM1dDUnlaVXNZcjlnTXhzVTVYU0RiM3F5YUFuTDdxTEFn?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "LEADERSHIP Newspapers – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2dReWE1OVIzVk9MWVZQWjRIM09pXzBaZ2hZbG5hZWZnei12TEl6cngzNnNabHJZaWZIa3dHQVgyZnktVDk5b0E3d1ozYV9CZGFFeERRQ0NPb3gwWU1jaEN0WFJBQ2pvV3VKRmVzc0tDNktzaU00Q0Zfa1M4OFp3eHltSlpEZVYzRHdqV2NHZTR3NFg4djhBX0lRZHgtRm8tdUJoQ1lXaUE0LTcwSU5IVw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Pick n Pay restores online shopping after data breach affecting 34 customers",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Pick n Pay restores online shopping after data breach affecting 34 customers MSN",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "MSN – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNmt4LTFZUG8tWEl5dXA3aEYyNGQxbVNTMW11a0lRUmNHa3hPZXpSanctZnRaZDJYS0ZkWHJOakFIWEhEdndzZjZRYUtoNjNfeUJNYkxEQzFfdEFHSVJjRDdaanNoakRfVjljenh3M3RmczhtMGRsNVNwYzg3UW9BTnh4TFpLaWpQdnFwT0hYOHdzSEtqd1dtaDFIbXdMUWhGN09nY19kcWttSXpxdUdIYjhsQnpRblA4WkQ5aEl3MmR1Nkl3ZklWS08tbkFQSkp2dDB6WjRLcGZJYnlQWXQ0bk9xazdsTHlrUWc?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "shattered.io – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnNfVVRvRVVSLVFHRFpNeVVuM1pOanRncXBXZkZIVGNDM0E2YlRidUtaM1Y4MFhSY2IxY3VTQ0FDZ3RPRDE5RDVzUjkyZm1vdm4zV1hwZ0tVMTJhT3N6SEphZTNiNVhmZlVOOEpHZFAxUnJCSmVNc2pfbWp6RzBRWUJIQXhTVGRPb1dyeA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "IOL – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEVsRVMyZTY2R0dMZHRrbEg2VGw4ZXpjOFRaT1JmdVNRNFR5NV9fUDdvbHRJR0otelJLMk9paHZrYU1oUFhSeW5odVZfeVhJNVVGRWEya01HMGdNRDlJWnVhVE42VzJQajhvak1tME1UNExjNF80cHBDTm83RlRrdkJqVGRyQnk1NzZyRFUzNEZhd1hyLUxkYkRHeWlKZ2g4VkVpMS16TGkxSVJCZVZnMmR2bE9RZjVZM3dDN3FR?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "South Korea's Woongjin ThinkBig Data Breach Widens to 16 Systems, Exposing Children's Information",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "South Korea's Woongjin ThinkBig Data Breach Widens to 16 Systems, Exposing Children's Information BigGo Finance",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BigGo Finance – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oM2I0ZGltLWxjSW5uRmlfQktvQXZqeWpQNEtnNUhlekJNTWR3M05udzlrcGYzU2ktR3pRc1FfbzFFY2JZNGUxMFpQUEowcV91a2tNQU1nanJnUGVrWHEtd3FRYWxfaWd1YkhaTmp2M2IwUmVjSGc?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "ECR – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenBqc2QyYmcwT3pxVTRmdGdsb2R0dW1WeEk5M0FxVmdkOWlzWk52Z3RwZDlhSFMxbF9KeTVPMjhyeFJxUE5rVUpadWZrLVRsV2I5UjhOaGp1a0c2SEYteDNOQ0NEdnA5NTAybjRHcHM5M0o4OU1Hbko3N1dxNEt1QkpLNVI?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "파이낸셜뉴스 – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rNGhDNjJaZ1kza0lTaUJWMlZ4QUJNRU93bm9zZVZqTTc3S1ZFWE40QlJFUnBkSngzSmZlTTJOZHVLRExydzc2MVU5Njd3TS1td2F6VmdIOUc?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Solar power scheme used by 850,000 taken offline by cyber attack",
+      "category": "outage",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Solar power scheme used by 850,000 taken offline by cyber attack The Telegraph",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Telegraph – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUEyVVdHYXZDMFA5YW80a1RzOXV3ZnB0Y2ZQZ1docFNRbDFTd1AzQ2Utc2Rtei1ibzRyUEpPSy1PZlN2MjRNazhwNlFBWVNjT0J2NmFsbFBvSkpSMzZfcVNhOFRjSFlMQjU4aHA3OTBSNmFhOTN2ODNWVlJld0tVRFVfTUVwa19XeWhTa1lvdld4V3pTZDViTzktUjZYWkFzY1hTc3lRbUNrUQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Nacionale – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3dQLU5fd1k5U1ZSMVcyZUhEajFkQWpJVFB6NnR0N2xzMWNrWl9VaWVyNTVYWnZPT3BHYm80ZU9oaFFoTHk3QVhmN2hnblhoVXJxVW5YX1ZyaHZBQ3VqVVluWXFhV3ZJSWJrUFRzWi1ERTVEczBqTzhPNlBmcGU2Um1ueUNtNjNuWjlmZERDWUNoLXJkTkw2SnFWZVNEUEZpT18zOWgzUklFQTduMFB4emdDbDJ4X1k2b0E?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Major energy company data breach exposes personal information",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Major energy company data breach exposes personal information Fox News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Fox News – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMW8tbnlKXzVZMlVQdDU4dE9oTE9ZSHFycVA1NnBDU0t3N2x0NlZ2aFBHamxPYVBBVFZQck9DOVRhUzZOTU1UUXlNTzJJTUFUNmxQUTZQNk1XdE42alpZV2hjVEF1cmRlb3ljcEdQMjVKcUloYzMyV2RnT2RwbHFTYmRmOG9NLUt1Nk5sSFdVZXo0YlZm0gGaAUFVX3lxTE1weUVQY3BjN25YNi1odGZoM3NnRWwtSFN4VE91a1JwWUh6cThiZnFwMkt6YURqVGNvUV9JQV9iRU9zZUlaa1pmbERZYmNWb2VRN0M5S0xYMFNfRzJaRllMZmk3QlZBZFZzczFVdWE5UVRnQXdLT0w1SURxT1RtMWtJRkppZjhXR0VKQlU5V3ZEUW1kR1hEZVVSSkE?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "헤럴드경제 – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6eDRtS1pnU2lKeXRGcEFmNVpUcnBsejhtcF9LV0duZ1lUODVOQndTbXA1Rm1SQUtLdFo1eTN3SURjOVlES01sb1AzMjJiODBvX0FJbVBYYw?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "MyRepublic Mobile Data Breach: Which Records Were Exposed?",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "MyRepublic Mobile Data Breach: Which Records Were Exposed? Gridinsoft",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Gridinsoft – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04YXFsNm8tVnJtRVkyRDVVVi1pdjV1T2hiTzJ4WWxyckFOS2F5RU9IVWVTZXUyaGdpbk9RRzJNQXlha3VHcGtLdFlHSWtuTXFReVJtRXNFU2hpRmJCSzN6eVhaTkNlY1F2UFE?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Lawyer Monthly – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83RGVTc2tUbjVFUFltUjJxeUZ1YktQYUMyX1JPXzNyalFCVXhLZ3dhVXdFNkNac09wcVZ3Rkw5X2dHTVVNY0kyeUpjQjVocDRaRlV5dUR1d3ZEdnJYVXAzSjJmcl9JdGdBWlVieTczcjFpMmh0NEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Artificial Intelligence Hacking Surge: After a Supplier Data Breach, Can a UK Business Claim Against Its IT Provider",
+      "category": "supply-chain",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Artificial Intelligence Hacking Surge: After a Supplier Data Breach, Can a UK Business Claim Against Its IT Provider Reda KOHEN",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Mastodon #ransomware – 20 December 2026",
+          "url": "https://defcon.social/@darkeye/117818587938143120",
+          "type": "press"
+        },
+        {
+          "title": "Reda KOHEN – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMFZGNTBCbEtwTE9fa1Frd1dqcFQwMVdRQWl5VWU2d1QxS1h3dXlxWm1QVUQ0UEZpSVo0TTRBeFBrVHoyaFVzdkVMQWsyTUtmc3ZPUTNXWF82SXVXTktVajdvT0N5SDhoWF96VkpuQi1BMzZiX3RqeHJYdVRDMDRLWUJ2eXpBUG5MSF9RVTJ0QXJyTlNFcXkxdUhrUFFSc0VxUS14S3VUMjdBTDBjeFNveWtsOGlGdWNfUnJpelc3TW1NNzhG?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Coles issued cyber attack warning to Woolworths weeks before doom",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Coles issued cyber attack warning to Woolworths weeks before doom The Australian",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Australian – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelNoTmZPc1pKdURja2FRZXBtU0tManpUV2FsSFRkX3ZDdGw3V2lROFJRRk5YQm1OcHZMelBXazlxaGVyVTdsdlhDcXoyOUJwYXdseFhPdEZOLUtGSklOZ01LMnp2Z3pOSnE2TnREbkJEMG80OVRoUDlYUzd2RWpwM05MZm5xSVMtbnAtSWFkVnlLUk53TFBPc2VMdUxuTnNuWEpPUURPOEpqOW9pNUxEQjNCZ3Q2ODhObkF2QjFhbWFIQkVpUUYtVmo0MEF4V2JGbHdfOHp4eHhEdE5qUVIyYnZkMU5WeUl2V3RueHhTSUsxRjFzaXBzRVhIYVJlTVIzZ0E?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "7NEWS – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkQzQjM1aWRTbnlLcUJiUThWbmUtQlU4YXE2ZjVST1dNcjEtZ01tdGRYQUQwRS1oN01zNkpfSUV6NHRsR2ZLUGlJaTRuLUVmV1FTRjEtYjFjekMzc01rUG9Qb1VyOFVDbDVvSXFMRU9Kc1Q5RktnNzZpM0EzQWlXSl9hQl9td1o4cnZUTXNNWmV6NkhaUmFGMTNDLW9KRWtrYy0w?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "BPI takes Vybe app offline after possible customer data breach",
+      "category": "outage",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "BPI takes Vybe app offline after possible customer data breach Newsbytes.PH",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Newsbytes.PH – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWEpmMFZOSmNZSVVESlBRckNJQjdFc2lDMTFKTUFfS1F6cjc1ZUZLNTZUa2M3NWl3Vjg2TUNQd3B2N1pINWJqTUtYX1FVZDVBRzU5anl1MFBhLTNuY09mX2UzbjBNV3lHU0JGR2JIeDBPS2VVSm15UzZFLW4tbjVMN29nWFRNX1d3N3psQW5lbE1wYTZhcWdBU180cw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "FOX 26 Houston – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FM3NrQm5fZGk2LUZGTVpZdTVQSkpqbERsZVNFS1drV21DMkNwLUEtTllZNUtPM0otdTlYRTQyUUNGa3d5QUhCc3pYQXJtY2VJUi1RWkFYdm5nOW55WnpodUVpSmQyZ9IBa0FVX3lxTFBfdjBYYjgtaUVlZEsxZFR1SE1HU3hRclJxUVAzNkRkclBUYVRRVG1VcWpHNGhkT3RxdDRGel9hdUVvSEI5ZVdjbnBWTkN1NnByMlJyWjhoVWFSWHdCT2FpNjVMZjUxdDZYdVpv?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Ransomware Victims List | RansomwareRadar",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Ransomware Victims List | RansomwareRadar SOCRadar",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "SOCRadar – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-20",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "DWP issues major update after cyber-attack as most online services return",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "DWP issues major update after cyber-attack as most online services return Bournemouth Echo",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Bournemouth Echo – 20 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXBpZk9QVzRFT0tQckZZNHlsZmdiOGJfQWdMN0tieEhuRTlaNzlJeVNZM0VpSmJhY1RFOFRoenl2d0RxWUwxSHBfYnFmVkxER0xEYzBfMDhzUnpvZExKNXo2S3VTRUtJWHBXVDBlRWdGeElnaWd3UV9BRGhwalBYbjU3R01xTnhYYV9JUjhaMUNKVVpaWlVLdlhCRE5UWDhyanNN?oc=5",
+          "type": "press"
+        }
+      ],
+      "added": "2026-12-20"
     }
   ]
 }
