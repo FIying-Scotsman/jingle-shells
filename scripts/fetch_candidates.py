@@ -25,7 +25,7 @@ SOURCES = ROOT / "scripts" / "sources.json"
 TZ = ZoneInfo("Europe/London")
 USER_AGENT = "jingle-shells-candidates/1.0"
 LAST_DOOR = 24
-MAX_CANDIDATES = 15
+MAX_CANDIDATES = 40  # most-covered first; the rest are dropped
 ATOM = "{http://www.w3.org/2005/Atom}"
 TODO = "TODO"
 
