@@ -2005,19 +2005,19 @@
     },
     {
       "date": "2026-12-17",
-      "added": "2026-12-20",
+      "added": "2026-12-21",
       "company": "Government of Alberta",
       "headline": "Alberta-ted records",
       "title": "Alberta citizen data stolen in cyberattack",
       "category": "data-breach",
       "status": "confirmed",
       "teaser": "Five million Albertans, one bad Wednesday.",
-      "details": "More than five million residents of Canada's Alberta province were warned of a cyberattack on the provincial government that exposed personal data.",
-      "impact": "About 350,000 people may be affected (province's 19 Dec estimate, may change): names, dates of birth, addresses, Alberta Health Care numbers and Social Insurance Numbers. About 500 GB accessed; a criminal group has published stolen records.",
+      "details": "Alberta's government said a criminal group stole 523 GB from a government training system that held a mix of real and made-up records, and posted it online. All of the province's more than five million residents were warned. The group has not asked for a ransom.",
+      "impact": "About 350,000 people may be affected (province's 19 Dec estimate, may change): names, dates of birth, addresses, health care numbers and Social Insurance Numbers. No evidence that other health information was exposed.",
       "mitigations": [
-        "Watch for government-themed phishing.",
-        "Segment citizen databases.",
-        "Monitor for bulk data access."
+        "Never use real records in training or test systems.",
+        "Tighten credentials in development environments.",
+        "Watch for government-themed phishing."
       ],
       "references": [
         {
@@ -2028,6 +2028,11 @@
         {
           "title": "DataBreaches.net – 350,000 Albertans",
           "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+          "type": "press"
+        },
+        {
+          "title": "Insurance Business – 18 December 2026",
+          "url": "https://www.insurancebusinessmag.com/ca/news/cyber/criminal-group-leaked-albertans-sins-and-health-numbers-in-government-hack-province-says-601646.aspx",
           "type": "press"
         }
       ]
@@ -2105,6 +2110,35 @@
         {
           "title": "Seeking Alpha",
           "url": "https://seekingalpha.com/news/4684165-leons-furniture-says-cyber-incident-disrupted-black-friday-sales",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "company": "Government of Nova Scotia",
+      "headline": "Nova Scotia: no-va security",
+      "title": "Nova Scotia government and health files stolen",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Have you tried turning your suspicion on and off again?",
+      "details": "Nova Scotia said a hacker posing as IT staff persuaded a government employee to click a malicious link on 30 November, then took files from an internal system used to share data. A ransomware group claims to hold patient information; the province says it does not negotiate.",
+      "impact": "17,007 files from the provincial government, Nova Scotia Health and IWK Health. No personal health information found so far; the review continues. Clinical systems were not compromised.",
+      "mitigations": [
+        "Give staff a way to verify IT support contacts.",
+        "Limit what one account can reach in file-sharing systems.",
+        "Rehearse social engineering reports."
+      ],
+      "references": [
+        {
+          "title": "Global News",
+          "url": "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
+          "type": "press"
+        },
+        {
+          "title": "CTV News",
+          "url": "https://www.ctvnews.ca/atlantic/nova-scotia/article/potential-cybersecurity-breach-on-nova-scotia-health-under-investigation/",
           "type": "press"
         }
       ]
@@ -2299,6 +2333,30 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "company": "Yazio",
+      "headline": "Counting calories, not intruders",
+      "title": "Yazio breach affects 26.5 million users",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "26.5 million served.",
+      "details": "German calorie-tracking app Yazio said an attacker used compromised technical credentials to access an internal analytics environment on 15 and 16 November. A Texas regulatory filing published on 18 December revealed the scale.",
+      "impact": "26.5 million users. Depending on what they provided: emails, names, dates of birth, weight, height, dietary goals and billing information. No passwords, full card numbers or bank account numbers.",
+      "mitigations": [
+        "Keep identifiable health data out of analytics.",
+        "Rotate technical credentials and limit their scope.",
+        "Watch for fake subscription invoices."
+      ],
+      "references": [
+        {
+          "title": "CyberInsider",
+          "url": "https://cyberinsider.com/yazio-data-breach-26-million-users/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "company": "Aldi Australia",
       "headline": "Aldi-n a day's work",
@@ -2469,6 +2527,35 @@
       ]
     },
     {
+      "date": "2026-12-19",
+      "added": "2026-12-21",
+      "company": "Golf Australia",
+      "headline": "A hole in one (supplier)",
+      "title": "Golf Australia cuts off club software after unauthorised activity",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Handicap: third-party software.",
+      "details": "Golf Australia detected unauthorised activity involving a licensed club software provider and disconnected all third-party software from its GA CONNECT handicapping platform on the evening of 18 December.",
+      "impact": "Scores from club software can't be submitted for handicaps. Whether golfers' data was accessed has not been confirmed.",
+      "mitigations": [
+        "Change GA CONNECT administrator passwords.",
+        "Be able to cut off suppliers quickly.",
+        "Limit what connected software can access."
+      ],
+      "references": [
+        {
+          "title": "Golf Australia statement",
+          "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software",
+          "type": "primary"
+        },
+        {
+          "title": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/was-golf-australia-hacked-ga-connect-handicap-scores-third-party-software",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "added": "2026-12-20",
       "company": "MyRepublic",
@@ -2512,6 +2599,54 @@
         {
           "title": "ABC News",
           "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-21",
+      "company": "Eurostar",
+      "headline": "Mind the gap (in the supplier app)",
+      "title": "Eurostar passenger data exposed through supplier app",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Please keep your personal data with you at all times.",
+      "details": "Eurostar disclosed a data breach after intruders accessed a third-party supplier's app.",
+      "impact": "Reported to include passenger names, emails, booking references and seat numbers. No bank cards or passwords reported stolen. Number affected not known.",
+      "mitigations": [
+        "Limit passenger data shared with supplier apps.",
+        "Watch for fake fee or refund texts quoting real trips.",
+        "Review supplier access before peak travel."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-21",
+      "company": "Akamai (Guardicore)",
+      "headline": "Guardicore, caught off guard",
+      "title": "Akamai investigates access to Guardicore environment",
+      "category": "other",
+      "status": "investigating",
+      "teaser": "Segmentation: put to the test.",
+      "details": "Akamai said it is investigating limited unauthorised access to its Guardicore environment, the network segmentation business it bought in 2021. It has contacted Guardicore customers.",
+      "impact": "Limited access to the Guardicore environment. Akamai says there is no evidence that customer environments or its other services were affected.",
+      "mitigations": [
+        "Guardicore customers: follow Akamai's notices.",
+        "Review vendor access to your security tools.",
+        "Rotate credentials shared with vendors."
+      ],
+      "references": [
+        {
+          "title": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/qf4am6zc5",
           "type": "press"
         }
       ]
