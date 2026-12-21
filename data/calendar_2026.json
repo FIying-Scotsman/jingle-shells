@@ -1527,6 +1527,30 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "added": "2026-12-21",
+      "company": "Floa (BNP Paribas)",
+      "headline": "The call is coming from inside the bank",
+      "title": "Floa customer data accessed by an employee",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Buy now, leak later.",
+      "details": "Floa, BNP Paribas's consumer credit and split-payment business, disclosed that customer data was accessed without authorisation. It blamed an insider rather than an outside hacker, filed a complaint and notified the French privacy regulator.",
+      "impact": "Names, email addresses and, for some customers, IBANs. No card numbers or passwords. Le Parisien reported fewer than 80,000 accounts; Floa has not confirmed a number.",
+      "mitigations": [
+        "Limit which staff can export customer data.",
+        "Alert on unusual lookups by insiders.",
+        "Watch for unexpected direct debits."
+      ],
+      "references": [
+        {
+          "title": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1649,13 +1673,13 @@
     },
     {
       "date": "2026-12-16",
-      "company": "Yotpo (Liverpool FC, Ann Summers, Kmart and more)",
+      "company": "Yotpo (Liverpool FC, IKEA, Kmart and more)",
       "headline": "Yotpo-ver the place",
       "title": "Yotpo breach hits Liverpool FC, Wimbledon and fashion retailers",
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
       "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
@@ -1682,9 +1706,19 @@
           "title": "Canberra Times – Kmart and Aldi",
           "url": "https://www.canberratimes.com.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/",
           "type": "press"
+        },
+        {
+          "title": "Malay Mail – IKEA",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/20/writing-ikea-reviews-singapore-shoppers-personal-details-may-have-been-exposed-in-yotpo-breach/247913",
+          "type": "press"
+        },
+        {
+          "title": "TechCentral – Sportsmans Warehouse",
+          "url": "https://techcentral.co.za/sportsmans-warehouse-yotpo-data-breach/289733/",
+          "type": "press"
         }
       ],
-      "added": "2026-12-19"
+      "added": "2026-12-21"
     },
     {
       "date": "2026-12-16",
@@ -2144,6 +2178,59 @@
       ]
     },
     {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "company": "Woori Bank",
+      "headline": "Woori, be happy",
+      "title": "Woori Bank breach exposes 14,175 records",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Two-factor authentication, one-factor apology.",
+      "details": "South Korea's Woori Bank said a system handling partnership applications was breached, with suspected use of AI. Its core banking network was not affected. The bank's CEO apologised on 21 December and promised a security overhaul.",
+      "impact": "14,175 records, about 95% of them employees': names, mobile numbers, emails and staff numbers. No resident registration numbers or financial data.",
+      "mitigations": [
+        "Secure side systems as well as core banking.",
+        "Use phishing-resistant authentication.",
+        "Warn staff about impersonation."
+      ],
+      "references": [
+        {
+          "title": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/finance/2026/12/17/woori-bank-hit-by-suspected-ai-hack-14000-personal-records",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-21",
+      "company": "n0n ransomware gang (Amazon claim)",
+      "headline": "Prime suspect, no evidence",
+      "title": "n0n gang claims 102 million Amazon records",
+      "category": "ransomware",
+      "status": "claimed",
+      "teaser": "Your ransom note is out for delivery.",
+      "details": "The n0n extortion gang listed Amazon and 22 other companies, including Accenture, Shopify, Ford and CVS Health, on its leak site. It posted no samples. Amazon said there is currently no evidence of a security event and it is looking into the claim. None of the companies had confirmed an incident.",
+      "impact": "Unverified. The gang claims 102 million records tied to Amazon 'audiences', which may not mean identifiable customers.",
+      "mitigations": [
+        "Treat leak-site claims as unproven until confirmed.",
+        "Watch for Amazon-themed phishing.",
+        "Check supplier exposure if you are named."
+      ],
+      "references": [
+        {
+          "title": "TechRadar – 18 December 2026",
+          "url": "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches",
+          "type": "press"
+        },
+        {
+          "title": "SC Media",
+          "url": "https://www.scworld.com/brief/ransomware-group-n0n-claims-to-have-breached-amazon-and-other-major-corporations",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "company": "Nevada Health Link (via Vimo)",
       "headline": "Nevada Health Leak",
@@ -2227,7 +2314,7 @@
     },
     {
       "date": "2026-12-18",
-      "added": "2026-12-18",
+      "added": "2026-12-21",
       "company": "HMRC",
       "headline": "Taxing times for 8.5 million",
       "title": "HMRC hacked via unpatched flaw and never told victims",
@@ -2235,7 +2322,7 @@
       "status": "confirmed",
       "cve": "CVE-2017-10271",
       "teaser": "HMRC always finds out. You, apparently, don't.",
-      "details": "The Information Commissioner reprimanded HMRC for failing to patch CVE-2017-10271, an old Oracle WebLogic flaw, which attackers used to steal data on 8.5 million people. HMRC never told those affected.",
+      "details": "The Information Commissioner reprimanded HMRC for failing to patch CVE-2017-10271, an old Oracle WebLogic flaw, which attackers used in 2023 to steal data on 8.5 million people. HMRC never told those affected.",
       "impact": "Data on 8.5 million people stolen; victims were not notified.",
       "mitigations": [
         "Patch internet-facing WebLogic servers.",
@@ -2246,6 +2333,11 @@
         {
           "title": "The Record – 18 December 2026",
           "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "type": "press"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
           "type": "press"
         }
       ]
@@ -2352,6 +2444,64 @@
         {
           "title": "CyberInsider",
           "url": "https://cyberinsider.com/yazio-data-breach-26-million-users/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "company": "Belgian tax authority (FPS Finance)",
+      "headline": "Taxed, then waffled",
+      "title": "Belgian tax authority breach affects 600,000 people",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Tax return: returned to someone else.",
+      "details": "Belgium's FPS Finance said attackers used identifiers they already held to pull more taxpayer records through an electronic data exchange over several days. It has suspended the exchange.",
+      "impact": "About 600,000 people, mostly names and postcodes. About 27,000 older records also included addresses and bank account numbers.",
+      "mitigations": [
+        "Rate-limit lookups on data exchanges.",
+        "Alert on bulk queries by identifier.",
+        "Watch for fake tax refund messages."
+      ],
+      "references": [
+        {
+          "title": "New Straits Times",
+          "url": "https://www.nst.com.my/world/world/2026/12/1602139/cyberattack-hits-belgian-tax-authority",
+          "type": "press"
+        },
+        {
+          "title": "OT Ecosystem",
+          "url": "https://otecosystem.com/belgium-fps-finance-data-breach-600000/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-21",
+      "company": "Rolex",
+      "headline": "Watch out",
+      "title": "Rolex customer data stolen",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Perpetual access.",
+      "details": "Rolex began telling customers on 18 December that an intruder had accessed some of its systems and taken customer data. It established the theft in early December, isolated systems and changed credentials.",
+      "impact": "Names, emails and, for some, phone numbers and postal addresses. No passwords or payment data. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of calls and emails about your watch.",
+        "Treat a luxury customer list as a burglary risk.",
+        "Limit bulk exports of customer data."
+      ],
+      "references": [
+        {
+          "title": "Cybersecurity News",
+          "url": "https://cybersecuritynews.com/rolex-australia-data-breach/",
+          "type": "press"
+        },
+        {
+          "title": "Ransomnews",
+          "url": "https://ransomnews.com/rolex-customer-data-breach-2026/",
           "type": "press"
         }
       ]
@@ -2556,6 +2706,54 @@
       ]
     },
     {
+      "date": "2026-12-19",
+      "added": "2026-12-21",
+      "company": "Chiomenti",
+      "headline": "Breach of contracts",
+      "title": "Italian law firm Chiomenti hit by data theft",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Client confidentiality: under review.",
+      "details": "A group calling itself 2027 Dataleaks claimed to have confidential deal files from Chiomenti, one of Italy's largest law firms. The firm said the incident was contained and limited to a very small number of files.",
+      "impact": "The gang claims draft acquisition agreements and tax valuations. Chiomenti says its systems were not affected.",
+      "mitigations": [
+        "Train deal teams to spot social engineering.",
+        "Restrict access to live deal files.",
+        "Agree in advance how to notify clients."
+      ],
+      "references": [
+        {
+          "title": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/2026/12/19/attacco-hacker-studio-chiomenti",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "added": "2026-12-21",
+      "company": "Guitar Center",
+      "headline": "Pick a card, any card",
+      "title": "Guitar Center breach affects nearly 4.4 million people",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Unplugged, but too late.",
+      "details": "US music retailer Guitar Center told state regulators that a breach detected on 27 November exposed payment card data. The notices don't explain how it happened.",
+      "impact": "Nearly 4.4 million people, including payment card numbers. No sign of Social Security or driver's licence numbers.",
+      "mitigations": [
+        "Check card statements for unfamiliar charges.",
+        "Tokenise payment card data.",
+        "Monitor checkout systems for tampering."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "added": "2026-12-20",
       "company": "MyRepublic",
@@ -2647,6 +2845,112 @@
         {
           "title": "CTech",
           "url": "https://www.calcalistech.com/ctechnews/article/qf4am6zc5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-21",
+      "company": "Native Instruments",
+      "headline": "Out of tune offboarding",
+      "title": "Native Instruments breach traced to an unrevoked credential",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Access was withdrawn. Mostly.",
+      "details": "Music software maker Native Instruments said a technical credential belonging to a related party was used to copy customer data in November. It had not been deactivated when that person's own access was withdrawn.",
+      "impact": "Names, postal and email addresses and licence serial numbers, depending on the account. No passwords or payment data. Number affected not disclosed.",
+      "mitigations": [
+        "Revoke technical credentials when people leave.",
+        "Give every credential an owner and an expiry date.",
+        "Audit unused accounts regularly."
+      ],
+      "references": [
+        {
+          "title": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-21",
+      "company": "Bangladesh banks and bKash",
+      "headline": "Bank holiday, unscheduled",
+      "title": "Bangladesh banks suspend digital services over cyber threats",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Please use the queue. All of it.",
+      "details": "At least 25 Bangladeshi banks suspended or restricted digital services, most citing cyber threats, and mobile wallet bKash paused its bank-linked features. It follows confirmed intrusions into state systems, reported by the government's response team on 9 December. The central bank called the shutdowns precautionary.",
+      "impact": "Apps, internet banking and transfers unavailable at many banks. Customers have reported unauthorised transfers; no link to the state intrusions has been established.",
+      "mitigations": [
+        "Patch old systems before you have to unplug them.",
+        "Plan for running on branches and ATMs.",
+        "Tell customers when service will return."
+      ],
+      "references": [
+        {
+          "title": "The Daily Star – explainer",
+          "url": "https://www.thedailystar.net/news/technology/news/cyberattacks-banks-and-government-servers-whats-happened-so-far-whats-next-4366116",
+          "type": "press"
+        },
+        {
+          "title": "bdnews24 – bKash",
+          "url": "https://bdnews24.com/business/u0fov4x8zs",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-21",
+      "company": "Aspial Lifestyle",
+      "headline": "All that glitters is logged",
+      "title": "Aspial Lifestyle app user data taken",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Diamonds are forever. So are data leaks.",
+      "details": "Singapore-listed Aspial Lifestyle said data was extracted in a cyber incident that took place around 12 December. It has brought in outside specialists.",
+      "impact": "App-related and app user information. Aspial has not yet determined whether customers' personal information was compromised.",
+      "mitigations": [
+        "Limit the data apps collect.",
+        "Monitor app back ends for bulk extraction.",
+        "Be wary of unsolicited calls."
+      ],
+      "references": [
+        {
+          "title": "The Edge Singapore",
+          "url": "https://www.theedgesingapore.com/news/cybersecurity/data-including-app-related-info-and-app-user-info-extracted-cybersecurity",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-21",
+      "company": "Shree Renuka Sugars",
+      "headline": "Not so sweet",
+      "title": "Shree Renuka Sugars hit by ransomware",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "Sugar crash.",
+      "details": "Indian sugar producer Shree Renuka Sugars told stock exchanges on 21 December that it had suffered a ransomware attack, and began containment.",
+      "impact": "Not disclosed. The company has not said whether data was stolen or operations affected.",
+      "mitigations": [
+        "Keep offline backups and test restoring them.",
+        "Separate plant systems from office IT.",
+        "Have regulator notices drafted in advance."
+      ],
+      "references": [
+        {
+          "title": "Sahi",
+          "url": "https://www.sahi.com/news/shree-renuka-sugars-reports-ransomware-cyber-security-incident-on-december-21",
+          "type": "press"
+        },
+        {
+          "title": "Multibagg AI",
+          "url": "https://www.multibagg.ai/market-pulse/articles/shree-renuka-ransomware-attack",
           "type": "press"
         }
       ]
