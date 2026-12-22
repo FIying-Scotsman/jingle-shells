@@ -164,6 +164,35 @@
       ]
     },
     {
+      "date": "2026-12-04",
+      "added": "2026-12-22",
+      "company": "Monash IVF",
+      "headline": "A breach of trust",
+      "title": "Monash IVF patient data stolen and published",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "No punchline for this one.",
+      "details": "Australian fertility provider Monash IVF said staff were tricked into giving attackers access at the start of December. It won a court order on 11 December to block use of the data, but the 2027 Dataleaks group published it two days later.",
+      "impact": "Some patients' health and treatment data, with bank or card details for 53 patients reported. Total number affected not confirmed.",
+      "mitigations": [
+        "Train staff to verify unexpected support requests.",
+        "Restrict access to health records.",
+        "Offer direct support to affected patients."
+      ],
+      "references": [
+        {
+          "title": "ABC News – 4 December 2026",
+          "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716",
+          "type": "press"
+        },
+        {
+          "title": "BioNews – data published",
+          "url": "https://www.progress.org.uk/hacked-monash-patient-data-published-online/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "company": "Greek Government (myAADE)",
       "headline": "Tax portal takes a holiday",
@@ -290,8 +319,8 @@
       "category": "data-breach",
       "status": "confirmed",
       "teaser": "Somebody got into the biscuit tin.",
-      "details": "Nestlé said it was investigating a cyberattack after the Emperador group listed it on a leak site and demanded $80 million. On 10 December Nestlé confirmed unauthorised third parties accessed some employee information and certain consumer and partner data. It has not confirmed the group's claims of 51 GB stolen.",
-      "impact": "Employee, consumer and partner data accessed. Scale not disclosed; ransom deadline set for 26 December.",
+      "details": "Nestlé said it was investigating a cyberattack after the Emperador group listed it on a leak site and demanded $80 million. On 10 December Nestlé confirmed unauthorised third parties accessed some employee information and certain consumer and partner data. It has not confirmed the group's claims of 51 GB stolen. On 20 December Have I Been Pwned added about 1.05 million accounts from a leaked copy of Nestlé's staff and guest directory.",
+      "impact": "About 1.05 million accounts in the leaked directory: names, email addresses, phone numbers and job titles of staff and external guests. Ransom deadline set for 26 December.",
       "mitigations": [
         "Prepare an extortion response playbook.",
         "Monitor leak sites for company data.",
@@ -307,8 +336,14 @@
           "title": "SecurityWeek",
           "url": "https://securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data",
           "type": "press"
+        },
+        {
+          "title": "BleepingComputer – 1 million accounts",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-22"
     },
     {
       "date": "2026-12-07",
@@ -575,6 +610,64 @@
       ]
     },
     {
+      "date": "2026-12-10",
+      "added": "2026-12-22",
+      "company": "Changi Airport",
+      "headline": "Passport to nowhere good",
+      "title": "Changi Airport breach exposes 1.7 million passengers' data",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Anything to declare? Yes, rather a lot.",
+      "details": "Singapore's Changi Airport Group said an intruder stole personal data linked to flight bookings from a cloud environment housing support systems. It detected the access on 6 December and isolated the affected systems.",
+      "impact": "About 1.7 million passengers, including passport data. No card or banking details. Flights and critical airport systems were unaffected.",
+      "mitigations": [
+        "Delete passport data once it is no longer needed.",
+        "Monitor cloud environments for bulk downloads.",
+        "Be wary of requests to re-upload your passport."
+      ],
+      "references": [
+        {
+          "title": "eSecurity Planet – 11 December 2026",
+          "url": "https://www.esecurityplanet.com/threats/news-changi-airport-passport-data-breach-apac-singapore/",
+          "type": "press"
+        },
+        {
+          "title": "SC Media",
+          "url": "https://www.scworld.com/brief/changi-airport-group-reports-data-breach-affecting-1-7-million-passengers",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-22",
+      "company": "Czech Interior Ministry",
+      "headline": "Czech-ed out",
+      "title": "Czech Interior Ministry shuts down network after attack",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Have you tried turning the ministry off and on again?",
+      "details": "The Czech Interior Ministry disconnected its whole network after detecting what its minister called a 'very serious and powerful' attack. Most public services have since returned, but internal recovery could take weeks. The head of the national cyber agency was later dismissed.",
+      "impact": "Passport, ID card and driving licence services disrupted; ministry, police and fire service websites offline. Emergency lines kept working.",
+      "mitigations": [
+        "Segment networks so one attack doesn't stop everything.",
+        "Keep emergency lines independent of office IT.",
+        "Plan for weeks of recovery, not days."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+          "type": "press"
+        },
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "company": "RadNet / DeepHealth",
       "headline": "Three incidents, one filing",
@@ -733,6 +826,93 @@
         {
           "title": "TechRadar",
           "url": "https://techradar.com/pro/security/uk-diy-giants-b-and-q-wickes-and-travis-perkins-hit-by-suspected-ransomware-attack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "added": "2026-12-22",
+      "company": "Premier Inn",
+      "headline": "Do not disturb? Too late",
+      "title": "Premier Inn guests' booking details accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "A good night's sleep, not guaranteed.",
+      "details": "Premier Inn emailed guests about unauthorised access to booking information. It paused online changes and cancellations and is issuing new booking references for stays from 14 December.",
+      "impact": "Names, phone numbers, email addresses, hotel locations and stay dates. No payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Ignore WhatsApp messages asking you to pay for a booking.",
+        "Check bookings through the official site or app.",
+        "Alert on bulk access to reservation data."
+      ],
+      "references": [
+        {
+          "title": "Malay Mail – 12 December 2026",
+          "url": "https://www.malaymail.com/news/world/2026/12/12/wizz-air-jet2-premier-inn-gumtree-among-latest-companies-hit-by-data-breaches/246978",
+          "type": "press"
+        },
+        {
+          "title": "AOL",
+          "url": "https://www.aol.co.uk/articles/premier-inn-gumtree-jet2-among-112222000.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "added": "2026-12-22",
+      "company": "Gumtree",
+      "headline": "Free to collect: your details",
+      "title": "Gumtree user details and hashed passwords copied",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "One careful owner. Several careless ones.",
+      "details": "Classifieds site Gumtree confirmed that someone had temporary access to part of its systems and copied account data. The n0n gang had listed it two days earlier, though its description did not match the data Gumtree says was taken.",
+      "impact": "Names, email addresses, hashed passwords and some phone numbers. No payment information. Number affected not disclosed.",
+      "mitigations": [
+        "Change your Gumtree password and any reuse of it.",
+        "Turn on two-step verification on your email.",
+        "Be wary of buyers who quote your details."
+      ],
+      "references": [
+        {
+          "title": "AOL",
+          "url": "https://www.aol.com/articles/emails-passwords-accessed-gumtree-cyber-171256000.html",
+          "type": "press"
+        },
+        {
+          "title": "Ransomnews",
+          "url": "https://ransomnews.com/gumtree-data-breach-n0n-listing-2026/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "added": "2026-12-22",
+      "company": "Queensland Department of Justice",
+      "headline": "Contempt of Teams call",
+      "title": "Fake IT call exposes Queensland justice documents",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Objection! That's not the help desk.",
+      "details": "On 9 December a caller posing as IT support on Microsoft Teams got into documents at Queensland's Department of Justice. The department called it a one-off scam rather than a wider system breach.",
+      "impact": "About 11,300 documents, including court files. Confidential information on at least 12 victims or witnesses was accessed.",
+      "mitigations": [
+        "Block Teams calls from outside the organisation.",
+        "Verify IT support through a known number.",
+        "Restrict access to files on victims and witnesses."
+      ],
+      "references": [
+        {
+          "title": "ABC News – 11 December 2026",
+          "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+          "type": "press"
+        },
+        {
+          "title": "ABC News – 12 December 2026",
+          "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
           "type": "press"
         }
       ]
@@ -1187,6 +1367,35 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "added": "2026-12-22",
+      "company": "Travelodge",
+      "headline": "Checked in, data checked out",
+      "title": "Travelodge booking system breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Budget room, premium phishing.",
+      "details": "Travelodge told guests that someone had gained access to its booking system. It switched off online changes and cancellations and reported the incident to the UK regulator. No link to the Premier Inn breach has been established.",
+      "impact": "Names, phone numbers, postal and email addresses, hotel locations and stay dates may have been accessed. No payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Ignore WhatsApp messages asking you to pay for a booking.",
+        "Contact the hotel through its official site.",
+        "Alert on bulk access to reservation data."
+      ],
+      "references": [
+        {
+          "title": "Travel Weekly",
+          "url": "https://travelweekly.co.uk/news/travelodge-warns-customers-about-cyber-security-incident",
+          "type": "press"
+        },
+        {
+          "title": "Hackread",
+          "url": "https://hackread.com/uk-brands-range-travelodge-gumtree-sainsburys-breaches/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "company": "Sainsbury's",
       "headline": "Festive pre-orders, pre-breached",
@@ -1551,6 +1760,35 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "added": "2026-12-22",
+      "company": "Omega",
+      "headline": "Second-hand data",
+      "title": "Omega online store customer data stolen",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Licence to spill.",
+      "details": "Swiss watchmaker Omega said attackers used a flaw in a third-party payment module to steal customer data in late November. It shut its online store and fixed the vulnerability.",
+      "impact": "Names, email addresses, phone numbers and purchase amounts from online orders between 2017 and 2021. No card details or passwords. Number affected not disclosed.",
+      "mitigations": [
+        "Delete old order data.",
+        "Patch third-party shop modules quickly.",
+        "Be wary of messages about past purchases."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "type": "press"
+        },
+        {
+          "title": "SC Media",
+          "url": "https://www.scworld.com/brief/omega-discloses-data-breach-involving-third-party-component",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1679,7 +1917,7 @@
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Casio UK has since warned customers who left reviews. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
       "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
@@ -1716,9 +1954,14 @@
           "title": "TechCentral – Sportsmans Warehouse",
           "url": "https://techcentral.co.za/sportsmans-warehouse-yotpo-data-breach/289733/",
           "type": "press"
+        },
+        {
+          "title": "WatchPro – Casio",
+          "url": "https://usa.watchpro.com/casio-and-g-shock-hit-by-cyber-attack/",
+          "type": "press"
         }
       ],
-      "added": "2026-12-21"
+      "added": "2026-12-22"
     },
     {
       "date": "2026-12-16",
@@ -2231,6 +2474,64 @@
       ]
     },
     {
+      "date": "2026-12-17",
+      "added": "2026-12-22",
+      "company": "MRI Software",
+      "headline": "Closing date: to be confirmed",
+      "title": "MRI Software incident delays Colorado house sales",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Location, location, isolation.",
+      "details": "Property software firm MRI spotted suspicious activity on servers behind its CTM eContracts service while installing Microsoft security updates, and took them offline. Its e-signing, tenant portal and lease-guaranty services also went down. CTM eContracts returned on 17 December.",
+      "impact": "Colorado estate agents could not open or export contracts, slowing closings. MRI said it had found no evidence of ransomware or client data theft; some services were still reported down on 22 December.",
+      "mitigations": [
+        "Keep offline copies of live contracts.",
+        "Look for intruders when patching, not just after.",
+        "Have a second e-signing option ready."
+      ],
+      "references": [
+        {
+          "title": "DysruptionHub",
+          "url": "https://dysruptionhub.com/ctm-econtracts-colorado-closing-delays/",
+          "type": "press"
+        },
+        {
+          "title": "Green Street News",
+          "url": "https://greenstreetnews.com/article/mri-software-hit-by-cyber-attack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-22",
+      "company": "DGAC (AlphaTango)",
+      "headline": "Droning on about data",
+      "title": "French drone registration portal breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Unidentified flying objects, identified owners.",
+      "details": "France's civil aviation authority confirmed a cyberattack on AlphaTango, the official drone registration portal, and took it offline. A group calling itself BoredBadKids had announced the attack on a hacking forum on 17 December.",
+      "impact": "Names, dates of birth, contact details, operator numbers, drone serial numbers and flight declarations may be exposed. The attackers claim 1.7 million records; the authority has not given a figure.",
+      "mitigations": [
+        "Be wary of messages posing as the aviation authority.",
+        "Separate public portals from the full register.",
+        "Keep a paper fallback for mandatory filings."
+      ],
+      "references": [
+        {
+          "title": "Unmanned Airspace",
+          "url": "https://www.unmannedairspace.info/uncategorized/dgac-confirms-cyber-attack-on-drone-registration-portal",
+          "type": "press"
+        },
+        {
+          "title": "Clubic",
+          "url": "https://www.clubic.com/actualite-645514-le-site-de-la-dgac-a-ete-pirate-de-nombreuses-donnees-personnelles-sont-exposees.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "company": "Nevada Health Link (via Vimo)",
       "headline": "Nevada Health Leak",
@@ -2507,6 +2808,35 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "added": "2026-12-22",
+      "company": "AdvancedMD",
+      "headline": "The doctor will see you eventually",
+      "title": "AdvancedMD takes medical records platform offline",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Take two tablets and reboot in the morning.",
+      "details": "US healthcare software provider AdvancedMD shut down its platform on 17 December after finding unauthorised activity. It said the outage was caused by that precaution rather than by the intrusion itself, and planned a phased return from 21 December.",
+      "impact": "The software is used by about 65,000 practitioners at more than 14,000 US practices. AdvancedMD does not currently believe patient or customer data was involved.",
+      "mitigations": [
+        "Practise running clinics on paper.",
+        "Keep a local copy of upcoming appointments.",
+        "Ask suppliers how they would isolate an intrusion."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+          "type": "press"
+        },
+        {
+          "title": "SC Media",
+          "url": "https://www.scworld.com/brief/advancedmd-experiences-widespread-system-outage-amid-rising-cyberattacks",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "company": "Aldi Australia",
       "headline": "Aldi-n a day's work",
@@ -2754,6 +3084,35 @@
       ]
     },
     {
+      "date": "2026-12-19",
+      "added": "2026-12-22",
+      "company": "US Postal Service",
+      "headline": "Return to sender",
+      "title": "US Postal Service investigates cyber incident",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Neither snow nor rain, but possibly hackers.",
+      "details": "The US Postal Service said it was investigating and containing a cyber incident after an extortion group called The Cabal claimed on 19 December to have stolen internal databases. The group posted no samples.",
+      "impact": "Unverified. The group claims more than 300 million consumer records and 5,700 readable passwords. USPS says there is no sign of a widespread attack and post is still moving; it has not said whether data was taken.",
+      "mitigations": [
+        "Treat leak-site claims as unproven until confirmed.",
+        "Never store passwords in readable form.",
+        "Expect fake missed-delivery texts."
+      ],
+      "references": [
+        {
+          "title": "Cybersecurity News",
+          "url": "https://cybersecuritynews.com/usps-cyberattack-data-breach",
+          "type": "press"
+        },
+        {
+          "title": "Mezha",
+          "url": "https://mezha.net/eng/news/mezha-6bb8cca18672828aa182c1e8_us_postal_service",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "added": "2026-12-20",
       "company": "MyRepublic",
@@ -2845,6 +3204,88 @@
         {
           "title": "CTech",
           "url": "https://www.calcalistech.com/ctechnews/article/qf4am6zc5",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-22",
+      "company": "Caixa Geral de Depósitos",
+      "headline": "Caixa-strophe averted?",
+      "title": "Portugal's largest bank takes app and website offline",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Your balance is unavailable. So is everything else.",
+      "details": "Portugal's state-owned Caixa Geral de Depósitos detected a cyberattack on Sunday 20 December and suspended its website and app as a precaution. The authorities were informed.",
+      "impact": "More than 2.6 million digital customers lost online access; cards kept working. The bank says it has found no evidence that customer data or accounts were compromised.",
+      "mitigations": [
+        "Keep card payments separate from online banking.",
+        "Rehearse switching off digital channels.",
+        "Never share codes with callers claiming to be your bank."
+      ],
+      "references": [
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
+          "type": "press"
+        },
+        {
+          "title": "Jornal Económico",
+          "url": "https://jornaleconomico.sapo.pt/noticias/caixa-alvo-de-ciberataque-servicos-devem-regressar-dentro-de-dois-dias",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-22",
+      "company": "Libya Telecom and Technology",
+      "headline": "Host of problems",
+      "title": "Attack on Libyan telecom provider disrupts government sites",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The government is experiencing technical difficulties.",
+      "details": "Libyan authorities said a weekend cyberattack on servers run by state-owned Libya Telecom and Technology disrupted several government websites. The national response team is working to contain it.",
+      "impact": "Government websites disrupted. Officials have not said which ones, or whether data was compromised.",
+      "mitigations": [
+        "Avoid hosting every public service in one place.",
+        "Keep a static fallback for key websites.",
+        "Segment customer hosting from core systems."
+      ],
+      "references": [
+        {
+          "title": "The Record – 21 December 2026",
+          "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-22",
+      "company": "Duke and Carnegie Mellon",
+      "headline": "Failed the entrance exam",
+      "title": "Cyberattacks disrupt Duke and Carnegie Mellon universities",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The dog ate my VPN.",
+      "details": "Two US universities restricted online access after separate attacks. Carnegie Mellon said it contained an 'AI-assisted' attack on Friday 18 December. Duke limited access to its business school and online store over the weekend and put normally public sites behind its VPN.",
+      "impact": "Websites and remote access restricted. Carnegie Mellon said it had found no evidence that data was taken. Neither named a culprit.",
+      "mitigations": [
+        "Put internal services behind a VPN before an attack.",
+        "Staff the security desk over the holidays.",
+        "Patch internet-facing systems first."
+      ],
+      "references": [
+        {
+          "title": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
+          "type": "press"
+        },
+        {
+          "title": "Duke Today",
+          "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident",
           "type": "press"
         }
       ]
@@ -2951,6 +3392,393 @@
         {
           "title": "Multibagg AI",
           "url": "https://www.multibagg.ai/market-pulse/articles/shree-renuka-ransomware-attack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "Orlando Health",
+      "headline": "Code blue screen",
+      "title": "Orlando Health systems and phones down after 'cyber event'",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Your call is important to us. We just can't take it.",
+      "details": "Florida hospital group Orlando Health said a 'cyber event' was affecting its electronic systems and phone lines. It has not said what kind of attack it was or when systems will return.",
+      "impact": "Patient portals and phone lines down across the group, with effects reported at its Alabama affiliate, Baptist Health. No data theft has been reported.",
+      "mitigations": [
+        "Drill downtime procedures on every ward.",
+        "Keep backup phone lines off the main network.",
+        "Isolate affiliates' networks from each other."
+      ],
+      "references": [
+        {
+          "title": "Central Florida Public Media",
+          "url": "https://www.cfpublic.org/health/2026-12-21/orlando-health-hit-with-system-outage-in-cyber-event",
+          "type": "press"
+        },
+        {
+          "title": "FOX 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "Luxembourg land registry",
+      "headline": "Lost the plot",
+      "title": "Luxembourg land registry servers compromised",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Small country, big hole in the map.",
+      "details": "Luxembourg's government said servers at its land registry and topography administration were compromised overnight. All the agency's IT services were suspended, including the national Geoportal, while GOVCERT investigates.",
+      "impact": "Land registry and mapping services offline. It is not yet known whether data was reached.",
+      "mitigations": [
+        "Keep offline copies of property records.",
+        "Monitor government servers overnight.",
+        "Plan how dependants cope without shared map data."
+      ],
+      "references": [
+        {
+          "title": "Chronicle.lu",
+          "url": "https://www.chronicle.lu/category/ict/65374",
+          "type": "press"
+        },
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "DGT (Spain)",
+      "headline": "Stuck in traffic control",
+      "title": "Cyberattack limits Spain's traffic authority services",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Expect delays. Also on the roads.",
+      "details": "Spain's traffic authority restricted its miDGT app and online portal after a cyberattack, just as its Christmas traffic operation began. It is working with the National Cryptologic Centre.",
+      "impact": "Digital licences and online paperwork disrupted, possibly for several days. No personal data breach has been confirmed.",
+      "mitigations": [
+        "Carry your physical licence and documents.",
+        "Plan for peak-season outages.",
+        "Restore services in stages."
+      ],
+      "references": [
+        {
+          "title": "Majorca Daily Bulletin",
+          "url": "https://www.majorcadailybulletin.com/news/local/2026/12/21/148521/cyberattack-affects-spain-traffic-services-dgt-warns-drivers-disruption.html",
+          "type": "press"
+        },
+        {
+          "title": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/21/spains-traffic-authority-warns-of-app-and-online-disruption-after-cyberattack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "TradeWindow",
+      "headline": "Window left open",
+      "title": "TradeWindow breach exposes 2,443 user records",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Certificate of origin: unknown.",
+      "details": "New Zealand trade software firm TradeWindow said someone had unauthorised access to its Origin platform, which handles certificates of origin, from 15 to 17 December. It has reset all users' passwords.",
+      "impact": "2,443 user records with email addresses and hashed passwords, and about 8,200 certificates accessed. No financial data or card details.",
+      "mitigations": [
+        "Change any password reused elsewhere.",
+        "Require multi-factor authentication on trade platforms.",
+        "Verify unexpected changes to shipping documents."
+      ],
+      "references": [
+        {
+          "title": "KELO / Reuters",
+          "url": "https://kelo.com/2026/12/21/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records/",
+          "type": "press"
+        },
+        {
+          "title": "TipRanks",
+          "url": "https://www.tipranks.com/news/company-announcements/tradewindow-reports-origin-access-between-15-and-17-december-affecting-2443-user-records-and-approximately-8200-certificates",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "Casa",
+      "headline": "Mi Casa es su Casa",
+      "title": "Bitcoin wallet firm Casa's customer emails exposed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Not your keys, but definitely your email.",
+      "details": "Bitcoin custody firm Casa said an intruder got into its subscription management system on 13 December. It has emailed affected customers and warned them to expect impersonators.",
+      "impact": "Email addresses, subscription tiers and account dates. No names, addresses, keys or balances. Number affected not disclosed.",
+      "mitigations": [
+        "Never share a seed phrase with anyone.",
+        "Hang up on callers claiming to be your wallet provider.",
+        "Keep subscription tools short on customer data."
+      ],
+      "references": [
+        {
+          "title": "Unchained",
+          "url": "https://unchainedcrypto.com/casa-says-an-intruder-accessed-some-customers-emails-and-subscription-details/",
+          "type": "press"
+        },
+        {
+          "title": "crypto.news",
+          "url": "https://crypto.news/casa-bitcoin-customer-data-breach/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "Fnac Darty",
+      "headline": "Click and collected",
+      "title": "Fnac Darty customer data stolen",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Extended warranty does not cover this.",
+      "details": "French electronics retailer Fnac Darty told customers that an attacker used an application flaw to reach a database. The notices seen so far went to Darty customers; it is not clear whether Fnac customers are affected.",
+      "impact": "Names, email addresses and postal addresses. No bank details or passwords. Number affected not disclosed.",
+      "mitigations": [
+        "Test web applications before the Christmas rush.",
+        "Watch for fake delivery and refund messages.",
+        "Limit what each application can read."
+      ],
+      "references": [
+        {
+          "title": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "French press subscriptions",
+      "headline": "Stop the presses",
+      "title": "Charlie Hebdo, L'Express and others hit via supplier",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Read all about you.",
+      "details": "A breach at a subscription management provider exposed subscribers of Charlie Hebdo, L'Express and other French titles. Charlie Hebdo said more than 100 newspapers were affected. It did not name the provider; French trackers point to Opper.",
+      "impact": "Names, postal and email addresses, phone numbers and passwords. Bank details only for Charlie Hebdo subscribers whose direct debit had been rejected.",
+      "mitigations": [
+        "Change any password reused elsewhere.",
+        "Map shared suppliers across your sector.",
+        "Delete failed payment records promptly."
+      ],
+      "references": [
+        {
+          "title": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/cyberattaque/ikea-fnac-darty-lexpress-charlie-hebdo-plusieurs-entreprises-et-sites-victimes-de-cyberattaques-a-quelques-jours-de-noel-095f52e2-fd49-11f1-ac39-07ca3283b1bc",
+          "type": "press"
+        },
+        {
+          "title": "Fuites Infos",
+          "url": "https://fuitesinfos.fr/article/2026-12-21-charlie-hebdo",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "English law firms",
+      "headline": "Breach of the peace",
+      "title": "English law firms named on ransomware leak site",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "Without prejudice, with countdown.",
+      "details": "Several English law firms were listed by the 2027 Dataleaks extortion group with timers counting down to publication. Howard Kennedy, Slater and Gordon and Taylor Rose have confirmed incidents. Taylor Rose blamed phishing; Howard Kennedy said a single device was involved.",
+      "impact": "What was taken is unverified. Taylor Rose says its core case management and financial systems were not accessed.",
+      "mitigations": [
+        "Use phishing-resistant authentication.",
+        "Know your ICO and SRA reporting deadlines.",
+        "Restrict access to client files by matter."
+      ],
+      "references": [
+        {
+          "title": "The Lawyer",
+          "url": "https://www.thelawyer.com/cyberhack-countdown-threat-2026/",
+          "type": "press"
+        },
+        {
+          "title": "Solicitor News",
+          "url": "https://solicitornews.co.uk/law-firms-ransomware-leak-site-countdownv/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "Apple (iOS zero-day)",
+      "headline": "Backup and running code",
+      "title": "Apple patches exploited MobileBackup zero-day",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-145459",
+      "teaser": "An update a day keeps the spyware away.",
+      "details": "Apple released iOS and iPadOS 27.3.1 to fix a flaw in MobileBackup, reported by researchers at OpenAI and Citizen Lab. It said the flaw may have been used in an 'extremely sophisticated' attack on specific individuals.",
+      "impact": "A malicious database file could run code on the device. Most users are unlikely to have been targeted.",
+      "mitigations": [
+        "Install iOS or iPadOS 27.3.1.",
+        "Turn on automatic updates.",
+        "Consider Lockdown Mode if you are at high risk."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+          "type": "press"
+        },
+        {
+          "title": "Bitdefender",
+          "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/apple-iphone-zero-day-targeted-attacks-ios-27-3-1",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-22",
+      "company": "SafePay ransomware gang (Apple claim)",
+      "headline": "One bad Apple claim",
+      "title": "SafePay gang claims theft of Apple product designs",
+      "category": "ransomware",
+      "status": "claimed",
+      "teaser": "One more thing... allegedly.",
+      "details": "The SafePay ransomware group listed Apple on its leak site and set a deadline of 13 January. Apple has not confirmed a breach, and it is unclear whether any files came from Apple or a partner.",
+      "impact": "Unverified. The gang claims product designs, parts lists, engineers' emails and more than 5,000 bug-tracker records, and posted 14 sample images.",
+      "mitigations": [
+        "Treat leak-site claims as unproven until confirmed.",
+        "Track which partners hold design files.",
+        "Watermark confidential documents."
+      ],
+      "references": [
+        {
+          "title": "Free Press Journal",
+          "url": "https://www.freepressjournal.in/tech/apple-data-breach-safepay-ransomware-group-claims-theft-of-product-designs-employee-emails-confidential-documents",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-22",
+      "company": "Queensland Health",
+      "headline": "Maple leak",
+      "title": "Queensland Health supplier breach affects nearly 29,000",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Sticky situation, syrup everywhere.",
+      "details": "Queensland Health said someone gained unauthorised access between 7 and 10 December to MAPLE, a third-party platform it uses for licensing. It first rated the incident a low-level threat, then revised that.",
+      "impact": "28,965 people and 6,841 businesses: names, dates of birth, contact details and licence information. No evidence that patient records were accessed.",
+      "mitigations": [
+        "Reassess incident severity as facts emerge.",
+        "Hold suppliers to your own security standards.",
+        "Watch for scams quoting licence details."
+      ],
+      "references": [
+        {
+          "title": "Intelligent CIO",
+          "url": "https://www.intelligentcio.com/apac/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-22",
+      "company": "Muziker",
+      "headline": "Played by ear, copied by hand",
+      "title": "Muziker customer and order data accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Third music shop this week. That's a chord.",
+      "details": "Slovak music retailer Muziker told customers that an outsider accessed its systems on 17 December. It signed everyone out, cancelled password reset links and replaced parcel collection PINs.",
+      "impact": "Contact details, addresses and orders, and possibly hashed passwords and bank account numbers given for refunds. Payment cards unaffected. Number affected not disclosed.",
+      "mitigations": [
+        "Change your Muziker password and any reuse of it.",
+        "Check refund and delivery messages independently.",
+        "Delete bank details once a refund is paid."
+      ],
+      "references": [
+        {
+          "title": "Bitdefender",
+          "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/muziker-data-breach",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-22",
+      "company": "F1 Arcade",
+      "headline": "Box, box, breach",
+      "title": "F1 Arcade guest data accessed via software provider",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Slow stop from the pit crew.",
+      "details": "F1 Arcade told guests that an unauthorised party accessed some of their information through an unnamed software provider, which has since fixed the vulnerability.",
+      "impact": "Names, email addresses, marketing preferences, visit counts and latest booking dates. Number affected not disclosed.",
+      "mitigations": [
+        "Share only what booking suppliers need.",
+        "Ask suppliers how quickly they patch.",
+        "Be wary of messages about your booking."
+      ],
+      "references": [
+        {
+          "title": "Insurance Business UK",
+          "url": "https://www.insurancebusinessmag.com/uk/news/cyber/f1-arcade-reports-guest-data-breach-at-unnamed-software-provider-601794.aspx",
+          "type": "press"
+        },
+        {
+          "title": "Birmingham Now",
+          "url": "https://www.birmingham-now.co.uk/news/26837680.ann-summers-f1-arcade-report-customer-data-breaches/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-22",
+      "company": "India Meteorological Department",
+      "headline": "Cloudy with a chance of hacking",
+      "title": "Cyberattacks disrupt India's weather website",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Nobody forecast this.",
+      "details": "The India Meteorological Department said cyberattacks had disrupted its website for about a week. It worked with the National Informatics Centre to restore it and kept issuing forecasts on X.",
+      "impact": "Website features unavailable; an official said most services were back on 22 December. The department says no data was compromised.",
+      "mitigations": [
+        "Publish critical warnings through several channels.",
+        "Keep a static fallback site ready.",
+        "Monitor public sites for defacement."
+      ],
+      "references": [
+        {
+          "title": "India TV News",
+          "url": "https://www.indiatvnews.com/news/india/imd-website-hit-by-cyberattacks-over-a-week-several-features-remain-unavailable-say-officials-2026-12-22-1062557",
+          "type": "press"
+        },
+        {
+          "title": "The Hans India",
+          "url": "https://www.thehansindia.com/news/cities/new-delhi/imd-website-facing-cyberattacks-since-past-week-1154485",
           "type": "press"
         }
       ]
