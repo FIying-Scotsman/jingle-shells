@@ -171,7 +171,7 @@
       "title": "Monash IVF patient data stolen and published",
       "category": "data-breach",
       "status": "confirmed",
-      "teaser": "No punchline for this one.",
+      "teaser": "Never trust a criminal to obey a court order.",
       "details": "Australian fertility provider Monash IVF said staff were tricked into giving attackers access at the start of December. It won a court order on 11 December to block use of the data, but the 2027 Dataleaks group published it two days later.",
       "impact": "Some patients' health and treatment data, with bank or card details for 53 patients reported. Total number affected not confirmed.",
       "mitigations": [
