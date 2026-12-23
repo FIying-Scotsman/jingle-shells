@@ -35,6 +35,35 @@
       ]
     },
     {
+      "date": "2026-12-02",
+      "added": "2026-12-23",
+      "company": "Intersolve",
+      "headline": "The gift that stopped giving",
+      "title": "Attack on Intersolve freezes Dutch and Belgian gift cards",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "It's the thought that counts. The balance doesn't load.",
+      "details": "Dutch gift card processor Intersolve took its platform offline after a cyberattack, leaving most Dutch gift cards unusable in the run-up to Christmas. It later found card data had been copied. Bol, Albert Heijn, HEMA and others are extending expiry dates.",
+      "impact": "Intersolve handles about 80% of Dutch gift card transactions; Belgian cards were hit too. It says balances are secure.",
+      "mitigations": [
+        "Avoid relying on one processor at peak season.",
+        "Extend expiry dates when customers can't spend.",
+        "Watch for fake 'reactivate your card' messages."
+      ],
+      "references": [
+        {
+          "title": "NL Times – 3 December 2026",
+          "url": "https://nltimes.nl/2026/12/03/80-gift-cards-unusable-amid-holiday-rush-due-cyberattack",
+          "type": "press"
+        },
+        {
+          "title": "NL Times – 23 December 2026",
+          "url": "https://nltimes.nl/2026/12/23/dutch-retailers-extend-gift-card-validity-cyber-incident",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "company": "DoorDash",
       "headline": "Breach delivered by AI",
@@ -392,6 +421,64 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "added": "2026-12-23",
+      "company": "Sompo Japan",
+      "headline": "Survey says: breached",
+      "title": "Sompo Japan supplier breach may expose 27.6 million records",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "How likely are you to recommend us to a hacker?",
+      "details": "Insurer Sompo Japan said someone broke into servers at Scala Communications, which runs its online surveys, on 4 December. It warned of a possible leak on 7 December and gave the scale on 21 December. A separate breach hit the same supplier in October.",
+      "impact": "Up to 27.57 million records, including duplicates: names, contact details, dates of birth and policy numbers. About 960,000 free-text answers may include health information. No bank or card details.",
+      "mitigations": [
+        "Delete survey data once it has been used.",
+        "Recheck suppliers after their first breach.",
+        "Keep health details out of free-text forms."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+          "type": "press"
+        },
+        {
+          "title": "Intelligent CIO",
+          "url": "https://www.intelligentcio.com/apac/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "added": "2026-12-23",
+      "company": "United Arrows",
+      "headline": "Straight through the heart",
+      "title": "United Arrows breach affects 5.42 million people",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "This season's look: exposed.",
+      "details": "Japanese fashion retailer United Arrows said someone took customer data from two systems behind its online store on 5 and 6 December. It first warned customers on 7 December and gave the full scale on 22 December.",
+      "impact": "About 5.42 million people: names, addresses, purchase history, hashed passwords and partial card details. Full card numbers and security codes were not held.",
+      "mitigations": [
+        "Change any password reused elsewhere.",
+        "Keep customer data out of analytics systems.",
+        "Check notices through the official store site."
+      ],
+      "references": [
+        {
+          "title": "Gridinsoft",
+          "url": "https://blog.gridinsoft.com/united-arrows-data-breach/",
+          "type": "press"
+        },
+        {
+          "title": "The Circuitry",
+          "url": "https://thecircuitry.to/brief/fff3320f-7593-4f50-9c34-453bb727915c",
           "type": "press"
         }
       ]
@@ -1083,6 +1170,30 @@
       "added": "2026-12-14"
     },
     {
+      "date": "2026-12-13",
+      "added": "2026-12-23",
+      "company": "JYSK",
+      "headline": "Some disassembly required",
+      "title": "JYSK business customers' invoices downloaded",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Sleep on it. Then change your password.",
+      "details": "Furniture retailer JYSK said it detected an attack on the business section of its online shop on 2 December. Attackers downloaded customer records and past invoices. It has blocked access to that part of the shop.",
+      "impact": "About 30,000 business customers in Poland, plus others in Spain: names, email addresses, phone numbers and invoice contents.",
+      "mitigations": [
+        "Confirm any change of payment details by phone.",
+        "Don't pay unexpected invoices.",
+        "Archive old invoices offline."
+      ],
+      "references": [
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/occident-jysk-w3c-nestle-cyberattacks-us-military-alibaba-code",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "company": "AJ Bell",
       "headline": "Second platform in a week",
@@ -1285,15 +1396,15 @@
     },
     {
       "date": "2026-12-14",
-      "added": "2026-12-16",
+      "added": "2026-12-23",
       "company": "City of Omaha and Douglas County",
       "headline": "Omaha, we have a problem",
-      "title": "Omaha and Douglas County network outage",
-      "category": "outage",
-      "status": "investigating",
+      "title": "Omaha and Douglas County hit by ransomware",
+      "category": "ransomware",
+      "status": "confirmed",
       "teaser": "Please hold. Then hold some more.",
-      "details": "A prolonged network outage disrupted City of Omaha and Douglas County services in Nebraska. 911 kept working, the Election Commission closed to the public and the sheriff's office delayed non-emergency services.",
-      "impact": "City and county services disrupted; non-emergency services delayed. Cause not officially confirmed.",
+      "details": "A prolonged network outage disrupted City of Omaha and Douglas County services in Nebraska. 911 kept working, the Election Commission closed to the public and the sheriff's office delayed non-emergency services. Officials have since confirmed it was ransomware and that data was stolen. The INC Ransom gang listed Douglas County on its leak site with a 29 December deadline; officials have not named a group.",
+      "impact": "City and county services disrupted and data stolen. What was taken has not been disclosed.",
       "mitigations": [
         "Keep paper fallbacks for critical services.",
         "Protect 911 and dispatch systems separately.",
@@ -1303,6 +1414,11 @@
         {
           "title": "WOWT – 14 December 2026",
           "url": "https://www.wowt.com/2026/12/14/omaha-douglas-county-network-outage-disrupts-government-services/",
+          "type": "press"
+        },
+        {
+          "title": "The Reader – 23 December 2026",
+          "url": "https://thereader.com/2026/12/23/ransomware-group-takes-credit-for-cyberattack-on-omaha-city-county-systems/",
           "type": "press"
         }
       ]
@@ -1760,35 +1876,6 @@
       ]
     },
     {
-      "date": "2026-12-15",
-      "added": "2026-12-22",
-      "company": "Omega",
-      "headline": "Second-hand data",
-      "title": "Omega online store customer data stolen",
-      "category": "data-breach",
-      "status": "confirmed",
-      "teaser": "Licence to spill.",
-      "details": "Swiss watchmaker Omega said attackers used a flaw in a third-party payment module to steal customer data in late November. It shut its online store and fixed the vulnerability.",
-      "impact": "Names, email addresses, phone numbers and purchase amounts from online orders between 2017 and 2021. No card details or passwords. Number affected not disclosed.",
-      "mitigations": [
-        "Delete old order data.",
-        "Patch third-party shop modules quickly.",
-        "Be wary of messages about past purchases."
-      ],
-      "references": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-          "type": "press"
-        },
-        {
-          "title": "SC Media",
-          "url": "https://www.scworld.com/brief/omega-discloses-data-breach-involving-third-party-component",
-          "type": "press"
-        }
-      ]
-    },
-    {
       "date": "2026-12-16",
       "company": "Allstate",
       "headline": "You're in good hands (theirs)",
@@ -1917,7 +2004,7 @@
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Casio UK has since warned customers who left reviews. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Casio UK, Barbour, SteelSeries and Irish nursery retailer Tony Kealys have since warned customers. Barbour had stopped using Yotpo in July. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
       "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
@@ -1959,9 +2046,19 @@
           "title": "WatchPro – Casio",
           "url": "https://usa.watchpro.com/casio-and-g-shock-hit-by-cyber-attack/",
           "type": "press"
+        },
+        {
+          "title": "TheIndustry.fashion – Barbour",
+          "url": "https://www.theindustry.fashion/barbour-warns-customers-after-cyber-attack-on-former-reviews-provider/",
+          "type": "press"
+        },
+        {
+          "title": "The Journal – Tony Kealys",
+          "url": "https://www.thejournal.ie/tony-kealys-data-breach-7268201-Dec2026/",
+          "type": "press"
         }
       ],
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
       "date": "2026-12-16",
@@ -2022,15 +2119,15 @@
     },
     {
       "date": "2026-12-16",
-      "added": "2026-12-17",
+      "added": "2026-12-23",
       "company": "OMEGA",
       "headline": "Time's up, OMEGA",
       "title": "OMEGA customer data breach via third-party component",
       "category": "data-breach",
       "status": "confirmed",
       "teaser": "Swiss precision. Swiss-cheese security.",
-      "details": "Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
-      "impact": "Customers' personal data accessed. Number affected not disclosed.",
+      "details": "Swiss watchmaker OMEGA disclosed that hackers exploited a flaw in a third-party payment module in late November to steal customer data. It shut its online store and fixed the vulnerability.",
+      "impact": "Names, email addresses, phone numbers and purchase amounts from online orders between 2017 and 2021. No card details or passwords. Number affected not disclosed.",
       "mitigations": [
         "Track third-party components in customer-facing sites.",
         "Patch component flaws as soon as fixes ship.",
@@ -2040,6 +2137,11 @@
         {
           "title": "BleepingComputer – 16 December 2026",
           "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "type": "press"
+        },
+        {
+          "title": "SC Media",
+          "url": "https://www.scworld.com/brief/omega-discloses-data-breach-involving-third-party-component",
           "type": "press"
         }
       ]
@@ -2532,6 +2634,94 @@
       ]
     },
     {
+      "date": "2026-12-17",
+      "added": "2026-12-23",
+      "company": "Ardian",
+      "headline": "Private equity, public problem",
+      "title": "Investment firm Ardian hit by 'major' cyber incident",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Past performance is no guarantee of future security.",
+      "details": "French private investment firm Ardian confirmed unauthorised access to its client management system and took its Trustview investor platform offline. The WhiteArmor group listed it on a leak site and demanded $10 million in cryptocurrency.",
+      "impact": "Not confirmed. The group claims about 581 GB of data, including investor records and identity documents.",
+      "mitigations": [
+        "Limit what client management systems store.",
+        "Encrypt identity documents separately.",
+        "Warn investors about impersonators early."
+      ],
+      "references": [
+        {
+          "title": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/ardian-says-it-was-victim-of-major-cybersecurity-incident",
+          "type": "press"
+        },
+        {
+          "title": "Hackread",
+          "url": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-23",
+      "company": "CSG",
+      "headline": "The cheque's not in the post",
+      "title": "CSG attack stalls bills and payments across the US",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Finally, a valid excuse for not paying.",
+      "details": "Billing and payments provider CSG took systems offline after what it called a sophisticated, AI-assisted cyberattack. It is working with the FBI and restoring services in stages.",
+      "impact": "Bill payments disrupted for utilities, towns and internet providers. Greensboro, North Carolina, could not post about 25,000 water bills, and Omaha's utility paused disconnections. It is unclear whether personal data was taken.",
+      "mitigations": [
+        "Have a second way to bill and take payment.",
+        "Waive late fees when the outage isn't the customer's fault.",
+        "Pay only through your provider's official site."
+      ],
+      "references": [
+        {
+          "title": "City of Greensboro",
+          "url": "https://www.greensboro-nc.gov/Home/Components/News/News/23423",
+          "type": "press"
+        },
+        {
+          "title": "Village News",
+          "url": "https://www.villagenews.com/story/2026/12/17/news/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/83438.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-23",
+      "company": "ServiceNow",
+      "headline": "Ticket closed. Sandbox open.",
+      "title": "ServiceNow AI Platform zero-day exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-138442",
+      "teaser": "Your incident has been assigned to: an attacker.",
+      "details": "ServiceNow disclosed a critical flaw in its AI Platform that lets attackers escape the script sandbox and run code without logging in. It said it had detected limited exploitation and told affected customers directly. The US cyber agency CISA gave federal agencies until 25 December to patch.",
+      "impact": "Attackers could run code on vulnerable instances. The number of customers affected has not been disclosed.",
+      "mitigations": [
+        "Install the fixed release; there is no workaround.",
+        "Check instances for signs of earlier compromise.",
+        "Restrict who can reach your instance."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "company": "Nevada Health Link (via Vimo)",
       "headline": "Nevada Health Leak",
@@ -2615,7 +2805,7 @@
     },
     {
       "date": "2026-12-18",
-      "added": "2026-12-21",
+      "added": "2026-12-23",
       "company": "HMRC",
       "headline": "Taxing times for 8.5 million",
       "title": "HMRC hacked via unpatched flaw and never told victims",
@@ -2623,7 +2813,7 @@
       "status": "confirmed",
       "cve": "CVE-2017-10271",
       "teaser": "HMRC always finds out. You, apparently, don't.",
-      "details": "The Information Commissioner reprimanded HMRC for failing to patch CVE-2017-10271, an old Oracle WebLogic flaw, which attackers used in 2023 to steal data on 8.5 million people. HMRC never told those affected.",
+      "details": "The Information Commissioner reprimanded HMRC for failing to patch CVE-2017-10271, an old Oracle WebLogic flaw, which attackers used in 2023 to steal data on 8.5 million people. HMRC never told those affected. HMRC denies a cover-up: it says the data was of low sensitivity and that the regulator found no requirement to notify people.",
       "impact": "Data on 8.5 million people stolen; victims were not notified.",
       "mitigations": [
         "Patch internet-facing WebLogic servers.",
@@ -2639,6 +2829,11 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+          "type": "press"
+        },
+        {
+          "title": "Yahoo News – HMRC denies cover-up",
+          "url": "https://uk.news.yahoo.com/hmrc-denies-cover-hackers-steal-135903458.html",
           "type": "press"
         }
       ]
@@ -3113,6 +3308,30 @@
       ]
     },
     {
+      "date": "2026-12-19",
+      "added": "2026-12-23",
+      "company": "Yodeck",
+      "headline": "Sign of the crimes",
+      "title": "Hacked Yodeck screens put to work mining crypto",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Your advert will resume after this blockchain.",
+      "details": "Attackers got into the cloud systems of digital signage provider Yodeck on 19 December and pushed malicious code to customers' screens. Support staff reportedly told one customer that it mined cryptocurrency.",
+      "impact": "Screens went blank or misbehaved. Names, contact details, addresses and device locations were accessed. No payment details.",
+      "mitigations": [
+        "Put screens on their own network.",
+        "Replace any keys or tokens shared with Yodeck.",
+        "Block the domains Yodeck has published."
+      ],
+      "references": [
+        {
+          "title": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "added": "2026-12-20",
       "company": "MyRepublic",
@@ -3286,6 +3505,88 @@
         {
           "title": "Duke Today",
           "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-23",
+      "company": "Voya Financial",
+      "headline": "Bon Voya-ge, data",
+      "title": "Voya breach exposes financial advisers' details",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Advisers advised.",
+      "details": "US financial firm Voya said attackers got into two online portals used by financial advisers. State filings put the theft on 26 and 27 October; Voya found it on 29 October and told the stock market regulator on 21 December.",
+      "impact": "Names and Social Security numbers of more than 8,400 advisers. Voya has not said whether customer data was taken, but says funds were never at risk.",
+      "mitigations": [
+        "Freeze your credit if your details were exposed.",
+        "Require phishing-resistant login on adviser portals.",
+        "Tell people sooner than two months later."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-23",
+      "company": "Interbank",
+      "headline": "'Scheduled' maintenance",
+      "title": "Peru's Interbank admits outage was a cyberattack",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "We were working on the system. So were they.",
+      "details": "Peruvian bank Interbank shut down its channels on Sunday 20 December and first blamed preventive work. On 23 December it told customers it had detected a threat 'enhanced by artificial intelligence'. The central bank is considering a fine over how it was told.",
+      "impact": "App, website and cash machines were down until Tuesday. The bank says accounts are secure.",
+      "mitigations": [
+        "Tell regulators and customers the truth first time.",
+        "Rehearse shutting down and restoring channels.",
+        "Keep some cash for outages."
+      ],
+      "references": [
+        {
+          "title": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/23/interbank-si-recibio-un-ciberataque-y-la-caida-no-se-debio-a-trabajos-preventivos/",
+          "type": "press"
+        },
+        {
+          "title": "El Comercio",
+          "url": "https://elcomercio.pe/economia/peru/bcr-sobre-caso-interbank-si-hubo-un-ciberataque-noticia/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-23",
+      "company": "First Community Credit Union (Rhysida claim)",
+      "headline": "Credit where it isn't due",
+      "title": "Rhysida gang claims North Dakota credit union data",
+      "category": "ransomware",
+      "status": "claimed",
+      "teaser": "Going once, going twice, going to the police.",
+      "details": "The Rhysida ransomware group listed First Community Credit Union of Jamestown, North Dakota, on its leak site and offered the files for 70 bitcoin. The credit union has not confirmed an incident.",
+      "impact": "Unverified. The gang claims 1,176 GB of files, including tax identification numbers for about 54,000 people.",
+      "mitigations": [
+        "Treat leak-site claims as unproven until confirmed.",
+        "Members can freeze their credit as a precaution.",
+        "Watch accounts for unfamiliar activity."
+      ],
+      "references": [
+        {
+          "title": "American Banker",
+          "url": "https://www.americanbanker.com/news/ransomware-gang-claims-54-000-ssns-from-n-d-credit-union",
           "type": "press"
         }
       ]
@@ -3678,6 +3979,146 @@
       ]
     },
     {
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "company": "Erie Insurance",
+      "headline": "Erie silence",
+      "title": "Erie Insurance policy and claims data stolen",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Not covered: acts of hackers.",
+      "details": "Pennsylvania insurer Erie Indemnity told the US stock market regulator that attackers had stolen information from its network. It has called in forensic experts and law enforcement. Erie was also hit in 2025.",
+      "impact": "Confidential policy and claims information taken. The app and online accounts were unavailable on 22 December. Number affected not disclosed.",
+      "mitigations": [
+        "Test that fixes from the last breach still hold.",
+        "Limit bulk access to claims files.",
+        "Offer phone service when portals are down."
+      ],
+      "references": [
+        {
+          "title": "Cybersecurity Dive",
+          "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+          "type": "press"
+        },
+        {
+          "title": "DysruptionHub",
+          "url": "https://dysruptionhub.com/erie-indemnity-cyberattack-policy-claims-data/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "company": "Dicker Data",
+      "headline": "Dicker with your tenancy",
+      "title": "Intruder used Dicker Data to reach Microsoft cloud customers",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Temporary Access Pass, lasting consequences.",
+      "details": "Australian IT distributor Dicker Data said an intruder used stolen credentials and Temporary Access Passes to get past multi-factor authentication. They then used its admin rights to create accounts and reset passwords in partners' Microsoft tenancies.",
+      "impact": "About 60 Microsoft tenancies targeted. Dicker Data has found no evidence of data theft, but warned that the intruder may have left other ways back in.",
+      "mitigations": [
+        "Check for new admin accounts and app registrations.",
+        "Remove standing partner access you don't need.",
+        "Restrict who can issue Temporary Access Passes."
+      ],
+      "references": [
+        {
+          "title": "Dicker Data",
+          "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "company": "Ivanti",
+      "headline": "Help desk needs help",
+      "title": "Ivanti shuts cloud help desk service after AI-driven attack",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Have you tried turning it all off? Yes.",
+      "details": "Ivanti suspended its commercial cloud IT service management platform after an automated attack using AI tools spread across customer environments. It says the product's own features were abused and does not believe a zero-day was involved.",
+      "impact": "Attackers reached a database of credentials for customers' connected systems. Ivanti told every commercial customer to treat them as compromised.",
+      "mitigations": [
+        "Replace every credential shared with the service.",
+        "Start with Microsoft Entra ID applications.",
+        "Give integrations the least access they need."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+          "type": "press"
+        },
+        {
+          "title": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "company": "ClickDimensions",
+      "headline": "Clickbait and switch-off",
+      "title": "ClickDimensions offline after customer app secrets abused",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Unsubscribe. Urgently.",
+      "details": "Marketing platform ClickDimensions, now called Click, went offline while it investigates unusual activity. Security firm Huntress saw attackers using customers' application secrets across 18 organisations it monitors. How the secrets were obtained is not known.",
+      "impact": "Attackers requested access to customers' Microsoft cloud data. The total number of customers affected is not known.",
+      "mitigations": [
+        "Delete the Click client secret in Entra ID.",
+        "Look for secrets the attacker may have added.",
+        "Review sign-ins by connected applications."
+      ],
+      "references": [
+        {
+          "title": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-23",
+      "company": "W3C",
+      "headline": "Invalid markup, valid login",
+      "title": "W3C resets all passwords after its validator is hacked",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Error: unexpected element 'intruder' in body.",
+      "details": "The body that sets web standards said an attacker got in through a critical flaw in the software behind its public HTML checker. It spotted the intrusion on 20 December, reset every account password and began rebuilding servers.",
+      "impact": "Password hashes copied. Mailboxes, member records, source code and server credentials are being treated as exposed. Published standards were not changed.",
+      "mitigations": [
+        "Update the Nu HTML Checker if you run it.",
+        "Change your W3C password and any reuse of it.",
+        "Isolate public tools from internal systems."
+      ],
+      "references": [
+        {
+          "title": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "added": "2026-12-22",
       "company": "Queensland Health",
@@ -3784,1014 +4225,283 @@
       ]
     },
     {
-      "draft": true,
       "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "added": "2026-12-23",
+      "company": "Fidelity International",
+      "headline": "High-fidelity copy",
+      "title": "Fidelity UK personal investors' data stolen",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 22 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 23 December 2026",
-          "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 23 December 2026",
-          "url": "https://mastodon.social/@itsalreadywhen/117837160821268547",
-          "type": "press"
-        },
-        {
-          "title": "Intelligent CISO – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOElZbEJManJuTFhZX2h0ZmRFMWFudmJMQWlzTWlZZmxqeDFEbHkweUFIZU10TmlsQ0c0MXlUOGcxWTZ1b2g3al85STVoVk05d1NMbENHcjVkN1NiaUhvc3dUaTVQMkdkVW15R0lCMS1hMmxaWFktM2RLUTFxRnM2UW11RFNSNHVyQjQyZWpoZHBYMm1uU0IzODBuOXlBd245UjF0bkJ3ejZneU9ucVViUmZIWEcwNnRaNTRpa3NoUGtvYWRP?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "SC Media – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnZiWTR5a0pGV0ZmS09OU05hSENGSlRXR1Y1TUloWmJuZkhtQ1VpdlNhTVJPSHlndzZ6N2sxUXpQZGVjaTZrNGhhUHR2b09qQXhIcHBOM1BXMUxTM3lvMG43Yi11QWtBVjJkTGhQSVgxRE9uTG9FOW9kRHhPMEZSTklBQURSZGNra3pFbloyNU1XQTNUdTVyS3lJTG0xTm9SY2U4TVhvcXUwSDI2eHlr?oc=5",
-          "type": "press"
-        }
+      "status": "confirmed",
+      "teaser": "The value of your data can go down as well as out.",
+      "details": "Fidelity International said an intruder took UK Personal Investing customers' details from a platform used to email them. It is the third big UK investment platform hit this month, after Hargreaves Lansdown and AJ Bell.",
+      "impact": "Names, email addresses, dates of birth and postcodes. Money and investments not affected. Fidelity has more than 1.7 million UK customers but has not said how many were affected.",
+      "mitigations": [
+        "Be wary of urgent messages about your investments.",
+        "Keep dates of birth out of mailing platforms.",
+        "Log in directly, not through email links."
       ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "impact": "TODO",
-      "mitigations": [],
       "references": [
         {
-          "title": "BleepingComputer – 22 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-          "type": "press"
-        },
-        {
-          "title": "SOCRadar – 22 December 2026",
-          "url": "https://socradar.io/blog/ivanti-itsm-breach-storm-3429-microsoft-365/",
-          "type": "press"
-        },
-        {
-          "title": "The Guardian – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHp0M0NXdXB5UkQzQVRPaU5lZE9PWkczZFZJWC1pVzlCY3ZOU0R4bVVrdjYwVmVxaVJZNVJfUHQ1d1RfTHRaOU03aF9rYnlMQkRCMjVhR1didDRhMEZzWk5wU0plSDZWMkRLNktET3lsblRyaFRFNmp1TFowVm1wb3QySUlIajlKSlJaWmNua3d6WVhqYVJ6NWpCY1lNdzUyMW9QMXU3OWxOeE56XzhVYldWNTNTSkhLTEhuYWdMQ0EtM2tPdHFkbEJ3UUlPazJESUNoN2tZNHk5TWR6UkJRUGtjckhqS2YtMm1XeUdvRVZyTnVaN2c?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "DysruptionHub – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDY0ZlRMUzJkZWExTDJ3YTVzcEpZLXN5RVBwb0RPSXUzM3dTNDJ1MEpsZ2U1OEwwTEhjenNZdFN3dkZjVWdhd3hnLUNzMkdkakxRbEdlVWRTUkU3dVlQWmNNS09oUmdCRGk0MkhxNWxxUEhjNVowc3JBcG9VSGFIUjFmRUtSYkE?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 22 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 23 December 2026",
-          "url": "https://mastodon.thenewoil.org/@thenewoil/117836690279546116",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 22 December 2026",
-          "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-          "type": "press"
-        },
-        {
-          "title": "Arageek – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVpkdTktbkhoSkNVWVhZZmxkcllGdVU0RmVRdkxncDdyYXFPVmVCcUljTTl2OE5zWllMOEZzVXpHc1V4VThldlpDY2kyNVRFX093NmU4UnlFTHN3dnd4UDBYdTZnb2xDbUFJR0pyb2xmZTY2OWpiOGwtVVFyZzJEcEhtbUV6VnVMc2txV1NteURtZmdXZzNGT29ESm5VVmc?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen…",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Help Net Security – 23 December 2026",
-          "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-          "type": "press"
-        },
-        {
-          "title": "Dark Reading – 22 December 2026",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 22 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-22",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "SteelSeries hit by data breach: customers' personal information and orders compromised",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "SteelSeries hit by data breach: customers' personal information and orders compromised French Breaches",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "French Breaches – 22 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVpZUmowVS1SeVJXVkdXakwzZi1xM0xySWJ0MjVfZEt4VHFYNFBqYmNRak9jZTBTNDFvSVp3dkk2Z1dZSVhMbnJuVHVGVVRKaGw4ak9RTzVrUmxKRE1rcWhfQkxQbldrNTVObzRaeFZrSW9vb1M3T050Y1ZNSGU1WjQxRkxnMURjMjUyMy1R?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 23 December 2026",
+          "title": "The Record",
           "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
           "type": "press"
         },
         {
-          "title": "Mastodon #databreach – 23 December 2026",
-          "url": "https://infosec.exchange/@securestep9/117837159697483005",
-          "type": "press"
-        },
-        {
-          "title": "Mastodon #databreach – 23 December 2026",
-          "url": "https://infosec.exchange/@cyberworldops/117836730594514085",
-          "type": "press"
-        },
-        {
-          "title": "The Record from Recorded Future News – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWFRPSzMtc2NHNnJvTF9HY2loMm1GZGp0V0hQTWVCaktsMFAwWTREMDhBdzlWUVhQYVlwRE5pcG1PLW9LZ1lWX2RGVzFsdF82cC1XemZWOXN5V3pwcFpUTnNEV2p4THlTZlVTZmRWZGxFOXpkN0E?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Guardian – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2tmWVZJSlEwSUJrNEJLNV9ZaW1oVTZqU0FmQXl0aVpPQXBVMlR3WVlhMWlzaFcxbGRSYzFMVzFROG1EeVh1WnJZNWUzVXh5UEk3SEhZcW5teVQ3TFo0bTc3OXg4Z0xwOUJqSFV3UkFPblJFeXpzWDlvMk4wV1BPVDhwWmZTaE1XanJGM2hqWno1X1NNb1VhTVJLakxaa1RpaHlqM3hNa05UOFgyYWVV?oc=5",
+          "title": "Money Marketing",
+          "url": "https://www.moneymarketing.co.uk/news/fidelity-latest-investment-platform-hit-by-cyberattack/",
           "type": "press"
         }
-      ],
-      "added": "2026-12-23"
+      ]
     },
     {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "company": "UK Labour Party",
+      "headline": "Membership has its disclosures",
+      "title": "UK Labour Party member data accessed",
       "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "Canvassing opinion, and contact details.",
+      "details": "The Labour Party told members and supporters that some personal data held on its digital systems had been accessed. It took campaigning and membership tools offline and told the regulator, the National Cyber Security Centre and police.",
+      "impact": "A limited amount of personal data. The main membership and donation systems were not accessed. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of unexpected calls, texts and emails.",
+        "Clear out old campaign tools and their data.",
+        "Treat political membership as sensitive data."
+      ],
       "references": [
         {
-          "title": "BleepingComputer – 23 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-          "type": "press"
-        },
-        {
-          "title": "BleepingComputer – 23 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-          "type": "press"
-        },
-        {
-          "title": "BleepingComputer – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUc2U2x6UXIyQ0xCTFMyS09BbWdZOEc2ZFFZWFo3RnNxTEZOS1ZqYkNUak9femJGWTdkWGFhSF9kUFYyZUhPaFM5U3VJaXBNS29MaUlpS0JLODlISGdRM2ptcXRfMzdzOUhoeVRRc1dPRmgwcEsyaHZ3VEJ0X2NubDJvQ1dfWFpqWUpqcFRKcTlwSDJfNGlmajRIZngtb3NyLU9ITmcyb3lNUGpmbEFheWcxdEtNQdIBuwFBVV95cUxQSnotQl8yNjFZYk1fc1oyYXluNDlwTlM0Rmg4MTN1MHUzT3BQbEMyQkYtTWF2amJwVFRlNzlscDFPODIwaVBUNnZJMTRRWUpOcXlJMGRZMzZ6SlVyQkt3cnlYVDRtaG05aFV2cjZ2ODcwUV8tVl9EajhDWjFSUmlEZU1jT3lyS0xlTjNldXFMMV9RbWFhOVRtLVNCcmZ1VVlKSjhIU1RyY2lMTDdnZUdjR1JMa25BT0VSRDIw?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "BleepingComputer – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYlJLRk01dWhkUGtTS192bnRaNEdoUHdTV3JOZFFtcEZiT1pHTllWMk9BZEQ1SzZScWdEaDNDU1dzMUs3NzZDWEp1X1BvOFRiRVZQRC14cjBGRjUzV3VlaVJxMDI2YnFINlFPMU50clNfTGU4MGVhWDZITjVJNTFsS09FY3RMa2xkcW5WTWpQMGVCTy1JOHhzVHhyeW9nam1QbjJPQlFydWNVdUdqeDZZVmNYdjJDSFFH0gG-AUFVX3lxTE1ZaE9ieTNQNDVmcDh5VkpuWm1Hd25nN2ZXc3hlZlAwRExDclltX2RXTG04d01ZWkNzTXdpeUQ1OVpla3RXdWZQXzVuSnA0dVFmV1BqeVBLYU1JRVhqSDk2YXRKdmdvNVJVd1VYODVuQXM0ak9tQXNSYXJpY3NqbEFlY1dGcmJtM3NacjdBbHg0VTkwRzdkRjB1NmZFeFpEdktOVzFzUGxjUnYtSUlfLXBWX0RrVDBnM1UzQVdPTXc?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Telecompaper – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3h5VEhueEh0UUV1MlJkem5wVUxVMUY1ZHlHZEg5eDFSZVF1MDdFLWRzTXYwQUY1ZV8zVE9ralU3UjA5UGxEQ3U4SjVRUHI2LXdfczBwVGZ6akxtYXNMRmwtS3J0SU9DbFM1a0lTR0tyc3JGZkRrd1VVRmJJZVRid19uUzlueWQ3bWxQeUVnWDJPd2V1czNOakJPMjI5UXgyb3E1S1hB?oc=5",
+          "title": "The Record",
+          "url": "https://therecord.media/uk-labor-party-data-breach",
           "type": "press"
         }
-      ],
-      "added": "2026-12-23"
+      ]
     },
     {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 23 December 2026",
-          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-          "type": "press"
-        },
-        {
-          "title": "Hemel Today – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk5pcEpVMXUzSWtBUTdKbkowVkZ6clE0Z1NKNF9NbFMzXzJDX1BnbmpicUtPVUlQbVd3LXUwR0sxSTR4QnBOYVd2YUFRb0VJT0JCMkx4VE13RWlzS0ZzX202Y2lrd0kySS1pVGVCUllWVEpMVEp4cjhRVk5OSldUYks2SXlWaENvRE1xcUROVkZyVTY0dHVWWXJ6bDZDcF9LMTBGSGo5Y2ppUXI0VWhpZlROLTczeHJqNEg2TDVUQ1B0aFNNSVlQSVFLTEk1a0U?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR21LSEd2QVc1NUF0RmtrSjdmT1hjMTF6ejdjbU5reEI3cWhwTmQ4enBUT0Y5WXVaSk1IZWd6UXJLcWpDaWRicTBQMkdvdEVzNXFXaEhweThzR2JrZFZEZGE1UXk2b1ZLc2VrazFKTXZnSEMtQ3l1OURwak14MHJ6N1FwMUpCYzFxaDBuS1poSdIBlAFBVV95cUxNbGpDRTFBVWlCNVRZTlZBN3ZtTG1wNDl3Y3liVzgxQ0YzVW42UGhtb01ROEdac05BdlNJV2RsNllvb1l4LWV1eDk5MjRsZmNkLU4yTWxzQ2VvT0kwOFNWSHRvWnNqSGZPUS1WRWhtNVVRRVZnN25NcktPZlJvdHM1dWVIOVFpRlh4ZFdUQzZBSVVhOEFi?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "plansponsor – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82UkVqTU1mdWV1QzZnekIzZUIxekFSWWF6Wmh2WGpvc1AwaEdNQ3EzaXl2TTBBU3MzTDAxdmNyWFkycVJaelFqUzR5dEJWei1tWVg5UURaLVBaWDhxVEg1MFB0OGU1YTMtYU8zZFNfZDBQdHJsd1U5Ug?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "planadviser – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zSHRXTHItd3F1NTl1UG5NcmFRemRpRWN6Yk50U2NjV2p4X2Y5N3FNbHJ0RndsVWFSU1JiRGp6U0NyVVJhSmtKTGRMa0FvclpZeUdaMmJKeG5MWnhoN0d1djJsZlhrdw?oc=5",
-          "type": "press"
-        }
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "company": "Cegid",
+      "headline": "Accounts receivable by anyone",
+      "title": "Hackers test bank accounts through Cegid software",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Balancing the books, one tiny payment at a time.",
+      "details": "French accounting software firm Cegid shut two platforms that link its customers to their banks after a security problem. Online bank Qonto said attackers made low-value test attempts on a very limited number of accounts through that link.",
+      "impact": "About 22,000 Qonto customers can't sync or pay through Cegid. Qonto's own systems were not compromised, and it reports no wider impact so far.",
+      "mitigations": [
+        "Check statements for tiny unfamiliar payments.",
+        "Require approval for payments made by software.",
+        "Review which tools can reach your bank."
       ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "impact": "TODO",
-      "mitigations": [],
       "references": [
         {
-          "title": "BleepingComputer – 23 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-          "type": "press"
-        },
-        {
-          "title": "SecurityWeek – 23 December 2026",
-          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-          "type": "press"
-        },
-        {
-          "title": "CyberSecurityNews – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1abFZqOTVkRVRBeVRjTUFpVVVkRWNCc2FFSmNPWWRVYVotZ0Q4bDByYW03dHdCZXhWU3ZxLU02R3Q1Si1LT29JRFEtNU9BelZYOHhiSm1HN2N4WFhreDNseC1iRmdlV21abk5WcWFVcjRlUEHSAXhBVV95cUxQbFZrWW1UUlpRNUZ2OGdxWUxxUmUxWXJzNVlqNUNtaUJ1Z0dKbldwMDI5TTZybWs4TmxVTG83cm9vRGpaU2tkOXRfZWVOYXM3aHg2U09qck15bUVBellXWk02Xy1NNzVrOXN5ZW5xS2xWVnktbGpmNHc?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Record – 23 December 2026",
+          "title": "The Record",
           "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
           "type": "press"
-        },
-        {
-          "title": "RFI – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNk5SQ0Vyd3VtTmN3V3Vzc1k4eC05UVJTT0c3TWZhVGR0b1RhQWlxLU5HTTBkVzVsZHMtMGVWUnNSU2xKTDBKa1FPODl6V2xjLWg4NGkwU01EaTFIcUFzYmxkVGNwbms1RTh1NkZQeV9EVGgtbjdZV0NIdko2RTBrZ2dZRlMzcWpZc0JaZjhYS0N1cHRPM0tXcmk0QXVYQjNaZWRiTHJpWEVEVy0zX2w5Yg?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "inkl – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1JidW1SRFdIWkxMZnYtMmJSbllsYnJ3LXNrLWJEcU1vckJMcDhMZGhiUm5ZV3FxLU56Q3Q5WTJaN3ZmZUttdlJWVnBYMjY5d2lrUHY0R0drUkx2RG55RlJhSVd4NGRtN29Dc1UyOUF6QWJoemcxemFndk5HcFQxQW0yTUtMbFZHX3AwZW1hYl9yOHVaSXk4cjJ5OEhGbjJu?oc=5",
-          "type": "press"
         }
-      ],
-      "added": "2026-12-23"
+      ]
     },
     {
-      "draft": true,
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "company": "Erkapharm",
+      "headline": "Prescription: strong passwords",
+      "title": "Russian pharmacy chains down in suspected cyberattack",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Take one outage twice daily.",
+      "details": "Four Russian pharmacy chains owned by Erkapharm stopped trading for at least two days. Russian media sources blamed a large-scale hack; the company cites technical problems and has not confirmed an attack.",
+      "impact": "The chains run more than 1,000 pharmacies. It is not known whether customer data was taken.",
+      "mitigations": [
+        "Let shops sell essentials offline.",
+        "Keep shop tills separate from websites.",
+        "Hold prescription records in a second place."
+      ],
+      "references": [
+        {
+          "title": "The Record",
+          "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+          "type": "press"
+        },
+        {
+          "title": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "company": "Occident",
+      "headline": "Occidents will happen",
+      "title": "Spanish insurer Occident's customer names accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "No-claims bonus: under review.",
+      "details": "Spanish insurer Occident said an intruder reached basic data on some policyholders. It has fixed the flaw and told the data protection regulator.",
+      "impact": "Customer names and policy types. No contact, bank or card details, or passwords. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of callers who know your policy type.",
+        "Test customer portals for access flaws.",
+        "Limit what each lookup returns."
+      ],
+      "references": [
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/occident-jysk-w3c-nestle-cyberattacks-us-military-alibaba-code",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Barbour warns customers after cyber attack on former reviews provider",
+      "added": "2026-12-23",
+      "company": "itch.io",
+      "headline": "Retro gaming, retro data",
+      "title": "itch.io breach exposes accounts from before April 2015",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "An indie classic nobody wanted remastered.",
+      "details": "Game marketplace itch.io said an intruder got into an old server and copied a 2015 database and early source code. It disabled old passwords on about 43,000 accounts and reversed bogus claims on old purchases.",
+      "impact": "Usernames, email addresses, hashed passwords, purchase history and some payment and payout records from before April 2015. No evidence that current systems were reached.",
+      "mitigations": [
+        "Switch off servers you no longer need.",
+        "Change old passwords reused elsewhere.",
+        "Turn on two-factor authentication."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-23",
+      "company": "FMG",
+      "headline": "Fleeced",
+      "title": "New Zealand rural insurer FMG has 13,242 files accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Flocks, stocks and two smoking servers.",
+      "details": "New Zealand farm insurer FMG said thousands of files had been accessed in a cyberattack, some with client information. It switched off its online portal as a precaution. The 2027 Dataleaks group has listed it on its leak site.",
+      "impact": "13,242 files. Core insurance, banking and card systems were not accessed. The group claims the files include health and claims details; FMG has not confirmed that.",
+      "mitigations": [
+        "Keep claims files out of shared folders.",
+        "Hang up and call your insurer back.",
+        "Tell clients exactly what was in the files."
+      ],
+      "references": [
+        {
+          "title": "1News",
+          "url": "https://www.1news.co.nz/2026/12/23/rural-insurer-fmg-hit-by-cyberattack-more-than-13000-files-accessed/",
+          "type": "press"
+        },
+        {
+          "title": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-23",
+      "company": "Metlifecare",
+      "headline": "Unwelcome visitor",
+      "title": "NZ retirement village operator Metlifecare breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Please sign in at reception. Not as someone else.",
+      "details": "New Zealand retirement village operator Metlifecare confirmed a cyberattack after claims about its data appeared online. Someone had accessed an employee's account on 18 December.",
+      "impact": "Files accessed; the company says they did not contain detailed health records. Number affected not disclosed.",
+      "mitigations": [
+        "Help older relatives spot scam calls.",
+        "Use phishing-resistant login for staff accounts.",
+        "Limit which files one account can open."
+      ],
+      "references": [
+        {
+          "title": "Stuff",
+          "url": "https://www.stuff.co.nz/nz-news/361074186/live-metlifecare-confirm-data-breach-latest-round-cyberattacks",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-23",
+      "company": "SouthGobi Resources",
+      "headline": "Coal in the stocking",
+      "title": "Mining firm SouthGobi hit by ransomware",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "Someone made the naughty list.",
+      "details": "Coal miner SouthGobi Resources said it found ransomware on 15 December on IT systems in Hong Kong, mainland China and Mongolia. It took systems offline and notified the Hong Kong authorities.",
+      "impact": "Production, financial and company data encrypted, and some employee information may be compromised. Its Mongolian mine is operating normally.",
+      "mitigations": [
+        "Keep mine systems separate from office IT.",
+        "Test restoring from offline backups.",
+        "Prepare staff notices in advance."
+      ],
+      "references": [
+        {
+          "title": "SouthGobi – announcement",
+          "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/southgobi-announces-cybersecurity-incident-1563989",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-23",
+      "company": "Vita Green",
+      "headline": "Not a healthy supplement",
+      "title": "Vita Green supplier breach may affect 145,000 customers",
       "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Barbour warns customers after cyber attack on former reviews provider TheIndustry.fashion",
-      "impact": "TODO",
-      "mitigations": [],
+      "status": "confirmed",
+      "teaser": "May contain traces of your address.",
+      "details": "Hong Kong health products company Vita Green said a service provider's systems had been accessed without authorisation. It has told the police and the privacy commissioner.",
+      "impact": "About 145,472 customers: names, email addresses, phone numbers, addresses and order details.",
+      "mitigations": [
+        "Ask suppliers to delete data they no longer need.",
+        "Be wary of messages quoting past orders.",
+        "Set breach reporting deadlines in contracts."
+      ],
       "references": [
         {
-          "title": "TheIndustry.fashion – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVluejdJTkstaENIbFhMMVE2QzVEWlBPd05oNWVTRWNtaXI4M3FITXhsQUlzRm5QMUx1RWFqN1Z5Qm9UNHQ2SU1qdUNuNVpfeUVkNmtNRzNYZ3JlQ1NDN1ZEZ2wxekk3XzJVMVlvdnVZejFFN3dfalRKUjRRZ0xZT3gxUGZlLXNuUlBaYkkxQ2lxeEwwV1VqYXV0WnQxUm5STEpleg?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Shields Gazette – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDRzajBxQUtxMko4T29BZWowbnBTaTQ0NWdmM0NUVXM2Y1RTaWNoNEVVOVNkOFpLYjhnQ3dib2VQS1JOR29sZjJkMFRtRkNqOTU2S0hhaWRUSG8yVUp2OUpWVWgtMkNReEl4UzlmdDZLZEtmUHMxM3l2eEYwUmwwbzduZE9IOVFxTW95OS03YWVoTTZxRklTRTNpWUhrT0VJZHpCc0JsOGtMVUtLd3BCNDRXZE4?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "FashionUnited UK – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ29tOFo4M2FoOG8tbElIV0ZvNGJMQ1R1YURKVkhTanhBN0dKX1RHWFdvOW5zWlY2QWlqRUZ3M0VXeGliMlhkRTljRUNieGxFeGwxNkx6b1BRQWgyOE0tNjBVOUZYZFZtNXhrS0hFZi1BOGw3bU9MTTVPRlpEbnhrN1FmSDdZRDJZU2Q1WVFEbGQtSGNqR2Z4cTRpVV95emdtdlVLWTVqVE50Smp2T1lsaEtZcjdWUHZzaURXeQ?oc=5",
+          "title": "The Standard (HK)",
+          "url": "https://www.thestandard.com.hk/news/article/352199/Vita-Green-data-breach-may-affect-over-145k-customers-PCPD-says",
           "type": "press"
         }
-      ],
-      "added": "2026-12-23"
+      ]
     },
     {
-      "draft": true,
       "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Ransomware gang claims 54,000 SSNs from N.D. credit union",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Ransomware gang claims 54,000 SSNs from N.D. credit union American Banker",
-      "impact": "TODO",
-      "mitigations": [],
+      "added": "2026-12-23",
+      "company": "An Post (dog licence site)",
+      "headline": "Who let the logs out?",
+      "title": "Irish dog licence site offline after cyberattack",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Bad actor. Sit. Stay.",
+      "details": "Offaly County Council said An Post had told it that Ireland's dog licence website, licences.ie, was taken down because of a cyberattack and will not return until mid-January.",
+      "impact": "Online dog licence sales suspended; licences can still be bought at post offices. It is not known whether data was affected.",
+      "mitigations": [
+        "Buy your licence at a post office for now.",
+        "Ignore emails asking you to renew online.",
+        "Keep a counter service as a fallback."
+      ],
       "references": [
         {
-          "title": "Mastodon #ransomware – 23 December 2026",
-          "url": "https://eventmonitor.social/@ransomware/ransomware-gang-claims-54-000-ssns-from-n-d-credit-union-my0i947fsy73xcy52",
-          "type": "press"
-        },
-        {
-          "title": "American Banker – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3UwejV3aWJvRHg1b2RCeFE5ZnkxWWhnbnZBSzgxcmdBQ2VXRndfVmt4VjdVMFNKWk85RjNhblZYbXJrQk1Wc0Z1Mko0OExYeElHd0U1bERGREt0Z3d6eVczdDhQc3RLT0p5S2tWeFNfLTl0QVpnQkdjcHVKM3pfeElXZzgzdTRPdTJ3cmlGYnB5TjZxckZV?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "ClassAction.org – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWlfcUVJWl82anhNWjc4TVFVZHItWmJ4WHo3N0pIOHg0M2VXWU9FUDl1RGNJdHQzY00tVUxnQjU0SF83eG1BYVdoV3NhQ2dNYmcyUU04V2FlUzI5bGhxRW9lY1B5N01PdXVpT2FZQUZXem10NGV1Ylp3ZVV0MDR3dnN2enJJTHZjb1dNUFpLdEk?oc=5",
+          "title": "Offaly Independent",
+          "url": "https://www.offalyindependent.ie/2026/12/23/dog-licence-site-hit-by-cyber-attack/",
           "type": "press"
         }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "News - Quest Diagnostics data breach affects 2.45 million people",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "News - Quest Diagnostics data breach affects 2.45 million people teiss",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "teiss – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "teiss – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNEJLTnYxak9DR2NfMWlPT1ZhUXQ2djJ1WG5HcDVZWGVvc0RQMVZLaTJVbGVEYjZ6b1NlUHRMXzZHLUpZeWJ6Q3o2dlM4SVY4S0FqVGJfb0s2VUNNWVA5akF0a3hTb1NsYVVRdmtoUEdlMDNXZWtya3BzVmQ3bHFhcWVRcF9ORXJ1bENfVHlBYVM1c09GY2J5WXBEcVVPQzQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Urgent warning over pension provider used by 1.7m Brits after data breach",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Urgent warning over pension provider used by 1.7m Brits after data breach Daily Express",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Daily Express – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE1PZUdLX1E5UHRLMVRmRDg0VUotcnlZVmNOUkx3UG1adk9Mb0xUQlZ4QWQxVTNqdVVEZ2R6N2xhWWNqNXZ4NW1uQV93cmpWckV3VDRXdWRjQjM4dFNNTHdocEJjRTAtSmZOQjh3ZWsxNHVJdGtQaUNjV2RLaDZlZExhSDfSAYoBQVVfeXFMTlpyTnRBdmJ4enROMzVRdHhwQkNGLURWcV9Bd3kteW1ldTdkU0tzYUhrS1lZbzNYWm5oMTRWYjRYNlhoSWNnc0t5bUdkVGJaRHFfRTR6SlRQVGZFQ1FtNXFGOHV5a1lrdktONExZSGs3d2cxaFpaQm9JWUlqazN3U1NKZmZ2LWd6elFB?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "The Sun – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGVCb01xVzkzcFlYczlfSk10cFhyN1V6akdoMk9vVWEtclJuQTVhQm1rSXdsNmw5QnY4OG1FN19zQXFjeEphUEJSc1RiT3hiMEFKX0tOYjZGdDdLLUVUTmdzVW54UG5URzlFZFNPRW1OY3NXMndEb1B5OXg2Q2ViOHRoODFickZtVG5qYWl6QkNJdTFIZl9YbDBncw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "OnlyFans data breach notice posted online, impact still unverified",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "OnlyFans data breach notice posted online, impact still unverified Cybernews",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Cybernews – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWNvZjNWem8xc213U0ZDM2FfSEU0WEF4QzdBbmhlblNQbktCbHJEdTFtMDZNUzVUdERQSm4zY1RDNW5OOFZaRjJuczJMRWtuNld0bEpna1NJUnFOZTgyY3VEaFFlb3FmdVMxaXRZb2I0b1dHZDd6bkxNNUhFNzVsSGhhZ0k?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "Pasquale Pillitteri – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTQtSzdtRHZPYmt1M1luMVI2YXVjLXJLN2N5eEVTU0RMN19tTXpnVWJoTVcta3BaUm9CTEI4bVBwWUVGNFpKV0JyNkR6d3FwUHpSc3l2LUI1ZlJNUW9wd2lSZk9tZWdZdzktbGZRcW95ZWx2R2l1aW5ocEpJc3EwVUZjY0Q?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "United Arrows Data Breach: Data Taken and What to Check",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "United Arrows Data Breach: Data Taken and What to Check Gridinsoft",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Gridinsoft – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SLV95dlB1MXhuR3VTMjNJbWRsN3VCSGdqY3h6dFQxQlNCWUJoUUo2Z0FhSGs1M0h0eVFEM1BMQmpvcjBUZlpYVXRRSDV2RjZYbnF1SExHQm53TTE1Z1RIVHhGbE0?oc=5",
-          "type": "press"
-        },
-        {
-          "title": "NDTV – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORi16OFRuLXRWZW9XT3VOSmRTNVU3Y2VGZkxEQUdWM0FaQk0zVW1SM21DR3ViNlhhdmJ2MDJNQ1NTYXZ0Y0s2WDVhaEhKZkdVaFVhcWtKNzZPUHlDSXpCVE91M2hYWEVwT2s3RW5xMTQycEFHc2tUbkZUMjJDWXJQOVh6Mm95WGl6dFVmQzVhQm0yN1l0MVZ0U3Z1ck8wQTDSAacBQVVfeXFMT2pGbmlONk13TFRDeC1OWEhfVk5WeU51MnIwT0pZZzc1dmVxeTh3OGhsR2h6ay13T2htWGNnZHowOEVoX2hLTldDU1NZaTJaZllyODVPcEZUY3dCM09wQWR0dUdGUnM5N3hNVDJTZzNxenlFcGdLdGs0MDJRaUFtR0kxRVUxY0s3eW80V2piT2JkeFJWNDVxMzM5dHVZdHhCNFhxVVhIbk0?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "BleepingComputer – 23 December 2026",
-          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "category": "vulnerability",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SecurityWeek – 23 December 2026",
-          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Hong Kong pushing for a 48-hour data breach notification law",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Hong Kong pushing for a 48-hour data breach notification law Hogan Lovells Cadwalader",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Hogan Lovells Cadwalader – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzVxWDJOc3BKNktrQWZFSGVydVJweWdVODJMZEQ3OUpLcGNWRzdtY1RzWGRib0ZTc0RRZXpxU0NUV1paYzVWMUFLazRmSUhHdlRvb3JxT2MyLXRqUmVyeVJWTmVDWmZEZmpMTHgwRlFVZlhKRWFobWZQN0xLclA4dDBMQXJfQXRPMG84aVVwT2JzUVUwcEl2OXFsaw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Martin Lewis reveals 4 steps every Brit should take after a cyber attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Martin Lewis reveals 4 steps every Brit should take after a cyber attack Metro.co.uk",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Metro.co.uk – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGQ3RjJkNi1qVERCVGRackh5dFc5X3JtMDVPblhiTDg5bDFsZkNhdG9taGQwUHhkcW9DZ3FVOW5pWFRTelRuMV81LS1mNEo4M1FXN01ZZjBrRzVLTTJ5aVFNTloyTXBCSTZXemlvMGFnQmpqa0NqQU9vUVp0ZVFMYVFicWJSeEFOc1kxUExlY2JfU3dUS0RiVklFTzdIVUYwQ1HSAacBQVVfeXFMT3E1X1Y4SUljd0RmTFp0V1VoRTltX0RNdDdmRDJsNGcxVGQ5UU9FR0FoTzJ4b3c5bGJvY0E0UVY3em5CSGJDZFRyY3JkZmlkcmVTeVVpS2RGc2tINlpCUXYwLWxURnJPT25lUWU4QjZSMVl4U0RPc2NOTGRmWDdXQWdjamdCSktacnRJXzVxY2VpSEk4bVJfbVdKTDRaTUpnZlBCYjV4NHM?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "The sensible guide to protecting against a cyber attack on trains and planes",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "The sensible guide to protecting against a cyber attack on trains and planes The i Paper",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The i Paper – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2JNa0RsVVlLLVQxRE8xb1BNR0x6Yk5ZZFZubzhIYnVGNDQwa0p0bFdxWmgxTVVVaWxUcmo2eTNUNEtzdndjLTljUXBBQl9lMWRfRVBPY3dKRXRWR0lSNERDRUlibmc2enhnM1VURmRMN0x4Mi1PbWFrZ3BmbUtOb1k1SmQtS3AyNmdqeWpaYi14bGRaT0x6c2t2dE1JYVlN?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "UK tax office receives reprimand following major data breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "UK tax office receives reprimand following major data breach SC Media",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SC Media – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdE5DMy1Rbzd2MVpwbjBRbWZyYzB4NjVhRUJPXzFQNlY5NG01REtQcktFRUxtMnUtX1ZmdFFkZVZIZEtjZlc1V2tnVU81NnRJX2NsRVBTY01hUWRjMVM3YnlZM04xQWh4U21lUjQ5enBod1BtVzhlaV9vR25ZNXRPb0syMXEyODJHdEhTLTFDdWhlQV93?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Rakuten Securities faces damages suit in Japan over asset data breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Rakuten Securities faces damages suit in Japan over asset data breach MLex",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "MLex – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQU9BMFptX1hqelUwaHVTTnlMUzhocU43dDltOGNjZ21XVW1sTHVnenFsNTgyWTN4ZFdPNUNjRGFkb0Mxc3dWVXR5SGRWbGRRcTI5S2FEdEZFWmlsbFFvaFljT1d2clFVSndZYlRpNkVFQ1hscXR1MFpaNmRvM3IwRW1fRmM3a005aFBjeHRMNkd3Z0xncHdWTjRZOGFSQTUwSDl5WHRzTHYyd3pvbjJ3aDl30gFaQVVfeXFMTVNIYXlXTlBVRXFQOVhhYlRTbjZjcXN2bk9hZVNidGtpNG5mQ3ZjcEEyeDZ4SFlWQWZaMXNvU0hubWNQb3BqNWFqY2RYaXJRVDBrTlQxallqNUJB?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Cyber incident exposes personal details of Unit 8200 alumni",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Cyber incident exposes personal details of Unit 8200 alumni CTech",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "CTech – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfX1VOQWZpWmpQRVpreVNzaS1ldXpYajFyaXZrRzdFUl9KVFhtNXdBdTlZeGtabkIyOGoxWEl3aTFXZmp0Vzg3SHl3NFZUQW9MRUJlR1hSRUJjcXVQNzBGaGJDdjcwTGx3eHc?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Dutch retailers extend gift card validity after cyber incident",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Dutch retailers extend gift card validity after cyber incident NL Times",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NL Times – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFk1emdBU2lMcnA3VktWWXZ4ZkdMa2RWQ1E2MXRKMjRvMWZDUm9WZjE5ZU92LVU2OHY0UnZ6dEw5TGRvd0dNazQ0M3R2SDdpM1NYNFc0RDdDazJITEViMjZyMXRuTHJlNGFiS2paSEdZLWVTR2hPaGsyZnhMQWtndXg2UTU5N3NzVlFFaVVMcw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue TradingView",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "TradingView – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEY5MTYyOWtnM0dhSlVyem1ZMlQ1NDdWcl95aGRyT1pPM2cwRzlBd3FZSS00eG1LbU8tU1VoUUhEMHRBNzhuZmYxSVZId25CLTZVdU9lbEQwaWd2dzNkeVBKLVY3bVNfenAwd29pSUY2TU5pcUZtZlJkTDJSa0ZzMEhPMUFENlJiSFBBUk9ZZ2xkanpOV1RnRUJLb0ZubjZIZThmRmQtMXIxdUtGRzRqa185cHRvdDZvazBndU1uMzFRUlBqZTFVRkJKWFU0MWVPNXNjb3BSczNidw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Vita Green data breach may affect over 145k customers, PCPD says",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Vita Green data breach may affect over 145k customers, PCPD says The Standard (HK)",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "The Standard (HK) – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3p1MXR1RUVFZzBhZWNUcGlFYmxwaVpyR0lHNnJBdkloOHZLQ2JpWlB3bDZuRWtadTNzWnBBLVBiQzBpWmJ6Vm5LT1Roc0QtWkltLXhuQVNDZTJkNk5aM1NmSk5DVm94a3l0TE14YXZ4TGtDcHhoRjBWekk5RFlXSk4yVnNtUnN6bDVHR0hGYmIyRnVvYlZpMEJDa3dDLUFNRy02RjU4MWtsS2VsVjVDaTFrNFQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Yyt204 Ransomware and .yyt204 File Recovery",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Yyt204 Ransomware and .yyt204 File Recovery Gridinsoft",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Gridinsoft – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZm5QTlJIUl9wMHQ0SjZidkFaMkJqMFlQR1pUbFBGQVNnb2pzYm85RDdNWUo1ckdXQnVHZDNhVDQ3Z0xZaV9CakZMN1ZxOU11UlZMeEpjTnl6Zw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Ransomware group takes credit for cyberattack on Omaha city, county systems Omaha Reader",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Omaha Reader – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWc0Q2dnVjllY19oSEk2WWpNTk5WMUlXNWtiZkZFMVdoRkU0RDZaQjNvRFlOUWU5OEtKcEhNaEJ2OGZ0bGVvT2dXZk1iRmRyVUhYbTNzM1BJMDd6bFhWZzY5c1kzbjI5dWtGSGQxV3dUQ3A4VEZrSEpuS1dUaDR0V1Jhc1VqcTR5ZEdzNlNsMXJ0czEyMGdQU1J3cWxaSGZ4N0lNRWY5MEY1NnEw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Business announces it hasn't been affected by a cyber attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Business announces it hasn't been affected by a cyber attack NewsBiscuit",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NewsBiscuit – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkd1ZUVNSEx6SUVRZzNVb1N6U1F2X25LaHZZZGd1ZkdXMDI1aWxWZzRUbTZCWWxpWTJiVnozUmVmWF9uS3kzc21XcXlFZ2ZObV91bThuNEQ3QVJYTWZEdjVaOTRiRmdmUVd0RUM3RXJaQmU2WW1lU1F1UGdTMDNWTnBHR3FLYThmZlRsYXI2WEJRYi1iVnQzaw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Casio hit by third-party data breach exposing customer details",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Casio hit by third-party data breach exposing customer details Gizmochina",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Gizmochina – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ2JqY3g3czZkX1N6cHU1eWlZOEt6SVVkNnJOMFBQUjVGaHRYVHVmQWNSMUV5LXJhMDRleGRzcndTOVJoWEwyR3ZfN2RJaVktc2JsVzdIaG9Rajk3OFBqQklEd1cyR1hETE9xazIyVTdtMlNxcHB6RjRHRVhoeTlRNFluYUhfRDROWXNKYUFMcE1NVEFkaWFtNG9CQnREZHM?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Identity verification provider AU10TIX reports data breach",
-      "category": "supply-chain",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Identity verification provider AU10TIX reports data breach SC Media",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "SC Media – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlZ3WklsOWVTU1dONEpoc0lSY1V1dWF6YlF6bFJwVGdERnh4VFRKeU5fM3FhZk9GR0ZrMVNQeDFsYUw1YlNjYjVrV1FINVdkUjdIb3JBNmk3MWlydk5MS3lCY2RQVnhBTjU2eUotakd2Q2FBYnRRcW9DS216NHUyaXhBcC1VWXotWHVXcjRhcmpxQQ?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Data breach victims could get up to $2.5K in refunds",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Data breach victims could get up to $2.5K in refunds Cleveland.com",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Cleveland.com – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVN5OG1tSUNOYUdPTURQZlRPbm9IZVg4bEx2cllBbmZJY1B3S19GTVJ4bDJQTG5tRWhWX09LTi03NVlHNlp3ZXFab0REMWtZbXAyTTVONlJjSW50M0NMb1NlZW9TdmQtNTdhUmVGU0JwMlh2RGQzT2dDT184UGQxV2s0V0tSOUhpWEtOR0Zva0ktek9fN3Z6TFZR0gGuAUFVX3lxTE5fTGlQb0RuQ3F4SGdjaEh5V2d3YXdwajd5SXFnZmc0cmNyRUZGc2hEUUdaalNZRFg3QUMxemV3eHpGaFp1UE1lV1p2RkM1UEhXUS0wUTFTYVcyTEt5ZHNmSmdmeHVoa0pfdTVPclFqdkdLV3BWTmtOY1RqSlBfYVIxUzFBSVZFc1ZuNU1NcF9uYUdCMWxNV2NwRVNmM1dZelpaSkp4QVJ5TjdUa0htZw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "AI could transform ransomware in 2027 as cybercriminals exploit the value of stolen data",
-      "category": "ransomware",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "AI could transform ransomware in 2027 as cybercriminals exploit the value of stolen data Digital Journal",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Digital Journal – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlQyeXlzVnFxbmFTYzN3RHVZa0xjNWdQQTFVTFB6TXFXTjdKZnlRUWZ3cWs4QkUxVGhNZ0F6S3plOGRYSE40YkQ0UkZuM0hZNmc4cldYeUstT0lWY0o3cktHTkNWa1FmWGZ2SUxDWjE5RUJUTDMxektyZDEwSWVfdUhUbkpHTmlUd0xsSkw1U3gzNmtFcngxaGxkZWgteHc3Ry1ybGZoMy1jNllLSzJLbDZsS1ozbFRiZzBGTjJBc2xwTTVFZTN3?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Customers issued warning as popular nursery retailer experiences data breach",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Customers issued warning as popular nursery retailer experiences data breach Extra.ie",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Extra.ie – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50SVRaZTh1WEtRLUw0dGhVYkF5WkNHcWlKN1A0QWJyY1FUcVI4MUxKNXQ3aUh2TVg0WmxjTjUzVllKTzRoZTZRdVpmTVU4R1l5RVRrRXVBbHkza2E5MEtlTi1SbldTU1FQUFRxQkROaVpsQkI2MGlHdDNR?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Blood test giant’s data breach exposes 2.45 million patients",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Blood test giant’s data breach exposes 2.45 million patients CyberGuy",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "CyberGuy – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ05BTnczMy1hQ0dWcVV6M05WT010ZGdSUGxBaUdEVUUzeWRMdE1JcEtNYWUtWjU1SllsRDVrOGpBdGtJTGRWS2JuVVJLMFB4WGJPQ3VhR0RBOUFZemVTT2dHaWFBbkdXNnVOMF9tSTBZSEN6b2o4bWxkN2FfOTljbkZHTzFDWmJZQW1vZzcyVHRpaVU?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Telecom Department To Seek Details Over Data Breach From Reliance Jio",
-      "category": "data-breach",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Telecom Department To Seek Details Over Data Breach From Reliance Jio NDTV Profit",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "NDTV Profit – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFE1cFFtenBVMEdyS09qdV9oV1BtbXdURFJWaTVTMWlGWjZKSF9xVGdsaXhsR3dTN2hVWGdGcFBXVTZPRHRxTHotcU5Jb0pzbng3VGtnVlp5WVFIa3NGM0staE1xa1o2OGRfMDdMamx4Yks5YThjSWJzTTBRVGVWcUdoVGwwUEZXeVlSNUktUmxsdi1GbFRZLTNrbVRtVlNBS0lmcHZ3REVNVS03R21Cb1I4V1piMFJUbkNBTW1Oaw?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "draft": true,
-      "date": "2026-12-23",
-      "company": "TODO",
-      "headline": "TODO",
-      "title": "Dog licence site hit by cyber-attack",
-      "category": "other",
-      "status": "reported",
-      "teaser": "TODO",
-      "details": "Dog licence site hit by cyber-attack Offaly Independent",
-      "impact": "TODO",
-      "mitigations": [],
-      "references": [
-        {
-          "title": "Offaly Independent – 23 December 2026",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmRiR0JveHNLdmdyY05ONmh6VjBjb1E2TGVFRzNrVjBUbU9fTU9QMHJFaGU1ZGQ1TXBzTFV4dnNvZzJQNUZyUVRVaDRqd0N3WUMzcGdGc0d4RXBsVkFPWHZGbzc4WUs2Ny03TjBnWW9maTNXMTlwS0Q3cERBNFZLd0t4eW1fUkc3?oc=5",
-          "type": "press"
-        }
-      ],
-      "added": "2026-12-23"
+      ]
     }
   ]
 }
