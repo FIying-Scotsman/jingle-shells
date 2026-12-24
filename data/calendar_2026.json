@@ -100,26 +100,37 @@
     {
       "date": "2026-12-04",
       "company": "Woolworths Group",
-      "headline": "Customer data exposed",
-      "title": "Woolworths customer database incident",
+      "headline": "Unexpected data in the bagging area",
+      "title": "Woolworths customer data stolen and online shopping offline",
       "category": "data-breach",
-      "status": "reported",
+      "status": "confirmed",
       "logo": "assets/logos/woolworths.svg",
-      "teaser": "Millions of customer records caught up in a cyber incident.",
-      "details": "Woolworths Group was reported to have suffered unauthorised access to a customer database containing approximately 14 million Australian records. The incident was added to the December incident tracking record with a 4 December report date. Check the original reporting before publishing the final account.",
-      "impact": "Approximately 14 million customer records were reported in the incident.",
+      "teaser": "Everyday Rewards, for everyone.",
+      "details": "Australian supermarket chain Woolworths said on 4 December that criminals had accessed its customer database. On 8 December it took its website and apps offline, and deliveries to stores were disrupted. Its chief executive says online services will not return until the new year.",
+      "impact": "About 14 million customer records: names, dates of birth, contact details and rewards card numbers. ABC News reported that data on 10.3 million Australian customers was offered for sale.",
       "mitigations": [
-        "Restrict access to customer databases.",
-        "Monitor unusual data access.",
-        "Review third-party access controls."
+        "Be wary of messages about rewards points.",
+        "Keep store deliveries running without online systems.",
+        "Hold less customer data in one database."
       ],
       "references": [
         {
-          "title": "Incident Atlas December digest",
-          "url": "https://arun-cloudsec.github.io/incident-atlas/digest/",
-          "type": "article"
+          "title": "RNZ – what we know so far",
+          "url": "https://www.rnz.co.nz/news/business/3135547/what-we-know-so-far-about-the-woolworths-cyber-attack",
+          "type": "press"
+        },
+        {
+          "title": "ABC News – 9 December 2026",
+          "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+          "type": "press"
+        },
+        {
+          "title": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/woolworths-cyberattack-forces-websites-apps-165457695.html",
+          "type": "press"
         }
-      ]
+      ],
+      "added": "2026-12-24"
     },
     {
       "date": "2026-12-04",
@@ -1512,6 +1523,35 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "added": "2026-12-24",
+      "company": "City of Lexington, Kentucky",
+      "headline": "No email, still on the beat",
+      "title": "Lexington city network intrusion sent to the FBI",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Police report: unable to send.",
+      "details": "Lexington, Kentucky, took systems offline after an 'unknown actor' tried to reach parts of its network. It notified state authorities on 14 December, and Kentucky State Police have passed the case to the FBI.",
+      "impact": "Police email was still down on 24 December, but police, fire and 911 kept answering calls. The city has not confirmed whether data was taken.",
+      "mitigations": [
+        "Keep emergency lines off the office network.",
+        "Have a backup email system ready.",
+        "Report early, even before the cause is clear."
+      ],
+      "references": [
+        {
+          "title": "WKYT",
+          "url": "https://www.wkyt.com/2026/12/23/lexington-computer-network-data-breach-forwarded-fbi-potential-investigation/",
+          "type": "press"
+        },
+        {
+          "title": "LEX 18",
+          "url": "https://www.lex18.com/news/covering-kentucky/lexington-government-investigating-network-disruption-possible-data-theft",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "company": "Sainsbury's",
       "headline": "Festive pre-orders, pre-breached",
@@ -2004,8 +2044,8 @@
       "category": "supply-chain",
       "status": "confirmed",
       "teaser": "Rate your experience: one star.",
-      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Casio UK, Barbour, SteelSeries and Irish nursery retailer Tony Kealys have since warned customers. Barbour had stopped using Yotpo in July. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
-      "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Number affected not disclosed.",
+      "details": "A breach at Yotpo, the e-commerce platform that handles product reviews and loyalty for many retailers, has hit a growing list of its customers: Liverpool FC, the Wimbledon online shop, Scamp & Dude, Meshki, Ann Summers, Filter by Molly-Mae, Paper Source, Robinsons in Singapore, and in Australia Kmart, David Jones, Bonds and Kathmandu. IKEA has warned customers in several countries, and in South Africa Sportsmans Warehouse, Toys R Us and Le Creuset were caught too. Yotpo said it learned of claims of data access on 10 December and contained the issue by 14 December, and has rotated credentials and API keys. Coop in Norway has emailed about a million customers, and Casio says up to 1.35 million records in Japan, the US and the UK are at risk. Barbour, SteelSeries and Irish nursery retailer Tony Kealys have since warned customers. Barbour had stopped using Yotpo in July. Barnes & Noble and Brown Thomas Arnotts were hit through the same provider.",
+      "impact": "Names, contact details, addresses, order and purchase history, depending on the retailer. No passwords or payment details. Total number affected not disclosed.",
       "mitigations": [
         "Share only what review platforms need.",
         "Map which suppliers hold customer data.",
@@ -2056,9 +2096,19 @@
           "title": "The Journal – Tony Kealys",
           "url": "https://www.thejournal.ie/tony-kealys-data-breach-7268201-Dec2026/",
           "type": "press"
+        },
+        {
+          "title": "Hacked.com – Coop",
+          "url": "https://hacked.com/news/coop-yotpo-nordic-data-breaches/",
+          "type": "press"
+        },
+        {
+          "title": "Bitdefender – Casio",
+          "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/casio-data-breach",
+          "type": "press"
         }
       ],
-      "added": "2026-12-23"
+      "added": "2026-12-24"
     },
     {
       "date": "2026-12-16",
@@ -2274,6 +2324,35 @@
         {
           "title": "BreachNews",
           "url": "https://breachnews.com/breaches/linxo-data-breach-ibans-balances-transactions-credit-agricole/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-24",
+      "company": "Lowe's",
+      "headline": "How to skimmer a deck",
+      "title": "Card skimmer found on Lowe's checkout",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Do it yourself. They did.",
+      "details": "Researchers at Report URI found that a script on US home improvement chain Lowe's own content servers had been altered on 15 December to load a card skimmer. They proved it with a test order. The file was restored after about nine and a half hours, though some servers kept sending the bad copy into 16 December.",
+      "impact": "Card numbers, security codes, names and contact details typed in at checkout were targeted. Number affected not known.",
+      "mitigations": [
+        "Ask for a new card if you paid there on 15 or 16 December.",
+        "Use integrity checks on every checkout script.",
+        "Alert when a hosted file changes."
+      ],
+      "references": [
+        {
+          "title": "Report URI",
+          "url": "https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/",
+          "type": "press"
+        },
+        {
+          "title": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
           "type": "press"
         }
       ]
@@ -3032,6 +3111,83 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "added": "2026-12-24",
+      "company": "Stanley Black & Decker (Redwire claim)",
+      "headline": "Nailed, screwed and leaked",
+      "title": "Redwire gang leaks Stanley Black & Decker support tickets",
+      "category": "data-breach",
+      "status": "claimed",
+      "teaser": "Measure twice, get breached once.",
+      "details": "The Redwire extortion group said it had breached the maker of DeWalt, Craftsman and Black+Decker tools, and published data it says came from the company's support ticket system. Have I Been Pwned loaded the data on 23 December. The company had not confirmed a breach.",
+      "impact": "4.6 million email addresses in the published data, with names, phone numbers, addresses and warranty details.",
+      "mitigations": [
+        "Ignore 'data breach notice' emails with links.",
+        "Purge old support tickets.",
+        "Restrict bulk exports from help desk tools."
+      ],
+      "references": [
+        {
+          "title": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-24",
+      "company": "Transa",
+      "headline": "The great outdoors, wide open",
+      "title": "Swiss outdoor retailer Transa hit by cyberattack",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Take only photographs. Leave only customer records.",
+      "details": "Swiss outdoor retailer Transa said it had stopped an attack it believes was AI-assisted and closed the security gap. It has paused online use of gift cards because some codes may have been taken.",
+      "impact": "Names, addresses, contact details, dates of birth and order history may be affected. No passwords or card data. Number affected not disclosed.",
+      "mitigations": [
+        "Treat gift card codes as cash.",
+        "Be wary of payment requests by text or phone.",
+        "Delete old order history."
+      ],
+      "references": [
+        {
+          "title": "Watson",
+          "url": "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen",
+          "type": "press"
+        },
+        {
+          "title": "Aargauer Zeitung",
+          "url": "https://www.aargauerzeitung.ch/schweiz/cyberattacke-bei-transa-verdacht-auf-datenabfluss-bei-kunden-ld.4287864",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-24",
+      "company": "RenCommerce",
+      "headline": "Sofa, so bad",
+      "title": "Card skimmer hits furniture stores through RenCommerce",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Free delivery of your card number.",
+      "details": "Security firm Sansec said an attacker had added malicious code to a script that e-commerce provider RenCommerce serves to its furniture stores. It confirmed 220 stores were loading it.",
+      "impact": "Card details could be stolen when shoppers hovered over 'Place order', even if they never clicked. Number affected not known.",
+      "mitigations": [
+        "Ask your platform which scripts it hosts for you.",
+        "Keep shared scripts off payment pages.",
+        "Use a digital wallet instead of typing card details."
+      ],
+      "references": [
+        {
+          "title": "Sansec",
+          "url": "https://sansec.io/research",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "company": "Aldi Australia",
       "headline": "Aldi-n a day's work",
@@ -3587,6 +3743,30 @@
         {
           "title": "American Banker",
           "url": "https://www.americanbanker.com/news/ransomware-gang-claims-54-000-ssns-from-n-d-credit-union",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-24",
+      "company": "The Warehouse Group",
+      "headline": "Where everyone gets a breach",
+      "title": "The Warehouse Marketplace customer data accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Clearance: none required.",
+      "details": "New Zealand retailer The Warehouse Group said an attack hit its Marketplace portal, which handles orders for other sellers. It shut the portal down. Some customers of TheMarket, which closed in 2024, were also caught up in it.",
+      "impact": "1,840 customers: names, contact details, delivery addresses and order details. No passwords or full payment details.",
+      "mitigations": [
+        "Delete data when you close a service.",
+        "Check who still uses old portals.",
+        "Be wary of messages about past orders."
+      ],
+      "references": [
+        {
+          "title": "The Post",
+          "url": "https://www.thepost.co.nz/business/361138956/nzx-listed-tradewindow-latest-company-admit-data-stolen-during-global-cyber-attack",
           "type": "press"
         }
       ]
@@ -4355,6 +4535,69 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "added": "2026-12-24",
+      "company": "Punjab & Sind Bank and Bank of India",
+      "headline": "Banking on nobody noticing",
+      "title": "Two more Indian banks report cyber incidents",
+      "category": "other",
+      "status": "investigating",
+      "teaser": "Your call is important to our regulator.",
+      "details": "Punjab & Sind Bank told stock exchanges it had detected an attempted cyber incident. Bank of India separately reported attempted access to its Uganda subsidiary's mobile app, and suspended that service while it investigates.",
+      "impact": "Punjab & Sind Bank has found no financial loss so far. Bank of India says its domestic operations were not affected.",
+      "mitigations": [
+        "Hold overseas subsidiaries to the same standard.",
+        "Share attack details with other banks quickly.",
+        "Check your account for unfamiliar payments."
+      ],
+      "references": [
+        {
+          "title": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/punjab-sind-bank-shares-lender-flags-cyber-incident-says-operations-unlikely-to-be-affected-575190-2026-12-23",
+          "type": "press"
+        },
+        {
+          "title": "Upstox",
+          "url": "https://upstox.com/news/market-news/stocks/banking-stocks-on-edge-as-punjab-and-sind-bank-detects-cybersecurity-incident-attempt-4th-indian-bank-this-month/article-205494/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-24",
+      "company": "DigiCert",
+      "headline": "Certified skimmed",
+      "title": "Card skimmer found on DigiCert's checkout",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "The padlock was fine. The till wasn't.",
+      "details": "Security firm Sansec found code stealing card details on the shopping cart of DigiCert, which sells website security certificates. It arrived through a translation service, TransPerfect's OneLink, rather than DigiCert's own servers. Sansec calls the group QuickFetch and also ties it to Lowe's, Supré, Gap, Fandango and an altered script at Barnes & Noble.",
+      "impact": "Card numbers, security codes, names and addresses typed in at checkout were targeted. It is not clear how many shoppers were affected or for how long.",
+      "mitigations": [
+        "Keep third-party scripts off payment pages.",
+        "Alert on any change to checkout code.",
+        "Ask your bank for a new card if you paid there recently."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+          "type": "press"
+        },
+        {
+          "title": "Cybernews",
+          "url": "https://cybernews.com/security/digicert-credit-card-skimmer-supply-chain-attack/",
+          "type": "press"
+        },
+        {
+          "title": "Sansec – QuickFetch research",
+          "url": "https://sansec.io/research/quickfetch-supply-chain-attacks",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "added": "2026-12-23",
       "company": "itch.io",
@@ -4499,6 +4742,484 @@
         {
           "title": "Offaly Independent",
           "url": "https://www.offalyindependent.ie/2026/12/23/dog-licence-site-hit-by-cyber-attack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "KFC Japan",
+      "headline": "Finger-lickin' good at sharing",
+      "title": "KFC Japan breach may affect 17.45 million app members",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "The Colonel's recipe is safe. Your birthday isn't.",
+      "details": "KFC Japan said someone had broken into a cloud analytics service run by an outside provider. In Japan, fried chicken is a Christmas tradition, so the timing could hardly be worse. It has suspended some prepaid card functions.",
+      "impact": "Up to 17.45 million app members, which is everyone under review rather than a confirmed count. Phone numbers, dates of birth, prepaid card numbers and PINs, and some email addresses. No credit card data.",
+      "mitigations": [
+        "Never send PINs to an analytics service.",
+        "Check your prepaid card balance.",
+        "Be wary of festive offers by text or email."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+          "type": "press"
+        },
+        {
+          "title": "CyberInsider",
+          "url": "https://cyberinsider.com/kfc-japan-data-breach-17-million-members/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "KEPCO",
+      "headline": "Power to the wrong people",
+      "title": "Military documents leaked from South Korea's power company",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Watt secrets?",
+      "details": "South Korea's state power company KEPCO apologised after a breach on 19 November leaked documents linked to the military. Media reported it on 23 December and KEPCO confirmed it the next day.",
+      "impact": "More than 460 documents, including six batches of restricted blueprints for a power project with the Air Force.",
+      "mitigations": [
+        "Keep classified files off shared networks.",
+        "Hold contractors to military handling rules.",
+        "Disclose before the press does."
+      ],
+      "references": [
+        {
+          "title": "New Straits Times / Reuters",
+          "url": "https://www.nst.com.my/world/world/2026/12/1605248/data-breach-south-korean-power-corp-leads-leak-classified-military",
+          "type": "press"
+        },
+        {
+          "title": "US News / Reuters",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-23/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "Bauer Media Ireland (Cash Machine)",
+      "headline": "And today's losing number is yours",
+      "title": "Cash Machine radio contest entrants' details stolen",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Caller nine, you've been breached.",
+      "details": "Bauer Media, which owns Today FM and Newstalk, said someone got into an outside provider's system holding details of people who entered its Cash Machine competition. The draw itself runs on a separate system and was not affected.",
+      "impact": "Names, email addresses and phone numbers of some entrants. No passwords or payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Hang up on calls saying you've won.",
+        "Never pay a fee to claim a prize.",
+        "Delete entrants' details once a contest ends."
+      ],
+      "references": [
+        {
+          "title": "RTÉ",
+          "url": "https://www.rte.ie/news/ireland/2026/1223/1603953-bauer-media-cash-machine-data/",
+          "type": "press"
+        },
+        {
+          "title": "The Journal",
+          "url": "https://www.thejournal.ie/bauer-media-data-breach-7268258-Dec2026/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "Lea Bank",
+      "headline": "Lea-ky portal",
+      "title": "Lea Bank customer portal breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Interest rates up. So is everyone's interest.",
+      "details": "Nordic lender Lea Bank said someone had access to its customer portal from 8 to 21 December. It shut the portal the day it found out.",
+      "impact": "About 2,100 customers in Norway and slightly more in Sweden, with Finland and Spain also affected: names, national identity numbers and account numbers. No money was taken.",
+      "mitigations": [
+        "Block credit checks if your ID number was exposed.",
+        "Alert on unusual portal lookups within hours.",
+        "Test portals built by subcontractors."
+      ],
+      "references": [
+        {
+          "title": "Hacked.com",
+          "url": "https://hacked.com/news/coop-yotpo-nordic-data-breaches/",
+          "type": "press"
+        },
+        {
+          "title": "Newsy Today",
+          "url": "https://www.newsy-today.com/lea-bank-intruders-stole-data-2-100-norwegian-customers/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "Zermatt Bergbahnen",
+      "headline": "Downhill from here",
+      "title": "Zermatt ski lift operator's web shop hacked",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Black run. Red alert.",
+      "details": "Swiss mountain railway operator Zermatt Bergbahnen emailed customers to say its web shop had been attacked.",
+      "impact": "Names, dates of birth, addresses, contact details and orders may be affected, including those of travel companions. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of messages about your ski pass.",
+        "Collect companions' details only when needed.",
+        "Warn anyone you booked for."
+      ],
+      "references": [
+        {
+          "title": "Nau.ch",
+          "url": "https://www.nau.ch/news/schweiz/bergbahnen-zermatt-sind-gehackt-worden-67218817",
+          "type": "press"
+        },
+        {
+          "title": "Travelnews",
+          "url": "https://www.travelnews.ch/destinationen/33579-noch-ein-tourismusbetrieb-wurde-gehackt.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "Spelpaus (Sweden)",
+      "headline": "All bets are off",
+      "title": "Attack on Swedish self-exclusion register halts betting",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "The house didn't win this one either.",
+      "details": "Sweden's gambling self-exclusion register was knocked offline by an overload attack on 23 December. Betting firms must check it before letting anyone play, so logins failed across the industry. It was back on 24 December, though the regulator warned of possible further problems.",
+      "impact": "Customers of Svenska Spel, ATG and others could not log in. No data theft reported.",
+      "mitigations": [
+        "Protect shared registers against traffic floods.",
+        "Plan for losing a system everyone depends on.",
+        "Fail safely, as the betting firms did."
+      ],
+      "references": [
+        {
+          "title": "NEXT.io",
+          "url": "https://next.io/news/technology/spelpaus-cyberattack-sweden-self-exclusion-restored/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "Quantum CatDV and Movable Type",
+      "headline": "The cat's out of the server",
+      "title": "CatDV and Movable Type flaws exploited",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "cve": "CVE-2026-156442",
+      "teaser": "Movable type. Immovable patch deadline.",
+      "details": "The US cyber agency CISA added two flaws in Quantum's CatDV media library software and two in the Movable Type publishing platform to its list of flaws under attack. Quantum said its two were exploited as zero-days against a customer.",
+      "impact": "Attackers can create admin accounts on CatDV and run commands on Movable Type without logging in. US federal agencies have until 26 December to patch.",
+      "mitigations": [
+        "Update CatDV Server to 10.8.1.",
+        "Install the latest Movable Type release.",
+        "Look for admin accounts you didn't create."
+      ],
+      "references": [
+        {
+          "title": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "type": "press"
+        },
+        {
+          "title": "Security Affairs",
+          "url": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-24",
+      "company": "Australian government",
+      "headline": "Gone fishing, not phishing",
+      "title": "Australian agencies switch off services over Christmas",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "The only winning move is not to be online.",
+      "details": "Several Australian agencies took online services down over the holidays to give hackers less to aim at. The corporate regulator ASIC closed its online registers until 4 January, and the tax office paused some services too. The agencies said they had not been hacked.",
+      "impact": "Company registrations and some tax and employment services are unavailable. ASIC won't charge late fees caused by the shutdown.",
+      "mitigations": [
+        "Switch off what you won't be watching.",
+        "Tell users early, with a return date.",
+        "Waive deadlines that people can't meet."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+          "type": "press"
+        },
+        {
+          "title": "Canberra Times",
+          "url": "https://www.canberratimes.com.au/story/9413670/several-australian-government-services-go-offline-over-christmas/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "NHG Health",
+      "headline": "Your feedback was noted by others",
+      "title": "NHG Health breach affects 1.1 million in Singapore",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Please rate your breach from one to ten.",
+      "details": "Singapore healthcare group NHG Health said someone got into its customer relationship system on three dates in August and September. It has disabled the account used and taken its patient surveys offline.",
+      "impact": "About 1.1 million people: names, contact details, identity card numbers, ages and administrative codes for chronic conditions. Medical records and payment details were not accessed.",
+      "mitigations": [
+        "Keep health codes out of customer systems.",
+        "Be wary of callers who know your ID number.",
+        "Review access logs monthly, not yearly."
+      ],
+      "references": [
+        {
+          "title": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/nhg-data-breach",
+          "type": "press"
+        },
+        {
+          "title": "Malay Mail",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/24/healthcare-cyber-incident-puts-names-nric-numbers-of-11-million-singapore-residents-at-risk/248385",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "CSB Bank",
+      "headline": "Transactions, no questions asked",
+      "title": "India's CSB Bank finds unauthorised transactions",
+      "category": "other",
+      "status": "investigating",
+      "teaser": "Withdrawal symptoms.",
+      "details": "Kerala-based CSB Bank told stock exchanges it had detected unauthorised transactions in some customer accounts and suspects a cyber incident. It briefly suspended some digital services, which are now back.",
+      "impact": "The number of customers and the amount involved have not been disclosed. The bank says there is no material impact.",
+      "mitigations": [
+        "Check your statement and report anything odd.",
+        "Turn on alerts for every transaction.",
+        "Hold unusual transfers for review."
+      ],
+      "references": [
+        {
+          "title": "Business Standard",
+          "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "ScyllaDB Cloud",
+      "headline": "Between SQL and Charybdis",
+      "title": "ScyllaDB Cloud breach exposes customer data and code",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "NoSQL, no secrets.",
+      "details": "Database company ScyllaDB said an attacker used stolen credentials to get into its cloud service's build and production systems between 16 and 19 December. It noticed after unexpected firewall rules appeared in a customer's account.",
+      "impact": "11 customers notified, and data left a small number of clusters. Source code was also accessed. Self-managed ScyllaDB is not affected.",
+      "mitigations": [
+        "Replace your ScyllaDB Cloud credentials.",
+        "Keep build systems away from production keys.",
+        "Alert on firewall changes you didn't make."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "Matchworks",
+      "headline": "Not a good match",
+      "title": "Jobseekers' medical data accessed at Matchworks",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Position filled by someone unqualified.",
+      "details": "Australian employment services provider Matchworks confirmed that some of its files had been accessed. It runs government job programmes, including one for people with disability, and says it has written to the clients affected.",
+      "impact": "One client was told their name, date of birth, government ID, medical information and allowance details were exposed. A gang claims 7,085 files. Number affected not disclosed.",
+      "mitigations": [
+        "Give affected clients a real person to call.",
+        "Encrypt medical and support files.",
+        "Make security part of government contracts."
+      ],
+      "references": [
+        {
+          "title": "Shafaqna / Guardian Australia",
+          "url": "https://en.shafaqna.com/502020/matchworks-data-breach-jobseekers/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "Endesa",
+      "headline": "Shocking, twice in a year",
+      "title": "Endesa customers' ID numbers taken via supplier",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Current events.",
+      "details": "Spanish energy company Endesa told customers that an attack on the firm handling its digital contract signatures had exposed their details. It learned of this on 9 December. Endesa also disclosed a breach in January.",
+      "impact": "Names, phone numbers, email addresses and national ID numbers. No bank details. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of calls offering a better tariff.",
+        "Ask signature providers to delete signed files.",
+        "Never confirm your ID number to a caller."
+      ],
+      "references": [
+        {
+          "title": "Teneriffa News",
+          "url": "https://www.teneriffa-news.com/en/news-en/canary-islands-news/endesa-data-breach-customers-id-numbers-also-affected_1510222.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "Renault Retail Group",
+      "headline": "Number plates on a plate",
+      "title": "Renault dealer customers exposed via call centre supplier",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Zero to breached in one supplier.",
+      "details": "Renault's dealership arm in France told customers that an attack on 14 December had hit the supplier that handles their calls and requests. The French regulator was told on 17 December.",
+      "impact": "Names, phone numbers, email addresses, number plates and details of requests. Number affected not disclosed.",
+      "mitigations": [
+        "Check odd requests with your dealer directly.",
+        "Don't pay fines or fees from a text link.",
+        "Limit what call handlers can keep."
+      ],
+      "references": [
+        {
+          "title": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/en/alertes/renault-retail-group-rrg-mxyj9rrqmk6dnh3x",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "Experience CRM",
+      "headline": "Do not disturb the server",
+      "title": "French hotel software firm Experience CRM hacked",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Room service: someone else is reading the order.",
+      "details": "Experience CRM, whose software is used by more than 2,000 hotels, confirmed a breach of one of its servers. Scammers are reportedly using real booking details in WhatsApp messages with fake payment links.",
+      "impact": "Hotel booking details. The company has not said which hotels are affected.",
+      "mitigations": [
+        "Don't pay for a booking through WhatsApp.",
+        "Call the hotel on its published number.",
+        "Hotels: warn guests with upcoming stays."
+      ],
+      "references": [
+        {
+          "title": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/en/alertes/experience-crm-hack-hotels-data-breach-bookings-whatsapp-scam-my1lwlsqght9ya1fssj",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "NamWater",
+      "headline": "Something in the water company",
+      "title": "Namibia's water utility hit by cyberattack",
+      "category": "other",
+      "status": "investigating",
+      "teaser": "Still or sparkling incident response?",
+      "details": "Namibia's national cyber response team said it was investigating an attack on the IT systems of state water company NamWater, detected on 19 December.",
+      "impact": "Not disclosed. There are no reports so far that water supplies were affected.",
+      "mitigations": [
+        "Keep water controls off the office network.",
+        "Be ready to run pumps by hand.",
+        "Tell the public whether supply is safe."
+      ],
+      "references": [
+        {
+          "title": "NAMPA",
+          "url": "https://www.nampa.org/text/23097253",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "Costco Taiwan",
+      "headline": "A modest amount, for once",
+      "title": "Costco Taiwan member records accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "The only thing Costco doesn't do in bulk.",
+      "details": "Costco Taiwan said unauthorised parties had used compromised logins to view member records. It blocked the accounts and fixed the weaknesses.",
+      "impact": "870 members: 511 records with personal information and 359 with membership card numbers only.",
+      "mitigations": [
+        "Use a different password for every shop.",
+        "Turn on multi-factor authentication.",
+        "Block logins that use leaked passwords."
+      ],
+      "references": [
+        {
+          "title": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612240017",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-24",
+      "company": "Supré",
+      "headline": "Fast fashion, faster fraud",
+      "title": "Supré shoppers' cards skimmed for six weeks",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Buy one, give one away.",
+      "details": "Australian fashion chain Supré confirmed that a fake payment form on its website stole shoppers' card details from 10 November to 24 December. The code came in through SkyGlue, an outside website monitoring tool, which Supré has switched off. Sansec links it to the group behind the DigiCert and Lowe's skimmers.",
+      "impact": "Card and personal details taken. Supré has contacted affected customers; one report puts the number potentially affected at 32,462.",
+      "mitigations": [
+        "Ask your bank for a new card if you shopped there.",
+        "Be suspicious if a checkout asks for your card twice.",
+        "Remove tracking tools from payment pages."
+      ],
+      "references": [
+        {
+          "title": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+          "type": "press"
+        },
+        {
+          "title": "Sansec – QuickFetch research",
+          "url": "https://sansec.io/research/quickfetch-supply-chain-attacks",
           "type": "press"
         }
       ]
