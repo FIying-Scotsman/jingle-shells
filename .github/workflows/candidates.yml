@@ -43,7 +43,7 @@ jobs:
           open=$(gh pr list --head "bot/candidates-${{ steps.stamp.outputs.day }}" --state open --json number --jq 'length')
           if [ "$open" != "0" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Today's PR is open; skipping."; fi
 
-      # script exits cleanly outside 1–24 Dec (covers manual runs)
+      # manual runs work until 31 Dec (late reports go on day 25); script exits cleanly outside December
       - name: Fetch candidates
         if: steps.open.outputs.skip != 'true'
         env:

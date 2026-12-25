@@ -19,7 +19,7 @@ function renderStats(byDay, current) {
 }
 
 // day 25 numbers: totals, busiest door, tally by category (most first)
-function summarise(year, byDay) {
+function summarise(year, byDay, review) {
   const all = [...byDay.values()].flat();
   const rows = Object.keys(CATEGORIES).map(key => {
     const list = all.filter(i => category(i.category) === category(key));
@@ -28,7 +28,9 @@ function summarise(year, byDay) {
   }).filter(r => r.count).sort((a, b) => b.count - a.count);
   const [busiest] = [...byDay].map(([day, list]) => ({ day, count: list.length }))
     .sort((a, b) => b.count - a.count || a.day - b.day);
-  return { year, total: all.length, doors: byDay.size, busiest, top: rows[0], rows };
+  const late = byDay.get(WRAP_DAY) ?? []; // reported on day 25: shown inside the wrap-up
+  const doors = [...byDay.keys()].filter(day => day <= DOORS).length;
+  return { year, total: all.length, doors, busiest, top: rows[0], rows, late, review };
 }
 
 // ?year=YYYY if listed, else the latest
@@ -69,7 +71,7 @@ function startCountdown(node, current, archived) {
 let years, wanted; // wanted: read in catch
 try {
   ({ years, year: wanted } = await pickYear());
-  const { year, byDay } = await loadCalendar(dataUrl(wanted));
+  const { year, byDay, review } = await loadCalendar(dataUrl(wanted));
   const archived = year < years[0];
   renderYears($("#years"), years, year);
   const today = getToday();
@@ -79,7 +81,7 @@ try {
     && daysBetween(parseDate(inc.added), today) < UPDATED_DAYS;
   const modal = createModal($("#incident"), year, isUpdate);
 
-  const summary = summarise(year, byDay);
+  const summary = summarise(year, byDay, review);
   const open = day => {
     if (day === WRAP_DAY) { if (current >= WRAP_DAY) modal.summary(summary); }
     else if (day <= current && byDay.has(day)) modal.open(day, byDay.get(day));

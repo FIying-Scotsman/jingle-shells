@@ -24,7 +24,7 @@ SEEN = DATA / "seen_urls.txt"  # every link the bot has suggested; reviewed or d
 SOURCES = ROOT / "scripts" / "sources.json"
 TZ = ZoneInfo("Europe/London")
 USER_AGENT = "jingle-shells-candidates/1.0"
-LAST_DOOR = 24
+LAST_DAY = 25  # 24 doors + the wrap-up; later reports are filed here
 MAX_CANDIDATES = 40  # most-covered first; the rest are dropped
 ATOM = "{http://www.w3.org/2005/Atom}"
 TODO = "TODO"
@@ -112,7 +112,7 @@ def guess_category(title, details=""):
 
 
 def in_calendar(day, year):
-    return day.year == year and day.month == 12 and 1 <= day.day <= LAST_DOOR
+    return day.year == year and day.month == 12 and 1 <= day.day <= LAST_DAY
 
 
 def draft(day, title, details, ref_title, url, ref_type="press", **extra):
@@ -339,8 +339,8 @@ def main():
     args = ap.parse_args()
 
     today = datetime.now(TZ).date()
-    if not in_calendar(today, today.year):
-        print(f"{today} is outside 1–{LAST_DOOR} Dec; nothing to do.")
+    if today.month != 12:  # the schedule stops on the 24th; manual runs work until the 31st
+        print(f"{today} is outside December; nothing to do.")
         return 0
     calendar = DATA / f"calendar_{today.year}.json"
     cal = json.loads(calendar.read_text()) if calendar.exists() else {"year": today.year, "incidents": []}
@@ -361,6 +361,8 @@ def main():
         except Exception as err:  # one bad source shouldn't sink the run
             print(f"{name}: skipped ({err})", file=sys.stderr)
 
+    for c in found:  # late reports land on the wrap-up; the reviewer decides if they belong
+        c["date"] = min(c["date"], f"{cal['year']}-12-{LAST_DAY}")
     found = [c for c in found if in_calendar(date.fromisoformat(c["date"]), cal["year"])]
     seen = load_seen()
     candidates = dedupe(found, cal["incidents"], today, seen)

@@ -1,5 +1,43 @@
 {
   "year": 2026,
+  "review": {
+    "desk": [
+      "{n} incidents across {doors} of 24 doors. We planned for one a day. The biggest category was {top}, with {topN}, and the only door nobody touched was Day 1. In hindsight, that was the holiday.",
+      "The lesson of the month is that your security is only as good as your suppliers'. One reviews platform took a shopping centre's worth of brands with it. Travellers were caught out by a payment company, airline staff by a uniform shop, and DigiCert, which sells trust on the internet, by a translation tool.",
+      "The unglamorous advice held up. Coastguard New Zealand kept its rescue systems separate and kept answering the radio on Christmas Day. Kernel's customers with two-factor authentication kept the hackers out. Next year's budget request is therefore the same as last year's, in a larger font.",
+      "Behind the numbers are patients, jobseekers, families and staff who didn't ask to be in a calendar. And if you spent December on call: thank you. Please go and eat something that isn't from a vending machine."
+    ],
+    "list": [
+      {
+        "title": "Largest delivery: DoorDash (Day 3)",
+        "text": "273.9 million email addresses, by Have I Been Pwned's count. No tip."
+      },
+      {
+        "title": "Smallest delivery: Pick n Pay (Day 14)",
+        "text": "34 customers. Practically a stocking filler."
+      },
+      {
+        "title": "Gift that kept on giving: Yotpo (Day 16)",
+        "text": "It reviewed products for everyone. Then everyone got an email."
+      },
+      {
+        "title": "Most awkward: DigiCert (Day 22)",
+        "text": "It sells the padlock. Someone skimmed the till."
+      },
+      {
+        "title": "Worst timing: KFC Japan (Day 23)",
+        "text": "Fried chicken is a Christmas tradition in Japan. So, now, is changing your PIN."
+      },
+      {
+        "title": "Nice list: the police (Day 14)",
+        "text": "More than 300 Akira ransomware servers and domains seized or disrupted. Best present of the month."
+      },
+      {
+        "title": "Quietest door: Day 1",
+        "text": "Nothing happened. We should have known."
+      }
+    ]
+  },
   "incidents": [
     {
       "date": "2026-12-02",
@@ -571,6 +609,35 @@
       ]
     },
     {
+      "date": "2026-12-08",
+      "added": "2026-12-25",
+      "company": "CIBC Bank USA",
+      "headline": "A very long goodbye",
+      "title": "CIBC Bank USA customer file uploaded to outside storage",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Some people just take a stapler.",
+      "details": "CIBC Bank USA, based in Chicago, began telling customers on 8 December that a file of their details had been uploaded to an outside storage site. A sample notice says a former employee did it. Customers suing the bank say the download happened in January and was found in October.",
+      "impact": "48,439 people, according to a Texas filing: names, Social Security numbers and phone numbers.",
+      "mitigations": [
+        "Block uploads to personal cloud storage.",
+        "Review what leavers downloaded before they go.",
+        "Freeze your credit if you were notified."
+      ],
+      "references": [
+        {
+          "title": "Courthouse News",
+          "url": "https://www.courthousenews.com/customers-hit-chicago-bank-with-class-action-over-data-breach",
+          "type": "press"
+        },
+        {
+          "title": "Class Action U",
+          "url": "https://classactionu.org/current-data-breaches/cibc-bank-usa/",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "company": "Hargreaves Lansdown",
       "headline": "Account data accessed",
@@ -774,8 +841,8 @@
       "status": "confirmed",
       "logo": "assets/logos/radnet.svg",
       "teaser": "Multiple incidents make for a rather busy December.",
-      "details": "RadNet disclosed three cybersecurity incidents involving its DeepHealth and eRAD software businesses in an SEC filing dated 11 December. Further detail should be taken from the original filing.",
-      "impact": "Multiple cybersecurity incidents were disclosed; specific impact details should be checked against the filing.",
+      "details": "RadNet disclosed three cybersecurity incidents involving its DeepHealth and eRAD software businesses in an SEC filing dated 11 December.",
+      "impact": "Not detailed here: see the company's filing for what was affected.",
       "mitigations": [
         "Maintain incident reporting processes.",
         "Review security across software subsidiaries.",
@@ -1016,6 +1083,35 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "added": "2026-12-25",
+      "company": "Wizz Air",
+      "headline": "Now boarding: password reset",
+      "title": "Wizz Air customer emails and password hashes accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Hashes fly free. Cabin bags still extra.",
+      "details": "Budget airline Wizz Air told customers that someone had accessed account data, which it discovered on 10 December. It has not linked this to the APEXX payment breach that hit Ryanair and Jet2.",
+      "impact": "Email addresses and password hashes for some accounts. No payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Change your Wizz Air password.",
+        "Change it anywhere else you used it.",
+        "Be wary of emails about flight changes."
+      ],
+      "references": [
+        {
+          "title": "Security Affairs",
+          "url": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+          "type": "press"
+        },
+        {
+          "title": "Politis",
+          "url": "https://en.politis.com.cy/news/economy/1082976/wizz-air-data-breach-exposes-customer-emails-and-password-hashes",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -1024,8 +1120,8 @@
       "status": "reported",
       "logo": "assets/logos/fnatic.svg",
       "teaser": "Not the kind of fan engagement anyone wanted.",
-      "details": "Data associated with Fnatic was listed by Have I Been Pwned, including approximately 269,700 email addresses. Treat this as a reported data exposure and verify the company's own statements before making stronger claims.",
-      "impact": "Email addresses were reported in the dataset. The scope of any additional affected information should be independently checked.",
+      "details": "Data associated with Fnatic was listed by Have I Been Pwned, including approximately 269,700 email addresses.",
+      "impact": "About 269,700 email addresses. Whether anything else was exposed is not known.",
       "mitigations": [
         "Protect customer account databases.",
         "Review password storage practices.",
@@ -1548,6 +1644,35 @@
           "title": "LEX 18",
           "url": "https://www.lex18.com/news/covering-kentucky/lexington-government-investigating-network-disruption-possible-data-theft",
           "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "added": "2026-12-25",
+      "company": "HyperJar",
+      "headline": "The lid came off",
+      "title": "HyperJar customers exposed by card processor breach",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "A jar is only as good as its supplier.",
+      "details": "UK spending app HyperJar said a breach at its card processor had exposed customer details, including those of children with linked cards. It blocked card payments on 12 December, and most services were back by 14 December.",
+      "impact": "Names, addresses, contact details, and card numbers with expiry dates. No PINs, security codes or balances. Number affected not disclosed.",
+      "mitigations": [
+        "Check the card activity on your child's account.",
+        "Be wary of calls claiming to be your card provider.",
+        "Ask processors how quickly they will tell you."
+      ],
+      "references": [
+        {
+          "title": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted",
+          "type": "press"
+        },
+        {
+          "title": "HyperJar",
+          "url": "https://community.hyperjar.com/hc/en-us/articles/58563174789139-About-the-incident-12-13-December",
+          "type": "primary"
         }
       ]
     },
@@ -2353,6 +2478,30 @@
         {
           "title": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-25",
+      "company": "Vail Resorts",
+      "headline": "Off-piste access",
+      "title": "Vail Resorts confirms intruder in its systems",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Lift pass not required.",
+      "details": "US ski company Vail Resorts told staff that someone had accessed a limited portion of its computer systems. The Inception extortion group had listed the company on its leak site on 2 December.",
+      "impact": "Not confirmed. The gang claims 270 GB, including payroll records and customer emails. Vail has not said whether guests' details were taken.",
+      "mitigations": [
+        "Staff: check your payroll details haven't changed.",
+        "Never enter your login because a caller asked.",
+        "Tell guests early, even if the answer is 'not yet known'."
+      ],
+      "references": [
+        {
+          "title": "SnowBrains",
+          "url": "https://snowbrains.com/vail-resorts-data-breach/",
           "type": "press"
         }
       ]
@@ -3183,6 +3332,35 @@
         {
           "title": "Sansec",
           "url": "https://sansec.io/research",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-25",
+      "company": "Moneris",
+      "headline": "Payment declined, repeatedly",
+      "title": "Canadian payments firm Moneris breached",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Cash, card or patience?",
+      "details": "Moneris, Canada's largest payment processor, took online services down for days before Christmas, leaving some shops unable to give refunds or take web and phone payments. It later confirmed that someone had got into a limited number of its applications. In-store card machines kept working.",
+      "impact": "Merchant information and what Moneris calls a very limited amount of card and contact details. Number affected not disclosed. Some services were still down on 24 December.",
+      "mitigations": [
+        "Keep a second way to take payments.",
+        "Check statements from online shops you used.",
+        "Tell merchants the cause as soon as you know it."
+      ],
+      "references": [
+        {
+          "title": "The Logic",
+          "url": "https://thelogic.co/briefing/moneris-cyberattack-leaves-merchants-scrambling-ahead-of-christmas/",
+          "type": "press"
+        },
+        {
+          "title": "CHCH",
+          "url": "https://www.chch.com/chch-news/prolonged-disruptions-at-moneris-expose-local-need-to-improve-cybersecurity/",
           "type": "press"
         }
       ]
@@ -4598,6 +4776,64 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "added": "2026-12-25",
+      "company": "Basware",
+      "headline": "Invoice me for the damages",
+      "title": "Invoice platform Basware breached",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Payment terms: 30 days, or whenever it's back.",
+      "details": "Finnish invoicing company Basware told customers late on 21 December that someone had accessed customer data. Services went offline, delaying invoices for firms including Engie Belgium and Groupe Atlantic.",
+      "impact": "Supplier, invoice and account data may be affected. Equipment hire firm Ramirent says very little of its information was involved.",
+      "mitigations": [
+        "Confirm any change of bank details by phone.",
+        "Use a number you already had, not the one on the invoice.",
+        "Plan for paying suppliers by hand."
+      ],
+      "references": [
+        {
+          "title": "Ramirent",
+          "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+          "type": "primary"
+        },
+        {
+          "title": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/en/blog/basware-cyberattack-electronic-invoicing-france",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-25",
+      "company": "Vaudoise and Interhome",
+      "headline": "Neutral, but not immune",
+      "title": "Swiss insurer and holiday home firm report data theft",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Chalet with a view of your booking.",
+      "details": "Swiss insurer Vaudoise and holiday rental company Interhome both reported stolen customer data on 22 December. Scammers have been messaging Interhome guests, threatening to cancel stays unless they pay.",
+      "impact": "Vaudoise: names, contact details, dates of birth, policy numbers and some claims. Interhome: booking details, but no bank or card data. Numbers affected not disclosed.",
+      "mitigations": [
+        "Never pay to 'save' a booking from a text link.",
+        "Check with the company on its own website.",
+        "Warn guests before the scammers reach them."
+      ],
+      "references": [
+        {
+          "title": "RTS",
+          "url": "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html",
+          "type": "press"
+        },
+        {
+          "title": "La Télé",
+          "url": "https://latele.ch/articles/la-liste-des-entreprises-piratees-s-allonge",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "added": "2026-12-23",
       "company": "itch.io",
@@ -4975,6 +5211,64 @@
       ]
     },
     {
+      "date": "2026-12-23",
+      "added": "2026-12-25",
+      "company": "Interdiscount",
+      "headline": "Everything must go",
+      "title": "Interdiscount order data accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Final reductions: privacy.",
+      "details": "Swiss electronics chain Interdiscount, part of Coop, emailed customers to say someone had accessed order data on 21 December. The online shop was briefly affected.",
+      "impact": "Names, delivery addresses, contact details, items ordered and payment type. No card numbers, bank details or logins. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of delivery messages quoting your order.",
+        "Delete old orders when the warranty ends.",
+        "Track parcels from the shop's own website."
+      ],
+      "references": [
+        {
+          "title": "Watson",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-interdiscount-opfer-von-angriff",
+          "type": "press"
+        },
+        {
+          "title": "Cash",
+          "url": "https://cash.ch/news/interdiscount-ebenfalls-opfer-der-hackerangriffswelle-994836",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-25",
+      "company": "City of Sault Ste. Marie",
+      "headline": "Taxing times",
+      "title": "Sault Ste. Marie property tax service hit by ransomware",
+      "category": "ransomware",
+      "status": "confirmed",
+      "teaser": "The city's reply to the ransom note: no reply.",
+      "details": "The Canadian city took its online property tax service down after an attacker exploited a flaw in the Microsoft web server behind it and left a ransom message. The city says it won't negotiate and has not paid.",
+      "impact": "About 3,000 user accounts were accessed, and logs containing personal information were taken. The wider city network kept running.",
+      "mitigations": [
+        "Patch public web servers first.",
+        "Change your password if you used the service.",
+        "Don't keep personal data in old server logs."
+      ],
+      "references": [
+        {
+          "title": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+          "type": "press"
+        },
+        {
+          "title": "SooToday",
+          "url": "https://www.sootoday.com/local-news/city-wont-negotiate-with-ransomware-threat-actors-13169408",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "added": "2026-12-24",
       "company": "NHG Health",
@@ -5053,21 +5347,26 @@
     },
     {
       "date": "2026-12-24",
-      "added": "2026-12-24",
+      "added": "2026-12-25",
       "company": "Matchworks",
       "headline": "Not a good match",
       "title": "Jobseekers' medical data accessed at Matchworks",
       "category": "data-breach",
       "status": "confirmed",
       "teaser": "Position filled by someone unqualified.",
-      "details": "Australian employment services provider Matchworks confirmed that some of its files had been accessed. It runs government job programmes, including one for people with disability, and says it has written to the clients affected.",
-      "impact": "One client was told their name, date of birth, government ID, medical information and allowance details were exposed. A gang claims 7,085 files. Number affected not disclosed.",
+      "details": "Australian employment services provider Matchworks confirmed that some of its files had been accessed. It runs government job programmes, including one for people with disability, and has emailed about 25,000 clients.",
+      "impact": "About 25,000 clients. Details vary by person and can include dates of birth, Centrelink reference numbers, and disability or health information. A gang claims 7,085 files.",
       "mitigations": [
         "Give affected clients a real person to call.",
         "Encrypt medical and support files.",
         "Make security part of government contracts."
       ],
       "references": [
+        {
+          "title": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870",
+          "type": "press"
+        },
         {
           "title": "Shafaqna / Guardian Australia",
           "url": "https://en.shafaqna.com/502020/matchworks-data-breach-jobseekers/",
@@ -5220,6 +5519,377 @@
         {
           "title": "Sansec – QuickFetch research",
           "url": "https://sansec.io/research/quickfetch-supply-chain-attacks",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "French Interior Ministry",
+      "headline": "Ho ho hold the phone",
+      "title": "French Interior Ministry's phone system breached",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Someone was on the naughty liste.",
+      "details": "Hackers broke into HESPERIS, the system that manages the French Interior Ministry's official mobile phones, and reached email accounts. The ministry shut the system down. Le Monde reported that investigators suspect a foreign government, which has not been named.",
+      "impact": "Email accounts were accessed; how many is not known. Police and gendarmerie operations were not affected.",
+      "mitigations": [
+        "Treat phone management as a critical system.",
+        "Alert on unusual administrator logins.",
+        "Keep email access separate from device control."
+      ],
+      "references": [
+        {
+          "title": "BNO News",
+          "url": "https://bnonews.com/index.php/2026/12/france-suspects-foreign-government-behind-cyberattack-on-interior-ministry/",
+          "type": "press"
+        },
+        {
+          "title": "Investing.com",
+          "url": "https://www.investing.com/news/world-news/frances-interior-ministry-hit-by-cyberattack-on-mobile-phone-system-5103870",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "KLM (uniform supplier)",
+      "headline": "Dressed to spill",
+      "title": "KLM staff details stolen from uniform supplier",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Now they know your collar size.",
+      "details": "KLM confirmed a security incident at the workwear supplier whose website staff use to order uniforms. Staff were asked to reset their passwords on Christmas Eve. KLM says its own systems were not involved.",
+      "impact": "Names, addresses, job titles, order histories and clothing sizes. Number affected not disclosed.",
+      "mitigations": [
+        "Use single sign-on for supplier sites.",
+        "Never reuse a work password on an ordering site.",
+        "Give suppliers only what they need to deliver."
+      ],
+      "references": [
+        {
+          "title": "NL Times",
+          "url": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach",
+          "type": "press"
+        },
+        {
+          "title": "Uniform News",
+          "url": "https://uniform.news/a-hack-at-klms-uniform-supplier-exposed-staff-names-addresses-job-titles-and-clothing-sizes-forcing-a-christmas-eve-password-reset/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "RailAway (Swiss Federal Railways)",
+      "headline": "Even the breach was on time",
+      "title": "RailAway breach affects 31,000 customers",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Mind the gap in the online shop.",
+      "details": "RailAway, the leisure arm of Swiss Federal Railways, said an attacker had exploited a flaw at the technology partner that runs its online shop. The flaw has been fixed and customers told.",
+      "impact": "About 31,000 customers: names, postal and email addresses, and dates of birth. No payment details, passwords or phone numbers.",
+      "mitigations": [
+        "Be wary of messages about ticket refunds.",
+        "Ask why a shop needs your date of birth.",
+        "Test the shops that partners run for you."
+      ],
+      "references": [
+        {
+          "title": "Anadolu",
+          "url": "https://aa.com.tr/en/europe/swiss-railway-subsidiary-hit-by-data-breach-affecting-31-000-customers/4170918",
+          "type": "press"
+        },
+        {
+          "title": "LFM",
+          "url": "https://www.lfm.ch/actualite/suisse/une-faille-informatique-touche-31000-clients-de-railaway/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "Government of Rajasthan",
+      "headline": "Out of office, statewide",
+      "title": "Rajasthan takes over 100 government sites offline",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Have you tried turning the state off and on again?",
+      "details": "The Indian state of Rajasthan shut down more than 100 government websites after its data centre spotted signs of a possible ransomware attack. Officials say the attempt failed and sites are being restored gradually.",
+      "impact": "Public services disrupted, including land and property registration. The state says no data was stolen.",
+      "mitigations": [
+        "Isolate early, as Rajasthan did.",
+        "Separate sites so one threat doesn't close them all.",
+        "Keep a paper route for urgent registrations."
+      ],
+      "references": [
+        {
+          "title": "The Hans India",
+          "url": "https://www.thehansindia.com/news/national/rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat-1155395",
+          "type": "press"
+        },
+        {
+          "title": "Daily Jagran",
+          "url": "https://www.thedailyjagran.com/india/news/rajasthan-cyberattack-scare-over-160-govt-websites-including-cmo-portals-go-offline-public-services-hit-bank-of-maharashtra-cyber-fraud-10341296",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "City of Kraków",
+      "headline": "App-solutely offline",
+      "title": "Kraków limits city services after cyber incident",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Next tram: ask someone.",
+      "details": "Kraków City Hall found a security incident in its IT systems on 24 December and restricted parts of its mKraków app. It has not said what caused it.",
+      "impact": "City cards, season tickets and timetables in the app were affected, along with the open data portal. The city is checking whether personal data was taken.",
+      "mitigations": [
+        "Give ticket inspectors a plan for app outages.",
+        "Screenshot or print long-term tickets.",
+        "Keep city services on separate networks."
+      ],
+      "references": [
+        {
+          "title": "Poland Insight",
+          "url": "https://polandinsight.com/krakow-cybersecurity-incident-75171/",
+          "type": "press"
+        },
+        {
+          "title": "Interia",
+          "url": "https://wydarzenia.interia.pl/malopolskie/news-cyberatak-na-systemy-magistratu-krakowa-czesc-uslug-nie-dzia,nId,23592671",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "Bank of India and SBI Life",
+      "headline": "A run on the banks' servers",
+      "title": "Bank of India halts transfers; SBI Life flags incident",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Your transfer is important to someone.",
+      "details": "Bank of India suspended digital transfers after an attempted breach of its payment system. On the same day, insurer SBI Life reported a flood of requests to one of its online apps from a few addresses, which it blocked.",
+      "impact": "Bank of India customers could not send money online or add payees. The bank says there is no material impact, and SBI Life says services are normal.",
+      "mitigations": [
+        "Keep some cash and a second account.",
+        "Limit how fast one address can send requests.",
+        "Check your account for payees you didn't add."
+      ],
+      "references": [
+        {
+          "title": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/business/bank-of-india-suspends-digital-fund-transfers-after-cyber-alert-sbi-life-spots-suspicious-activity/amp/",
+          "type": "press"
+        },
+        {
+          "title": "Daily Pioneer",
+          "url": "https://dailypioneer.com/technology/bank-of-india-halts-digital-fund-transfers-after-suspected-customer-credential-breach",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "WalletConnect",
+      "headline": "Disconnected",
+      "title": "WalletConnect breach exposes payment users' details",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Not your keys, not your contact details.",
+      "details": "Crypto connection service WalletConnect said someone had reached its internal systems on 21 and 22 December. It says connections between wallets and apps were not affected.",
+      "impact": "Personal details of some WalletConnect Pay users, plus contact details and project IDs of some dashboard users. Number affected not disclosed.",
+      "mitigations": [
+        "Never share your recovery phrase with anyone.",
+        "Type the dashboard address yourself.",
+        "Turn on multi-factor authentication for email."
+      ],
+      "references": [
+        {
+          "title": "Crypto News",
+          "url": "https://crypto.news/walletconnect-breach-pay-user-dashboard-data/",
+          "type": "press"
+        },
+        {
+          "title": "The Cryptonomist",
+          "url": "https://en.cryptonomist.ch/2026/12/24/walletconnect-data-breach/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "Navient (Redwire claim)",
+      "headline": "Interest-free borrowing",
+      "title": "Navient investigates claimed theft of loan records",
+      "category": "data-breach",
+      "status": "claimed",
+      "teaser": "They took the loans. Sadly, not the debt.",
+      "details": "The Redwire extortion group says it stole 1.1 million loan records from US student loan company Navient. Navient says its first review found the material was already public, with no sign of borrowers' personal information. Reuters could not verify the data.",
+      "impact": "Unverified. The gang claims credit scores, balances and repayment histories.",
+      "mitigations": [
+        "Ignore offers of loan forgiveness by text.",
+        "Check your balance on the lender's own site.",
+        "Verify a gang's claims before repeating them."
+      ],
+      "references": [
+        {
+          "title": "WTAQ / Reuters",
+          "url": "https://wtaq.com/2026/12/24/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-25",
+      "company": "Kernel (KiwiSaver)",
+      "headline": "Kernel panic",
+      "title": "Hackers use leaked passwords on KiwiSaver accounts",
+      "category": "other",
+      "status": "confirmed",
+      "teaser": "One password to rule them all. Badly.",
+      "details": "New Zealand KiwiSaver provider Kernel warned customers on Christmas Eve that attackers were trying passwords leaked from other companies. Kernel says its own systems were not breached.",
+      "impact": "A small number of accounts without two-factor authentication were accessed. Those customers have been contacted.",
+      "mitigations": [
+        "Turn on two-factor authentication today.",
+        "Use a different password for every account.",
+        "Make two-factor the default for savings accounts."
+      ],
+      "references": [
+        {
+          "title": "Newstalk ZB",
+          "url": "https://www.newstalkzb.co.nz/news/national/pak-nsave-new-world-coastguard-nz-websites-down-after-xmas-cyber-attacks-kiwisaver-accounts-also-accessed/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-25",
+      "company": "Coastguard New Zealand",
+      "headline": "Mayday, inbox edition",
+      "title": "Coastguard New Zealand database accessed",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Still answering the radio on Christmas Day.",
+      "details": "Coastguard New Zealand said someone had reached its database through an outside platform it uses to send emails. The charity cut off the platform and took its websites offline. Rescues, its app and marine radio were not affected.",
+      "impact": "Everyone in the database has been contacted. No full card numbers were taken; what else was accessed is still being checked.",
+      "mitigations": [
+        "Limit what an email platform can read.",
+        "Donate through the official site once it's back.",
+        "Keep emergency systems separate, as they did."
+      ],
+      "references": [
+        {
+          "title": "1News",
+          "url": "https://www.1news.co.nz/2026/12/25/coastguard-hit-by-christmas-day-cyber-attack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-25",
+      "company": "Foodstuffs (New World, PAK'nSAVE)",
+      "headline": "Closed for Christmas, just in case",
+      "title": "New World and PAK'nSAVE sites taken offline",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "The sprouts were never at risk.",
+      "details": "New Zealand grocery group Foodstuffs switched off its New World and PAK'nSAVE websites after detecting an attempted attack on Christmas Eve. It kept them down while it confirmed the attack had been beaten.",
+      "impact": "Websites unavailable. Foodstuffs says no customer data was breached or lost.",
+      "mitigations": [
+        "Decide in advance who can pull the plug.",
+        "Practise switching off before you need to.",
+        "Tell customers why the site is down."
+      ],
+      "references": [
+        {
+          "title": "1News",
+          "url": "https://www.1news.co.nz/2026/12/25/new-world-paknsave-websites-down-over-attempted-cyber-breach/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-25",
+      "company": "Korea Customs Service",
+      "headline": "Anything to declare?",
+      "title": "Korea Customs breach may affect 860,000 travellers",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Yes: about 860,000 records.",
+      "details": "South Korea's customs service said its online travel declaration site had been hacked, and that it suspects AI was used. It has messaged those affected.",
+      "impact": "An estimated 860,000 people: names, dates of birth and the first three digits of passport numbers, gathered over about five years.",
+      "mitigations": [
+        "Delete declarations once the trip is over.",
+        "Be wary of messages about customs fees.",
+        "Alert on bulk lookups of traveller records."
+      ],
+      "references": [
+        {
+          "title": "JKN",
+          "url": "https://news.jkn.co.kr/editions/english/post/1196401",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-25",
+      "company": "Yonsei University",
+      "headline": "Extra homework",
+      "title": "Yonsei University hit by suspected ransomware",
+      "category": "ransomware",
+      "status": "investigating",
+      "teaser": "Second sitting in two months.",
+      "details": "Seoul's Yonsei University reported a server breach to police after discovering it on 24 December, and reportedly received an email demanding money. It was also breached in October.",
+      "impact": "The university website was disrupted. Whether personal information was taken is being checked.",
+      "mitigations": [
+        "After one breach, assume they'll be back.",
+        "Keep public websites away from student records.",
+        "Test restoring from backups over the holidays."
+      ],
+      "references": [
+        {
+          "title": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909670",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-25",
+      "company": "ZeroTier",
+      "headline": "Zero trust, literally",
+      "title": "ZeroTier breach puts network keys at risk",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Some assembly required. Again.",
+      "details": "Private networking company ZeroTier said someone had been in its systems between 18 and 22 December and could have reached the keys that control customers' networks. It has no evidence they were taken, but is telling users to rebuild their networks.",
+      "impact": "Internal databases, some billing data and possibly source code. ZeroTier says traffic between devices stays encrypted.",
+      "mitigations": [
+        "Create new ZeroTier networks and move devices over.",
+        "Set up multi-factor authentication again.",
+        "Look for devices you don't recognise."
+      ],
+      "references": [
+        {
+          "title": "CyberInsider",
+          "url": "https://cyberinsider.com/zerotier-data-breach-network-security/",
           "type": "press"
         }
       ]

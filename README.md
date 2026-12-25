@@ -28,7 +28,7 @@ Static site, relative paths, no build step.
 
 ## Daily candidates
 
-`.github/workflows/candidates.yml` runs at 18:07 UTC (UK time) on 1–24 December only; GitHub may start scheduled runs late, and a late run skips if that day's PR is already open. Every link it suggests is recorded in `data/seen_urls.txt`, so a story comes back only when it has a link the bot hasn't suggested before (new coverage) (the script also no-ops outside those dates, so manual runs are safe). Manual runs (**Actions → Incident candidates → Run workflow**) take a *look-back hours* value: 26 by default; raise it (e.g. 50) after a missed day. It:
+`.github/workflows/candidates.yml` runs at 18:07 UTC (UK time) on 1–24 December only; GitHub may start scheduled runs late, and a late run skips if that day's PR is already open. Every link it suggests is recorded in `data/seen_urls.txt`, so a story comes back only when it has a link the bot hasn't suggested before (new coverage) (manual runs work until 31 December, filing anything reported after the 25th under day 25; outside December the script does nothing). Manual runs (**Actions → Incident candidates → Run workflow**) take a *look-back hours* value: 26 by default; raise it (e.g. 50) after a missed day. It:
 
 1. Pulls the last 26 h from the sources in `scripts/sources.json`: security news RSS, a Google News search feed (covers outlets without RSS), CISA KEV and Have I Been Pwned.
 2. Filters by keyword, drops anything already referenced in the calendar or naming a company added in the last 7 days, and merges the same story across outlets.
@@ -69,7 +69,8 @@ GitHub settings (manual):
 ```
 index.html          markup shell, <dialog> modal
 css/styles.css      tokens, frame, lights, doors, modal
-data/calendar_<year>.json  incidents per year (draft: true = hidden, pending review)
+data/calendar_<year>.json  incidents per year (draft: true = hidden, pending review);
+                           optional "review" = that year's day 25 commentary
 data/years.json           years with a calendar; drives the year-in-review picker
 scripts/
   fetch_candidates.py  daily feed → draft entries

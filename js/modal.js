@@ -63,7 +63,8 @@ function incidentView(incident) {
 const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
 const pick = list => list[Math.floor(Math.random() * list.length)];
 
-// summary: { year, total, doors, busiest, top, rows: [{ label, icon, count, confirmed }] }
+// summary: { year, total, doors, busiest, top, rows: [{ label, icon, count, confirmed }], late, review }
+// review (from the calendar file): { desk: [paragraph], list: [{ title, text }] }
 function summaryView(s) {
   const refs = WRAP.guidance.map(ref => ({ ...ref, href: safeUrl(ref.url) })).filter(ref => ref.href);
   const busiest = s.busiest ? `Day ${pad2(s.busiest.day)} (${s.busiest.count})` : "n/a";
@@ -78,8 +79,10 @@ function summaryView(s) {
     el("dl", { class: "meta" },
       [["Incidents", s.total], ["Doors hit", `${s.doors}/${DOORS}`], ["Busiest", busiest]]
         .map(([k, v]) => el("div", {}, el("dt", { text: k }), el("dd", { text: String(v) })))),
-    section("From the CISO's desk", el("p", { text: fill(WRAP.desk, {
-      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0 }) })),
+    section("From the CISO's desk", ...(s.review?.desk ?? [WRAP.desk]).map(text => el("p", { text: fill(text, {
+      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0 }) }))),
+    s.review?.list?.length && section("Naughty and nice list", el("dl", { class: "awards" },
+      s.review.list.map(a => el("div", {}, el("dt", { text: a.title }), el("dd", { text: a.text }))))),
     section("Breakdown",
       el("table", { class: "tally" },
         el("thead", {}, el("tr", {}, ["Category", "Incidents", "Confirmed"].map(h => el("th", { scope: "col", text: h })))),
@@ -93,7 +96,7 @@ function summaryView(s) {
           el("td", { text: String(s.rows.reduce((n, r) => n + r.confirmed, 0)) }))))),
     section("Season's greetings", el("p", { text: WRAP.sendoff })),
     section("Cyber hygiene, from the experts", el("ul", { class: "refs" }, refs.map(reference))),
-  ];
+  ].filter(Boolean);
 }
 
 // <dialog> wrapper: tabs per incident, #day-NN deep link
@@ -104,16 +107,20 @@ export function createModal(dialog, year, isUpdate = () => false) {
   const body = part("body");
   let day = 0;
   let incidents = [];
+  let summaryData = null; // day 25: first tab is the wrap-up, incidents follow
 
   function select(index, focus = false) {
-    bar.textContent = `✦ JS-${year}-12${pad2(day)}-${index + 1} · TLP:CLEAR · DAY ${pad2(day)}`;
+    const inc = incidents[index - (summaryData ? 1 : 0)]; // undefined = the wrap-up tab
+    bar.textContent = inc
+      ? `✦ JS-${year}-12${pad2(day)}-${incidents.indexOf(inc) + 1} · TLP:CLEAR · DAY ${pad2(day)}`
+      : `✦ JS-${year}-12${WRAP_DAY} · TLP:CLEAR · MONTH IN REVIEW`;
     [...tabs.children].forEach((tab, i) => {
       tab.setAttribute("aria-selected", String(i === index));
       tab.tabIndex = i === index ? 0 : -1;
       if (focus && i === index) tab.focus();
     });
     tabs.children[index]?.scrollIntoView({ block: "nearest", inline: "nearest" });
-    body.replaceChildren(...incidentView(incidents[index]));
+    body.replaceChildren(...(inc ? incidentView(inc) : summaryView(summaryData)));
     body.scrollTop = 0;
   }
 
@@ -121,7 +128,7 @@ export function createModal(dialog, year, isUpdate = () => false) {
     const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (!step) return;
     const current = [...tabs.children].findIndex(t => t.getAttribute("aria-selected") === "true");
-    select((current + step + incidents.length) % incidents.length, true);
+    select((current + step + tabs.children.length) % tabs.children.length, true);
   });
 
   // vertical wheel → horizontal scroll (scrollbar is hidden)
@@ -135,27 +142,25 @@ export function createModal(dialog, year, isUpdate = () => false) {
   dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener("close", () => history.replaceState(null, "", location.pathname + location.search));
 
+  const tab = (index, ...content) =>
+    el("button", { type: "button", role: "tab", class: "tab", onclick: () => select(index) }, ...content);
+
+  function show(d, list, wrap = null) {
+    day = d;
+    incidents = list;
+    summaryData = wrap;
+    const offset = wrap ? 1 : 0;
+    const items = list.map((inc, i) => tab(i + offset, icon(category(inc.category).icon), inc.company,
+      isUpdate(inc) && el("span", { class: "tab__new", text: "new" })));
+    if (wrap) items.unshift(tab(0, icon("christmas-tree"), "Month in review"));
+    tabs.replaceChildren(...(items.length > 1 ? items : []));
+    select(0);
+    if (!dialog.open) dialog.showModal();
+    history.replaceState(null, "", `#day-${pad2(d)}`);
+  }
+
   return {
-    open(d, list) {
-      day = d;
-      incidents = list;
-      tabs.replaceChildren(...(list.length > 1
-        ? list.map((inc, i) => el("button", {
-            type: "button", role: "tab", class: "tab", onclick: () => select(i),
-          }, icon(category(inc.category).icon), inc.company,
-            isUpdate(inc) && el("span", { class: "tab__new", text: "new" })))
-        : []));
-      select(0);
-      if (!dialog.open) dialog.showModal();
-      history.replaceState(null, "", `#day-${pad2(d)}`);
-    },
-    summary(s) {
-      bar.textContent = `✦ JS-${year}-12${WRAP_DAY} · TLP:CLEAR · MONTH IN REVIEW`;
-      tabs.replaceChildren();
-      body.replaceChildren(...summaryView(s));
-      body.scrollTop = 0;
-      if (!dialog.open) dialog.showModal();
-      history.replaceState(null, "", `#day-${WRAP_DAY}`);
-    },
+    open: (d, list) => show(d, list),
+    summary: s => show(WRAP_DAY, s.late, s),
   };
 }
