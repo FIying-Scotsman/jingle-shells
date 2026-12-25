@@ -14,7 +14,7 @@ CATEGORIES = {"data-breach", "vulnerability", "outage", "ransomware", "phishing"
 STATUSES = {"confirmed", "reported", "investigating", "claimed"}
 REF_TYPES = {"primary", "press", "article"}
 REQUIRED = ("date", "company", "headline", "title", "category", "status", "details")
-LAST_DOOR = 24
+LAST_DAY = 25  # 24 doors + the wrap-up
 HEADLINE_MAX = 40
 CVE_RE = re.compile(r"^CVE-\d{4}-\d{4,}$")
 
@@ -27,8 +27,8 @@ def check(incident, year):
 
     try:
         d = date.fromisoformat(incident.get("date", ""))
-        if not (d.year == year and d.month == 12 and 1 <= d.day <= LAST_DOOR):
-            errors.append(f"date {d} outside 1–{LAST_DOOR} Dec {year}")
+        if not (d.year == year and d.month == 12 and 1 <= d.day <= LAST_DAY):
+            errors.append(f"date {d} outside 1–{LAST_DAY} Dec {year}")
     except ValueError:
         errors.append(f"bad date {incident.get('date')!r}")
 

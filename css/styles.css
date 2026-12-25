@@ -407,7 +407,7 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 .modal__close:hover { color: var(--fg); }
 
 /* slim dark scrollbar below the tabs; styling it stops macOS overlaying the grey one on top */
-.modal__tabs { display: flex; overflow-x: auto; border-bottom: 1px solid var(--gold-dim); }
+.modal__tabs { display: flex; flex-shrink: 0; overflow-x: auto; border-bottom: 1px solid var(--gold-dim); }
 .modal__tabs::-webkit-scrollbar { height: 5px; }
 .modal__tabs::-webkit-scrollbar-track { background: transparent; }
 .modal__tabs::-webkit-scrollbar-thumb { background: var(--bg); border-radius: 3px; }
@@ -490,6 +490,13 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 .section p, .section ul { margin: 0; font-size: 0.88rem; }
 .section ul { padding-left: 1.4rem; list-style: "› "; }
 .section li::marker { color: var(--gold); }
+
+.section p + p { margin-top: 0.6rem; }
+.awards { margin: 0; font-size: 0.88rem; }
+.awards div { padding: 0.35rem 0; border-top: 1px solid var(--gold-dim); }
+.awards div:first-child { border-top: 0; }
+.awards dt { font-weight: 700; }
+.awards dd { margin: 0; }
 
 .section .refs { padding: 0; list-style: none; }
 .refs li { margin: 0.15rem 0; }
