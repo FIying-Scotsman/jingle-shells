@@ -2,7 +2,7 @@
   "year": 2026,
   "review": {
     "desk": [
-      "{n} incidents across {doors} of 24 doors. We planned for one a day. The biggest category was {top}, with {topN}, and the only door nobody touched was Day 1. In hindsight, that was the holiday.",
+      "{n} incidents across all 24 doors. We planned for one a day. The biggest category was {top}, with {topN}. Day 1 looked like the only quiet door until Boxing Day, when we found out it wasn't.",
       "The lesson of the month is that your security is only as good as your suppliers'. One reviews platform took a shopping centre's worth of brands with it. Travellers were caught out by a payment company, airline staff by a uniform shop, and DigiCert, which sells trust on the internet, by a translation tool.",
       "The unglamorous advice held up. Coastguard New Zealand kept its rescue systems separate and kept answering the radio on Christmas Day. Kernel's customers with two-factor authentication kept the hackers out. Next year's budget request is therefore the same as last year's, in a larger font.",
       "Behind the numbers are patients, jobseekers, families and staff who didn't ask to be in a calendar. And if you spent December on call: thank you. Please go and eat something that isn't from a vending machine."
@@ -33,12 +33,41 @@
         "text": "More than 300 Akira ransomware servers and domains seized or disrupted. Best present of the month."
       },
       {
-        "title": "Quietest door: Day 1",
-        "text": "Nothing happened. We should have known."
+        "title": "Latest arrival: 109 Cinemas (Day 1)",
+        "text": "First reported on 1 December. Reached us on the 26th. We missed the trailers."
       }
     ]
   },
   "incidents": [
+    {
+      "date": "2026-12-01",
+      "added": "2026-12-26",
+      "company": "109 Cinemas",
+      "headline": "Late screening",
+      "title": "109 Cinemas closes every theatre after website breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Late report: it broke on 1 December. We were still looking for our seats.",
+      "details": "Late report, added on 26 December. Japanese cinema chain 109 Cinemas found an intruder in its website on 1 December and stopped online ticket sales that evening. It later closed all 19 theatres, which reopened from 11 December.",
+      "impact": "Data of about 1.7 million loyalty members has probably leaked: names, contact details, dates of birth and encrypted passwords. Up to 91,364 people who entered web campaigns may also be affected. No card data.",
+      "mitigations": [
+        "Change your password, and anywhere you reused it.",
+        "Make sure the box office works without the website.",
+        "Delete old competition entries."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/109-cinemas-website-breach-member-passwords-theaters-closed-2026",
+          "type": "article"
+        },
+        {
+          "title": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/697a4748-9300-472d-8cd5-63b98d0de1bd",
+          "type": "press"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "company": "Texas Commission on Environmental Quality",
