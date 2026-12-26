@@ -38,7 +38,7 @@ function incidentView(incident) {
     .filter(ref => ref.href);
   const meta = [
     ["Category", category(incident.category).label],
-    ["Reported", incident.date],
+    ["Reported", incident.reported ?? incident.date],
     ["CVE", incident.cve ?? "n/a"],
   ];
 

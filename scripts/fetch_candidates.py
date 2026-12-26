@@ -362,7 +362,9 @@ def main():
             print(f"{name}: skipped ({err})", file=sys.stderr)
 
     for c in found:  # late reports land on the wrap-up; the reviewer decides if they belong
-        c["date"] = min(c["date"], f"{cal['year']}-12-{LAST_DAY}")
+        last = f"{cal['year']}-12-{LAST_DAY}"
+        if c["date"] > last:
+            c["reported"], c["date"] = c["date"], last  # the site shows the real report date
     found = [c for c in found if in_calendar(date.fromisoformat(c["date"]), cal["year"])]
     seen = load_seen()
     candidates = dedupe(found, cal["incidents"], today, seen)
