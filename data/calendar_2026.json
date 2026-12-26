@@ -2,7 +2,7 @@
   "year": 2026,
   "review": {
     "desk": [
-      "{n} incidents across {doors} of 24 doors. We planned for one a day. The biggest category was {top}, with {topN}, and the only door nobody touched was Day 1. In hindsight, that was the holiday.",
+      "{n} incidents across all 24 doors. We planned for one a day. The biggest category was {top}, with {topN}. Day 1 looked like the only quiet door until Boxing Day, when we found out it wasn't.",
       "The lesson of the month is that your security is only as good as your suppliers'. One reviews platform took a shopping centre's worth of brands with it. Travellers were caught out by a payment company, airline staff by a uniform shop, and DigiCert, which sells trust on the internet, by a translation tool.",
       "The unglamorous advice held up. Coastguard New Zealand kept its rescue systems separate and kept answering the radio on Christmas Day. Kernel's customers with two-factor authentication kept the hackers out. Next year's budget request is therefore the same as last year's, in a larger font.",
       "Behind the numbers are patients, jobseekers, families and staff who didn't ask to be in a calendar. And if you spent December on call: thank you. Please go and eat something that isn't from a vending machine."
@@ -33,12 +33,41 @@
         "text": "More than 300 Akira ransomware servers and domains seized or disrupted. Best present of the month."
       },
       {
-        "title": "Quietest door: Day 1",
-        "text": "Nothing happened. We should have known."
+        "title": "Latest arrival: 109 Cinemas (Day 1)",
+        "text": "First reported on 1 December. Reached us on the 26th. We missed the trailers."
       }
     ]
   },
   "incidents": [
+    {
+      "date": "2026-12-01",
+      "added": "2026-12-26",
+      "company": "109 Cinemas",
+      "headline": "Late screening",
+      "title": "109 Cinemas closes every theatre after website breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Late report: it broke on 1 December. We were still looking for our seats.",
+      "details": "Late report, added on 26 December. Japanese cinema chain 109 Cinemas found an intruder in its website on 1 December and stopped online ticket sales that evening. It later closed all 19 theatres, which reopened from 11 December.",
+      "impact": "Data of about 1.7 million loyalty members has probably leaked: names, contact details, dates of birth and encrypted passwords. Up to 91,364 people who entered web campaigns may also be affected. No card data.",
+      "mitigations": [
+        "Change your password, and anywhere you reused it.",
+        "Make sure the box office works without the website.",
+        "Delete old competition entries."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/109-cinemas-website-breach-member-passwords-theaters-closed-2026",
+          "type": "article"
+        },
+        {
+          "title": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/697a4748-9300-472d-8cd5-63b98d0de1bd",
+          "type": "press"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "company": "Texas Commission on Environmental Quality",
@@ -134,6 +163,35 @@
         }
       ],
       "added": "2026-12-19"
+    },
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-26",
+      "company": "NZME (New Zealand Herald)",
+      "headline": "Hold the front page",
+      "title": "NZ Herald owner NZME finds access to subscriber systems",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Comments are closed. For once, it's a relief.",
+      "details": "New Zealand Herald owner NZME said it was investigating unauthorised access to some of its subscriber systems. It turned off online comments as a precaution. Allied Media and RNZ had been hit in the days before.",
+      "impact": "Subscriber systems, including the one behind online comments. NZME believes payment details are safe and has not said what was accessed.",
+      "mitigations": [
+        "Give comment systems as little data as possible.",
+        "Change your password if you reuse it elsewhere.",
+        "Tell subscribers what was seen, not just what wasn't."
+      ],
+      "references": [
+        {
+          "title": "RNZ",
+          "url": "https://www.rnz.co.nz/news/business_media/2988744/unauthorised-access-nz-herald-owner-nzme-hit-in-cyber-attack",
+          "type": "press"
+        },
+        {
+          "title": "The Post",
+          "url": "https://www.thepost.co.nz/business/361129418/unauthorised-access-nz-herald-owner-nzme-hit-cyber-attack",
+          "type": "press"
+        }
+      ]
     },
     {
       "date": "2026-12-04",
@@ -266,6 +324,30 @@
         {
           "title": "BioNews – data published",
           "url": "https://www.progress.org.uk/hacked-monash-patient-data-published-online/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-26",
+      "company": "The Spinoff",
+      "headline": "An unwanted spin-off",
+      "title": "The Spinoff is fourth NZ media outlet breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Fourth in the series. Nobody asked for a season two.",
+      "details": "New Zealand news site The Spinoff told members that someone had accessed its systems. It was the fourth media outlet in the country to report a breach in about two weeks.",
+      "impact": "About 2% of user accounts: usernames, email addresses, donation dates and amounts, and the last four digits of cards. No passwords or full card numbers.",
+      "mitigations": [
+        "Be wary of emails about a past donation.",
+        "Keep donation records apart from user accounts.",
+        "Assume you're next when your whole sector is hit."
+      ],
+      "references": [
+        {
+          "title": "RNZ",
+          "url": "https://www.rnz.co.nz/news/science-and-technology/3020237/the-spinoff-latest-media-company-to-be-hit-by-cybersecurity-breach",
           "type": "press"
         }
       ]
@@ -533,6 +615,30 @@
       ]
     },
     {
+      "date": "2026-12-07",
+      "added": "2026-12-26",
+      "company": "NHN Techorus (Cygames)",
+      "headline": "Hold your horse girls",
+      "title": "Host breach takes five Cygames titles offline",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Scratched from the race for two weeks.",
+      "details": "A break-in at Japanese hosting company NHN Techorus took five Cygames games offline from 7 December, including Umamusume: Pretty Derby and Granblue Fantasy. Cygames moved them to a new host, and those two returned on 23 and 21 December.",
+      "impact": "Systems of 12 hosting customers and data from 34 email customers. Cygames says some game usage data leaked, but no names or contact details.",
+      "mitigations": [
+        "Know which services stop if your host does.",
+        "Don't store customer logins on a management server.",
+        "Practise moving host before you have to."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/cygames-nhn-techorus-hosting-breach-umamusume-granblue-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "company": "Australia Post",
       "headline": "5M customers in the postbag",
@@ -634,6 +740,35 @@
           "title": "Class Action U",
           "url": "https://classactionu.org/current-data-breaches/cibc-bank-usa/",
           "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "added": "2026-12-26",
+      "company": "PAL CLOSET (3COINS)",
+      "headline": "Skeletons in the closet",
+      "title": "9.6 million PAL CLOSET accounts taken",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Three coins. 9.6 million accounts.",
+      "details": "Japanese retailer Pal, which owns the 3COINS shops, said attackers had used a flaw in its PAL CLOSET online store to take member data. It found the break-in on 1 December and has fixed the flaw. Former members are included.",
+      "impact": "About 9.6 million accounts: names, email addresses, dates of birth, delivery details and scrambled passwords. No card data, which Pal doesn't hold.",
+      "mitigations": [
+        "Change your password, and anywhere you reused it.",
+        "Delete former members' data.",
+        "Patch the online shop first."
+      ],
+      "references": [
+        {
+          "title": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+          "type": "press"
+        },
+        {
+          "title": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2162925.html",
+          "type": "press"
         }
       ]
     },
@@ -829,6 +964,151 @@
           "title": "The Next Web",
           "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
           "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-26",
+      "company": "GitHub",
+      "headline": "Fork() and take it",
+      "title": "GitHub says May breach exposed enterprise customer details",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "git blame: pending since May.",
+      "details": "GitHub emailed enterprise customers on 10 December to say a breach in May had exposed some of their details. Attackers copied about 4,300 of its internal repositories, roughly 500 more than first reported.",
+      "impact": "Account setup details and some business contact names. Customers' own repositories were not affected. Number of customers not disclosed.",
+      "mitigations": [
+        "Vet the code editor extensions staff install.",
+        "Keep signing keys out of repositories.",
+        "Assume the first count of a breach will grow."
+      ],
+      "references": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+          "type": "press"
+        },
+        {
+          "title": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-26",
+      "company": "DHL Group",
+      "headline": "Signed for by someone else",
+      "title": "DHL internal files downloaded through staff accounts",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Sorry we missed you. They didn't.",
+      "details": "DHL Group said someone had used two internal user accounts to download company files. It says the access has been contained and deliveries were not affected.",
+      "impact": "Mostly low-sensitivity internal files, plus a limited set of business customer and employee records. Number affected not disclosed.",
+      "mitigations": [
+        "Alert on accounts downloading files in bulk.",
+        "Be wary of parcel texts, as ever.",
+        "Limit what one staff account can reach."
+      ],
+      "references": [
+        {
+          "title": "DHL",
+          "url": "https://www.dhl.com/de-en/home/important-information/2026/statement-regarding-an-unauthorized-third-party-data-access.html",
+          "type": "primary"
+        },
+        {
+          "title": "Brussels Times",
+          "url": "https://www.brusselstimes.com/belgium/2445004/dhl-reports-unauthorised-access-to-its-data",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-26",
+      "company": "Bunnings",
+      "headline": "Lowest prices, loosest data",
+      "title": "Bunnings customer and supplier records accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Sausage sizzle unaffected.",
+      "details": "The Australian hardware chain's parent company told the stock exchange that a criminal had accessed Bunnings customer and supplier records. Bunnings later found that more data from its websites, apps and marketplace had been accessed in Australia and New Zealand.",
+      "impact": "About 70,000 records at first: names, email addresses and some phone numbers. The later data also includes addresses and orders. No passwords or card details.",
+      "mitigations": [
+        "Be wary of messages quoting a past order.",
+        "Check every connected system before giving a number.",
+        "Tell suppliers as well as customers."
+      ],
+      "references": [
+        {
+          "title": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/bunnings-hit-by-cyber-attack-with-70-000-customer-and-supplier-details-accessed/5fs3sa7bq",
+          "type": "press"
+        },
+        {
+          "title": "techpartner.news",
+          "url": "https://www.techpartner.news/news/bunnings-confirms-further-unauthorised-access-to-customer-data-in-cyber-security-incident-631096",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-26",
+      "company": "Crown Law (New Zealand)",
+      "headline": "Privileged access",
+      "title": "New Zealand government's law office hacked",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Objection: overruled.",
+      "details": "Crown Law, which gives the New Zealand government legal advice, confirmed unauthorised access to one of its IT systems in late November. It said the incident was contained quickly.",
+      "impact": "Newstalk ZB reported that about 40 GB was taken, including a small amount of sensitive legal advice. Crown Law has not confirmed that.",
+      "mitigations": [
+        "Keep sensitive advice in its own locked system.",
+        "Tell affected clients before the press finds out.",
+        "Log who opens confidential files."
+      ],
+      "references": [
+        {
+          "title": "RNZ",
+          "url": "https://www.rnz.co.nz/news/politics/3148118/crown-law-hacked-late-last-month",
+          "type": "press"
+        },
+        {
+          "title": "The Post",
+          "url": "https://www.thepost.co.nz/nz-news/361133309/crown-law-hacked-late-last-month",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "added": "2026-12-26",
+      "company": "CAINZ",
+      "headline": "Some assembly of facts required",
+      "title": "CAINZ breach grows to 1.76 million member records",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Measure twice, disclose three times.",
+      "details": "Japanese home improvement chain CAINZ first reported a break-in on 10 December. Its second notice covered about 388,000 records. Its third, on 21 December, raised that to as many as 1,758,036.",
+      "impact": "May include names, addresses, phone numbers, email addresses and birth months. Includes 132,244 people who had already left. No card data.",
+      "mitigations": [
+        "Expect the first count to grow.",
+        "Delete or encrypt former members' data.",
+        "Be wary of messages about your loyalty account."
+      ],
+      "references": [
+        {
+          "title": "CAINZ",
+          "url": "https://www.cainz.co.jp/news/19400/",
+          "type": "primary"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
         }
       ]
     },
@@ -1112,6 +1392,30 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "added": "2026-12-26",
+      "company": "Suntory",
+      "headline": "Last orders",
+      "title": "Suntory stops drinks shipments after cyber attack",
+      "category": "outage",
+      "status": "confirmed",
+      "teaser": "Dry December, by popular malware.",
+      "details": "Japanese drinks group Suntory shipped no alcohol or soft drinks on 11 December after finding an intruder in a server that runs its shipping. A replacement system had lorries moving again the next day. On 23 December it said personal data was involved too.",
+      "impact": "About 3,000 truck crew had names and phone numbers leaked. Records of about 31,000 employees and 102,000 family members, dating from 2021, may also have been taken.",
+      "mitigations": [
+        "Keep staff records off shipping servers.",
+        "Have a backup way to ship, as they did.",
+        "Delete staff files that are years out of date."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/suntory-shipping-system-cyberattack-employee-family-data-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "company": "Fnatic",
       "headline": "269k emails on HIBP",
@@ -1245,6 +1549,59 @@
         }
       ],
       "added": "2026-12-15"
+    },
+    {
+      "date": "2026-12-12",
+      "added": "2026-12-26",
+      "company": "Tokyo Disney Resort (via eventos)",
+      "headline": "Fastpass to the admin console",
+      "title": "Tokyo Disney Resort guest data exposed via event tool",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Someone skipped the queue.",
+      "details": "Oriental Land, which runs Tokyo Disney Resort, said data from people who applied for some events and lotteries may have leaked through eventos, an event platform. Its maker, bravesoft, says attackers guessed an administrator's password and took data from 74 clients.",
+      "impact": "About 1.98 million records across all clients, with some people counted more than once. Disney's share is not disclosed. Park tickets and hotel bookings were not affected, and no card data was held.",
+      "mitigations": [
+        "Turn on multi-factor for administrator logins.",
+        "Don't show clients' API keys on screen.",
+        "Block repeated password guesses."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/tokyo-disney-resort-eventos-bravesoft-breach-api-keys-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "added": "2026-12-26",
+      "company": "NTT West (university certificates)",
+      "headline": "A degree of exposure",
+      "title": "120,000 people's university certificates leaked",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "Your grades are out. So is everyone's.",
+      "details": "Japanese telecoms company NTT West stopped a service that issues university certificates after finding a break-in on 10 December. It later confirmed that certificates from nine universities had leaked, including the University of Tokyo.",
+      "impact": "About 120,000 people: enrolment and graduation certificates and transcripts. The service has no restart date, which is also delaying documents at universities that lost nothing.",
+      "mitigations": [
+        "Delete issued certificates once they're collected.",
+        "Offer paper certificates while it's down.",
+        "Check the sender before opening a notice."
+      ],
+      "references": [
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/12/ntt-west-japan-university-certificate-service-suspension-december-2026/",
+          "type": "article"
+        },
+        {
+          "title": "CASRAI",
+          "url": "https://casrai.org/news/ntt-west-university-certificates-breach-nine-universities-2026",
+          "type": "article"
+        }
+      ]
     },
     {
       "date": "2026-12-13",
@@ -1673,6 +2030,35 @@
           "title": "HyperJar",
           "url": "https://community.hyperjar.com/hc/en-us/articles/58563174789139-About-the-incident-12-13-December",
           "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "added": "2026-12-26",
+      "company": "Yodobashi Camera",
+      "headline": "Overexposed",
+      "title": "10.4 million Yodobashi Camera emails leaked",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Smile! You're on the mailing list.",
+      "details": "Electronics retailer Yodobashi Camera said someone had been in a system that connects it to outside services from 18 November to 6 December. It has paused its newsletters.",
+      "impact": "10,432,119 customer email addresses. No names, passwords or card details.",
+      "mitigations": [
+        "Expect fake Yodobashi emails.",
+        "Review every connection to outside services.",
+        "Pause newsletters so fakes stand out, as they did."
+      ],
+      "references": [
+        {
+          "title": "eSecurity Planet",
+          "url": "https://www.esecurityplanet.com/threats/news-yodobashi-email-address-breach-phishing-japan/",
+          "type": "press"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-19",
+          "type": "article"
         }
       ]
     },
@@ -2950,6 +3336,30 @@
       ]
     },
     {
+      "date": "2026-12-17",
+      "added": "2026-12-26",
+      "company": "SBI Neo Banking System",
+      "headline": "13 banks, one basket",
+      "title": "Banking app flaw stops 13 Japanese banks' apps",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Eight were patched. Guess which ones got hit.",
+      "details": "SBI Neo Banking System, which runs apps for 13 Japanese banks, said attackers had used a flaw in the Volt MX platform to take logs holding customer data. The fix had reached eight of the banks; the attackers came in through the rest. All 13 apps were stopped on 18 December.",
+      "impact": "Names, dates of birth, email addresses, account numbers and some payee details. Number affected not disclosed. No unauthorised transfers confirmed.",
+      "mitigations": [
+        "Patch every customer, not most of them.",
+        "Keep personal data and login tokens out of logs.",
+        "Use online banking or a branch until apps return."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/sbi-neo-banking-volt-mx-flaw-13-bank-apps-stopped-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "company": "Nevada Health Link (via Vimo)",
       "headline": "Nevada Health Leak",
@@ -3366,6 +3776,88 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "added": "2026-12-26",
+      "company": "Don Quijote (majica)",
+      "headline": "Tilting at firewalls",
+      "title": "Don Quijote leaks 748,515 customers' enquiries",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "The windmills were fine. The server wasn't.",
+      "details": "PPIH, which runs Japan's Don Quijote discount stores, said someone had broken into a server holding customer enquiries about its majica e-money service. It found the break-in on 16 December.",
+      "impact": "748,515 customers, mostly phone numbers and names. Some had written more: 547 card numbers, 582 bank account numbers and 169 passport numbers.",
+      "mitigations": [
+        "Don't put card numbers in a support message.",
+        "Strip sensitive numbers from enquiries.",
+        "Delete enquiries once they're answered."
+      ],
+      "references": [
+        {
+          "title": "Breach News",
+          "url": "https://breachnews.com/breaches/don-quijote-operator-reports-majica-data-breach-affecting-748515-customers/",
+          "type": "press"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-26",
+      "company": "FUJIFILM Business Innovation",
+      "headline": "PC load token",
+      "title": "Fujifilm printer cloud may have leaked 15,761 tokens",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Out of toner. Out of tokens.",
+      "details": "FUJIFILM Business Innovation, Fujifilm's printer and document company, said someone had accessed the login system behind its cloud services. The main ones were down for about six days.",
+      "impact": "Only 15 email addresses, but also 15,761 login tokens and 684 client secrets that connect to customers' other systems. No misuse confirmed.",
+      "mitigations": [
+        "Administrators: renew your tokens and secrets.",
+        "List what your printer is allowed to log in to.",
+        "Give tokens a short life."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/fujifilm-business-innovation-cloud-authentication-breach-tokens-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "added": "2026-12-26",
+      "company": "Kabaya Foods",
+      "headline": "Sugar crash",
+      "title": "Japanese sweet maker Kabaya cuts off core systems",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Hard-boiled sweets. Soft-boiled server.",
+      "details": "Confectionery company Kabaya Foods said someone had broken into one of its servers. It cut off its core system and network to stop the attack spreading.",
+      "impact": "Orders and shipping were affected, with no recovery date given. Nothing has been said about stolen data.",
+      "mitigations": [
+        "Have a way to take orders on paper.",
+        "Separate order systems from the rest.",
+        "Rehearse switching everything off."
+      ],
+      "references": [
+        {
+          "title": "Kabaya Foods",
+          "url": "https://www.kabaya.co.jp/news/sgrampttng.html",
+          "type": "primary"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "company": "Aldi Australia",
       "headline": "Aldi-n a day's work",
@@ -3614,14 +4106,14 @@
     },
     {
       "date": "2026-12-19",
-      "added": "2026-12-22",
+      "added": "2026-12-26",
       "company": "US Postal Service",
       "headline": "Return to sender",
       "title": "US Postal Service investigates cyber incident",
       "category": "data-breach",
       "status": "investigating",
       "teaser": "Neither snow nor rain, but possibly hackers.",
-      "details": "The US Postal Service said it was investigating and containing a cyber incident after an extortion group called The Cabal claimed on 19 December to have stolen internal databases. The group posted no samples.",
+      "details": "The US Postal Service confirmed a cyber incident, which it says is now contained, after an extortion group called The Cabal claimed on 19 December to have stolen internal databases. The group posted no samples.",
       "impact": "Unverified. The group claims more than 300 million consumer records and 5,700 readable passwords. USPS says there is no sign of a widespread attack and post is still moving; it has not said whether data was taken.",
       "mitigations": [
         "Treat leak-site claims as unproven until confirmed.",
@@ -3637,6 +4129,11 @@
         {
           "title": "Mezha",
           "url": "https://mezha.net/eng/news/mezha-6bb8cca18672828aa182c1e8_us_postal_service",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
           "type": "press"
         }
       ]
@@ -4477,6 +4974,93 @@
       ]
     },
     {
+      "date": "2026-12-21",
+      "added": "2026-12-26",
+      "company": "Nexi",
+      "headline": "Tap to play",
+      "title": "Card data stolen from Italian payments firm Nexi",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Contactless. Consent-less, too.",
+      "details": "Italian payments group Nexi posted a notice on its website 11 days after finding a break-in on 10 December. On Christmas Day it said card data from about 42,000 transactions was involved.",
+      "impact": "Card details from about 42,000 transactions, including security codes in a limited number of cases. Number of customers not disclosed.",
+      "mitigations": [
+        "Check your card statement and report odd payments.",
+        "Never store card security codes.",
+        "Turn on app approval for online payments."
+      ],
+      "references": [
+        {
+          "title": "The Next Web",
+          "url": "https://thenextweb.com/news/nexi-data-breach-card-details-cvv-42000-transactions",
+          "type": "press"
+        },
+        {
+          "title": "New Straits Times",
+          "url": "https://www.nst.com.my/world/world/2026/12/1606727/italys-nexi-says-card-data-relating-42000-transactions-affected-hack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-26",
+      "company": "Sumitomo Mitsui Trust Bank",
+      "headline": "Trust issues",
+      "title": "3.6 million pension records at risk at trust bank",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "It's right there in the name.",
+      "details": "Sumitomo Mitsui Trust Bank said someone had accessed Life Guide, its website for workplace pension and savings customers. It found the break-in on 18 December and took the site offline. It is still checking whether data was taken.",
+      "impact": "Up to about 3.6 million pension members: names, dates of birth and pension numbers. About 850 cash card PINs may be included too.",
+      "mitigations": [
+        "Change your PIN if the bank contacts you.",
+        "Never store PINs where a website can reach them.",
+        "Be wary of calls about your pension."
+      ],
+      "references": [
+        {
+          "title": "ForeThreat",
+          "url": "https://forethreat.com/news/sumitomo-mitsui-trust-life-guide-breach-pension-savings-data-dec-2026/",
+          "type": "article"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-26",
+      "company": "JR East (JRE MALL)",
+      "headline": "Mind the gap in the server",
+      "title": "JR East online shop breach reaches shared login",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Change here for all other systems.",
+      "details": "Railway company JR East said attackers had broken into its JRE MALL online shop, then used it to reach the server behind JRE ID, its shared login. It had reported a separate JRE ID leak on 18 December and has not said whether they are linked.",
+      "impact": "Up to 150,268 members and 234,035 orders: names, addresses, contact details and purchases. 423 JRE IDs were also taken. No card data or passwords confirmed leaked.",
+      "mitigations": [
+        "Don't let the shop talk to the login server.",
+        "Change your JRE ID password.",
+        "Check your account for orders you didn't make."
+      ],
+      "references": [
+        {
+          "title": "JR East",
+          "url": "https://www.jreast.co.jp/press/2026/20261221_ho02.pdf",
+          "type": "primary"
+        },
+        {
+          "title": "Security Lab",
+          "url": "https://rocket-boys.co.jp/security-measures-lab/jre-mall-cyberattack-150268-members-234035-orders-jre-id/",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "added": "2026-12-22",
       "company": "Queensland Health",
@@ -4830,6 +5414,117 @@
           "title": "La Télé",
           "url": "https://latele.ch/articles/la-liste-des-entreprises-piratees-s-allonge",
           "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-26",
+      "company": "Starbucks Japan",
+      "headline": "Venti-sized admin access",
+      "title": "Starbucks Japan members' site read 930,000 times",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Name on the cup: Admin.",
+      "details": "Starbucks Coffee Japan said someone had used an administrator's login to read data from Discover Your Favorite, a drink customisation site for members.",
+      "impact": "About 930,000 reads, which is not a count of people. Customer codes, nicknames and comments may be exposed. The site held no passwords, email addresses or payment data.",
+      "mitigations": [
+        "Protect administrator logins with multi-factor.",
+        "Remove data when you close a site.",
+        "Alert on one account reading everything."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/starbucks-japan-discover-your-favorite-admin-account-breach-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-26",
+      "company": "RHCNZ Medical Imaging",
+      "headline": "Radiology patients' details accessed",
+      "title": "NZ radiology group reports patient data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Scans and reports were kept separate, and stayed safe.",
+      "details": "RHCNZ, which runs Pacific, Auckland and Bay Radiology in New Zealand, said someone had accessed booking files held in SharePoint. Clinics are running as normal.",
+      "impact": "Less than 3% of patients: names, contact details, dates of birth, health numbers and the type of scan booked. No images, reports or payment details.",
+      "mitigations": [
+        "Attend your appointment as normal.",
+        "Be wary of calls that mention a scan.",
+        "Keep patient bookings out of shared folders."
+      ],
+      "references": [
+        {
+          "title": "Chris Lynch Media",
+          "url": "https://www.chrislynchmedia.com/news-items/patient-information-compromised-in-major-radiology-group-cyber-attack/",
+          "type": "press"
+        },
+        {
+          "title": "RNZ",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3318287/radiology-group-aged-care-hit-by-cyber-attacks",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-26",
+      "company": "REALITY",
+      "headline": "Reality check",
+      "title": "Avatar app REALITY breached twice in a day",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "The avatars were fake. The breach wasn't.",
+      "details": "Japanese avatar streaming app REALITY was broken into on 21 December. It blocked the attackers, who came back hours later using a new method. The app went offline and returned on 24 December.",
+      "impact": "Up to 7,000,788 user IDs, plus smaller numbers of usernames, coin counts and device IDs. No names, contact details or card data found.",
+      "mitigations": [
+        "Assume the attacker will try again.",
+        "Look for a second way in before reopening.",
+        "Keep avatars and real names apart, as they did."
+      ],
+      "references": [
+        {
+          "title": "REALITY",
+          "url": "https://reality.inc/incident/incident-1224-en.html",
+          "type": "primary"
+        },
+        {
+          "title": "GameBusiness",
+          "url": "https://www.gamebusiness.jp/article/2026/12/22/29283.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-26",
+      "company": "NHK ONE",
+      "headline": "Please stand by",
+      "title": "NHK streaming accounts hijacked by password reset",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Now they know what you watched.",
+      "details": "Japanese public broadcaster NHK said someone had reset the passwords of 1,937 accounts on its NHK ONE streaming service. It switched off password resets and email changes while it investigates.",
+      "impact": "Data from 1,871 accounts leaked, including the web addresses of programmes watched.",
+      "mitigations": [
+        "Alert users when their password is reset.",
+        "Test the reset page as hard as the login page.",
+        "Reset your password when the feature returns."
+      ],
+      "references": [
+        {
+          "title": "NHK",
+          "url": "https://www.web.nhk/notification/xc341fin_r00",
+          "type": "primary"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
         }
       ]
     },
@@ -5269,6 +5964,117 @@
       ]
     },
     {
+      "date": "2026-12-23",
+      "added": "2026-12-26",
+      "company": "Dospara",
+      "headline": "26 years of receipts",
+      "title": "Japanese PC shop Dospara may have leaked 7.27 million",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Some of this data predates USB 2.0.",
+      "details": "Third Wave, which runs Japanese computer retailer Dospara, said an intruder had reached its systems on 18 and 19 December. The records go back to June 2000. A separate leak through Yotpo may have exposed 907,217 email addresses.",
+      "impact": "Up to 7,275,328 customers: names, addresses and phone numbers, plus bank details for people who sold used goods. No card data or passwords.",
+      "mitigations": [
+        "Delete customers you last saw in 2000.",
+        "Keep payout bank details in a separate system.",
+        "Watch your bank account if you sold them hardware."
+      ],
+      "references": [
+        {
+          "title": "Joho Todai",
+          "url": "https://joho-todai.com/dosipara-7-27-million-customer-data-breach-26-years/",
+          "type": "press"
+        },
+        {
+          "title": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/dospara-breach-may-expose-data-on-7-27-million-customers",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-26",
+      "company": "WATCHA",
+      "headline": "The gift that kept on leaking",
+      "title": "WATCHA gift messages and an account exposed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "To: you. From: everyone, apparently.",
+      "details": "South Korean streaming service WATCHA said an attacker had used a flaw in its gifting feature to read gift records. They also guessed TV login codes until one worked.",
+      "impact": "694 people who sent gifts, across 1,289 gift records, plus one member's account. Passwords do not need changing, WATCHA says.",
+      "mitigations": [
+        "Limit how many login codes can be tried.",
+        "Don't put phone numbers in gift messages.",
+        "Test the small features as well as the big ones."
+      ],
+      "references": [
+        {
+          "title": "Boan News",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
+          "type": "press"
+        },
+        {
+          "title": "Digital Daily",
+          "url": "https://www.ddaily.co.kr/page/view/2026122410364901185",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-26",
+      "company": "Tohoku Electric Power Network",
+      "headline": "Residual current affairs",
+      "title": "Six million household records may have leaked",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "The safety inspector tripped.",
+      "details": "A contractor that checks household wiring for Tohoku Electric Power Network found signs of a break-in on 20 December. It isolated the servers and cut its internet connection. No leak has been confirmed.",
+      "impact": "Up to 6 million household records: customer numbers, names and addresses. About 50,000 business records may also be involved, some with bank account numbers.",
+      "mitigations": [
+        "Be wary of anyone offering a wiring check.",
+        "Send contractors only the data they need.",
+        "Ask contractors to delete it after the job."
+      ],
+      "references": [
+        {
+          "title": "SmartScope",
+          "url": "https://smartscope.blog/en/blog/tohoku-electric-power-network-up-6-million-customer-2026/",
+          "type": "article"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "added": "2026-12-26",
+      "company": "2nd STREET",
+      "headline": "Pre-owned card details",
+      "title": "2nd STREET logged and leaked 54,059 card records",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "One previous owner. Now two.",
+      "details": "Japanese second-hand chain 2nd STREET said what customers typed at its online checkout had been sent to an outsider. The site had been saving card details in its logs for six months. A separate break-in had hit the same site on 18 December.",
+      "impact": "54,059 records from 22 June to 21 December: full card numbers, names, expiry dates and security codes.",
+      "mitigations": [
+        "Replace your card if you shopped there online.",
+        "Check what your logs are recording.",
+        "Find every way in before reopening."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/2nd-street-online-store-card-data-system-logs-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "added": "2026-12-24",
       "company": "NHG Health",
@@ -5612,14 +6418,14 @@
     },
     {
       "date": "2026-12-24",
-      "added": "2026-12-25",
+      "added": "2026-12-26",
       "company": "Government of Rajasthan",
       "headline": "Out of office, statewide",
-      "title": "Rajasthan takes over 100 government sites offline",
+      "title": "Rajasthan takes 121 government sites offline",
       "category": "outage",
       "status": "investigating",
       "teaser": "Have you tried turning the state off and on again?",
-      "details": "The Indian state of Rajasthan shut down more than 100 government websites after its data centre spotted signs of a possible ransomware attack. Officials say the attempt failed and sites are being restored gradually.",
+      "details": "The Indian state of Rajasthan shut down 121 government websites after its data centre spotted signs of a possible ransomware attack. Officials say the attempt failed and sites are being restored in phases, with many still offline on 26 December.",
       "impact": "Public services disrupted, including land and property registration. The state says no data was stolen.",
       "mitigations": [
         "Isolate early, as Rajasthan did.",
@@ -5635,6 +6441,11 @@
         {
           "title": "Daily Jagran",
           "url": "https://www.thedailyjagran.com/india/news/rajasthan-cyberattack-scare-over-160-govt-websites-including-cmo-portals-go-offline-public-services-hit-bank-of-maharashtra-cyber-fraud-10341296",
+          "type": "press"
+        },
+        {
+          "title": "The Week – 26 December",
+          "url": "https://theweek.in/news/sci-tech/2026/12/26/rajasthan-government-websites-offline-microsoft.html",
           "type": "press"
         }
       ]
@@ -5775,6 +6586,117 @@
       ]
     },
     {
+      "date": "2026-12-24",
+      "added": "2026-12-26",
+      "company": "HelloFresh",
+      "headline": "Recipe for disaster",
+      "title": "HelloFresh customer data accessed across its brands",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Prep time: three days. Serves: unknown.",
+      "details": "Meal kit company HelloFresh said attackers had used 'AI-powered methods' to reach customer information across its brands. It found out on 21 December and told customers on Christmas Eve.",
+      "impact": "Names, addresses, email addresses, phone numbers and orders may be affected. No passwords or full payment details. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of messages about a missed delivery box.",
+        "Delete accounts you opened for the free trial.",
+        "Tell former customers whether they're included."
+      ],
+      "references": [
+        {
+          "title": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/25/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands/",
+          "type": "press"
+        },
+        {
+          "title": "1News",
+          "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-26",
+      "company": "McDrogerie and Benu.ch",
+      "headline": "Side effects may include phishing",
+      "title": "Swiss online pharmacies report customer data theft",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Take two password resets and call us in the morning.",
+      "details": "Swiss online shops McDrogerie.ch and Benu.ch, both owned by the Phoenix Pharma group, told customers that intruders had copied customer and order data on 22 December. The gap has been closed.",
+      "impact": "Names, addresses, email addresses, phone numbers and order details. No card data, which the shops don't store. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of messages mentioning your order.",
+        "Treat pharmacy orders as sensitive data.",
+        "Don't store card details, as they didn't."
+      ],
+      "references": [
+        {
+          "title": "Nau.ch",
+          "url": "https://www.nau.ch/news/schweiz/online-shops-mcdrogerie-und-benuch-melden-datenabfluss-67219239",
+          "type": "press"
+        },
+        {
+          "title": "blue News",
+          "url": "https://www.bluewin.ch/en/news/data-breach-confirmed-at-online-stores-mcdrogerie-and-benu.ch-li.3728397",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-26",
+      "company": "ANTAI (French traffic fines)",
+      "headline": "Fine. Everything is fine.",
+      "title": "France suspends online fine payments after claimed leak",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The one website nobody was sad to see offline.",
+      "details": "France's Interior Ministry suspended the website for paying traffic fines on Christmas Eve after a hacker claimed to have published its data. The ministry says it has not established that the data came from its systems.",
+      "impact": "Unconfirmed. FrenchBreaches counted more than 2.7 million fine references in the files, about 1.1 million with partly masked card numbers. Fines can still be paid by post or phone.",
+      "mitigations": [
+        "Ignore texts asking you to pay a fine.",
+        "Type the official address yourself.",
+        "Offer another way to pay, as they did."
+      ],
+      "references": [
+        {
+          "title": "Free Malaysia Today / AFP",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/25/france-suspends-online-fine-payments-after-reported-cyberattack",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-26",
+      "company": "JKA (keirin racing)",
+      "headline": "Spoke in the wheels",
+      "title": "Cyber attack stops Japan's keirin cycle racing",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The only thing going round in circles was IT.",
+      "details": "Japan's keirin foundation postponed all eight race meetings on 24 December after finding an intruder in the sport's main computer system. Some racing restarted on the night of 25 December, but the official site stayed offline.",
+      "impact": "Races postponed and online betting stopped. Some payouts were still unfinished on 25 December. Customer data may have leaked.",
+      "mitigations": [
+        "Know which systems a race can't start without.",
+        "Check your balance and any unpaid winnings.",
+        "Keep payouts separate from the race system."
+      ],
+      "references": [
+        {
+          "title": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/25/2003870068",
+          "type": "press"
+        },
+        {
+          "title": "Impress Watch",
+          "url": "https://watch.impress.co.jp/docs/news/2167624.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "added": "2026-12-25",
       "company": "Coastguard New Zealand",
@@ -5800,15 +6722,15 @@
     },
     {
       "date": "2026-12-25",
-      "added": "2026-12-25",
+      "added": "2026-12-26",
       "company": "Foodstuffs (New World, PAK'nSAVE)",
       "headline": "Closed for Christmas, just in case",
       "title": "New World and PAK'nSAVE sites taken offline",
       "category": "outage",
       "status": "confirmed",
       "teaser": "The sprouts were never at risk.",
-      "details": "New Zealand grocery group Foodstuffs switched off its New World and PAK'nSAVE websites after detecting an attempted attack on Christmas Eve. It kept them down while it confirmed the attack had been beaten.",
-      "impact": "Websites unavailable. Foodstuffs says no customer data was breached or lost.",
+      "details": "New Zealand grocery group Foodstuffs switched off its New World and PAK'nSAVE websites after detecting an attempted attack on Christmas Eve. They were still down on 26 December with no return date, though shops were open as normal.",
+      "impact": "No online orders, and a small number placed before Christmas could not be fulfilled. Foodstuffs says no customer data was breached or lost.",
       "mitigations": [
         "Decide in advance who can pull the plug.",
         "Practise switching off before you need to.",
@@ -5818,6 +6740,11 @@
         {
           "title": "1News",
           "url": "https://www.1news.co.nz/2026/12/25/new-world-paknsave-websites-down-over-attempted-cyber-breach/",
+          "type": "press"
+        },
+        {
+          "title": "1News – 26 December",
+          "url": "https://www.1news.co.nz/2026/12/26/no-return-time-yet-for-new-world-paknsave-sites-after-cyber-attack/",
           "type": "press"
         }
       ]
@@ -5891,6 +6818,253 @@
           "title": "CyberInsider",
           "url": "https://cyberinsider.com/zerotier-data-breach-network-security/",
           "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Camden Council",
+      "headline": "Mind your own council",
+      "title": "Camden Council warns residents of data breach",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Bin day is unchanged.",
+      "details": "The London council told residents on Christmas Day that a cyber incident had affected online accounts and that some data may have been accessed. It says the site is now secure.",
+      "impact": "Names, phone numbers and email addresses may be affected. The council does not believe financial information was reached. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of calls about council tax refunds.",
+        "Don't share codes with anyone who rings you.",
+        "Close old online accounts you no longer use."
+      ],
+      "references": [
+        {
+          "title": "AOL",
+          "url": "https://www.aol.co.uk/articles/cyber-security-incident-hits-london-080632000.html",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Iberia",
+      "headline": "Lost: luggage. Also: data.",
+      "title": "Iberia lost luggage system breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Your bag is in Madrid. Your details are elsewhere.",
+      "details": "Spanish airline Iberia confirmed that someone had accessed the system it uses to manage lost luggage. It says the number of passengers affected is very limited.",
+      "impact": "Names, contact details, passenger ID details, ticket and flight information, delivery addresses and luggage tags. No passwords or card data.",
+      "mitigations": [
+        "Be wary of calls offering to return your bag.",
+        "Cover the address on your luggage tag.",
+        "Delete claims once the bag is home."
+      ],
+      "references": [
+        {
+          "title": "Euro Weekly News",
+          "url": "https://euroweeklynews.com/spain-news/iberia-confirms-cyberattack-exposing-passengers-travel-and-contact-details.html",
+          "type": "press"
+        },
+        {
+          "title": "Terminair",
+          "url": "https://terminair.com/story/251261-iberia-confirms-passenger-data-breach-in-lost-baggage",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Mynaportal (Japan)",
+      "headline": "ID, please. No, not like that.",
+      "title": "Japan's government portal may have exposed 300,000",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Form not submitted. Data taken anyway.",
+      "details": "Japan's Digital Agency said someone had accessed two application systems behind Mynaportal, the government's online services portal. Some of the data came from applications people never finished. The agency hopes to restart the services in early January.",
+      "impact": "About 300,000 people: names, addresses and other data, including national ID numbers for about 9,000 and bank account numbers for about 11,000.",
+      "mitigations": [
+        "Delete unfinished applications automatically.",
+        "Watch your account if you applied online.",
+        "Keep ID numbers apart from contact details."
+      ],
+      "references": [
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Zurich Life Japan",
+      "headline": "Policy: disclosed",
+      "title": "Zurich Life Japan breach exposes up to 1.5 million records",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Some of them only wanted a brochure.",
+      "details": "Zurich Life Insurance Japan said someone had accessed its customer website and its portal for sales agents. The data includes former customers and people who had only asked for information.",
+      "impact": "Up to 1.5 million records, not people: names, contact details, dates of birth and policy numbers. No bank, card or health information.",
+      "mitigations": [
+        "Delete enquiries that never became customers.",
+        "Be wary of calls about your policy.",
+        "Protect agent portals like customer ones."
+      ],
+      "references": [
+        {
+          "title": "ceoeconomy",
+          "url": "https://ceoeconomy.com/article/zurich-life-japan-discloses-breach-exposing-up-to-1-5-million-customer",
+          "type": "press"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Fujicco",
+      "headline": "Spilled the beans",
+      "title": "Bean maker Fujicco leaks 2.43 million order records",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Full of beans. Now less so.",
+      "details": "Japanese food company Fujicco, known for cooked beans and kombu, said an intruder had used a malicious file on its online shop to reach a customer database. Phone customers were caught too, because both shared the same database.",
+      "impact": "2,434,597 records: names, addresses, dates of birth, contact details and order dates. Card numbers and passwords were accessed, but there is no sign they were taken.",
+      "mitigations": [
+        "Don't share one database between every system.",
+        "Check your card statement if you ordered.",
+        "Scan web servers for files you didn't put there."
+      ],
+      "references": [
+        {
+          "title": "Gridinsoft",
+          "url": "https://blog.gridinsoft.com/fujicco-data-breach/",
+          "type": "article"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Naver Cloud",
+      "headline": "Cloudy, with a chance of admins",
+      "title": "Naver Cloud public-sector service breached",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Kubernetes: Greek for 'who has the admin login?'",
+      "details": "South Korea's Naver Cloud said an attacker had reached administrator accounts on a service it runs for public bodies. It spotted this on 23 December and disabled the affected logins.",
+      "impact": "Email addresses and phone numbers of some clients' administrators. Naver says people using those clients' services were not affected.",
+      "mitigations": [
+        "Rotate administrator logins after any alert.",
+        "Use hardware keys for cloud administrators.",
+        "Tell public clients which of them were affected."
+      ],
+      "references": [
+        {
+          "title": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/25/naver-cloud-public-sector-service-hacked-some-client-admin",
+          "type": "press"
+        },
+        {
+          "title": "Aju Press",
+          "url": "https://www.ajupress.com/view/20261226092430832",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "BESCOM",
+      "headline": "Solar eclipse",
+      "title": "Ransomware takes out Bengaluru's solar application site",
+      "category": "ransomware",
+      "status": "investigating",
+      "reported": "2026-12-26",
+      "teaser": "Powered by the sun. Stopped by LockBit.",
+      "details": "Police in Bengaluru opened a case after ransomware encrypted the server behind electricity company BESCOM's rooftop solar application on 24 December. The complaint names LockBit 3.0. It was reported on 26 December.",
+      "impact": "The solar application and its website are unavailable. Nothing has been said about stolen data.",
+      "mitigations": [
+        "Keep backups the server itself can't reach.",
+        "Ask suppliers who patches hosted servers.",
+        "Take applications on paper until it's back."
+      ],
+      "references": [
+        {
+          "title": "The Bengaluru Live",
+          "url": "https://thebengalurulive.com/bescom-srtpv-server-lockbit-ransomware-attack-fir-bengaluru-cyber-police/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Ekşi Sözlük",
+      "headline": "Sour grapes",
+      "title": "Turkish forum Ekşi Sözlük says user data was accessed",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "'Ekşi' means sour. So is the mood.",
+      "details": "Turkish online forum Ekşi Sözlük said an attacker had used a security flaw to take over an employee's session on 21 December. It noticed about 20 hours later and then cut off the access within minutes.",
+      "impact": "Email addresses, usernames, some dates of birth and login IP addresses from the past year, plus some private messages reported to moderators. No passwords or payment data. Number affected not disclosed.",
+      "mitigations": [
+        "Expire staff sessions quickly.",
+        "Limit how long login IP addresses are kept.",
+        "Be wary of emails that know your username."
+      ],
+      "references": [
+        {
+          "title": "Haberler",
+          "url": "https://www.haberler.com/haberler/eksi-sozluk-siber-saldirinin-hedefi-oldu-20560761-haberi/",
+          "type": "press"
+        },
+        {
+          "title": "NTV",
+          "url": "https://www.ntv.com.tr/teknoloji/galeri-eksi-sozluke-siber-saldiri-ip-adresleri-ve-bazi-ozel-mesajlar-ele-gecirildi-1757178",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-26",
+      "company": "Japan's transport ministry",
+      "headline": "Mail replacement service",
+      "title": "Japan's transport ministry says staff emails were read",
+      "category": "data-breach",
+      "status": "investigating",
+      "teaser": "Reply all, whether you meant to or not.",
+      "details": "Japan's transport ministry said someone had read some of its staff's emails. It found out on 16 December and announced it on Christmas Day. The mail system is still running.",
+      "impact": "Personal data may have leaked. The ministry has not said how many people are affected.",
+      "mitigations": [
+        "Don't keep personal data in your inbox.",
+        "Require multi-factor for email.",
+        "Alert on logins from unusual places."
+      ],
+      "references": [
+        {
+          "title": "MLIT",
+          "url": "https://www.mlit.go.jp/report/press/joho02_hh_000008.html",
+          "type": "primary"
+        },
+        {
+          "title": "Japan Cyber Watch",
+          "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
         }
       ]
     }
