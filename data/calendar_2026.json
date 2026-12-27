@@ -386,6 +386,35 @@
       ]
     },
     {
+      "date": "2026-12-05",
+      "added": "2026-12-27",
+      "company": "Infomaniak",
+      "headline": "Neutral, but not untouched",
+      "title": "Swiss host Infomaniak loses customer database backups",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Your backup now has a backup.",
+      "details": "Swiss web host Infomaniak said someone had downloaded backups of some customers' website databases on 4 December. It says attackers used AI tools to find and use a flaw on one backup server, which it has fixed.",
+      "impact": "Fewer than 0.2% of customers. Hosted websites stayed online, and Infomaniak account logins were not affected.",
+      "mitigations": [
+        "Change any passwords stored in your website's database.",
+        "Protect backups as well as the live site.",
+        "Keep backup keys somewhere else."
+      ],
+      "references": [
+        {
+          "title": "Le Temps",
+          "url": "https://www.letemps.ch/en/cyber/cybersecurity/advanced-artificial-intelligence-tools-used-to-attack-infomaniak",
+          "type": "press"
+        },
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/06/infomaniak-website-database-backup-security-incident-december-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "company": "Principal Financial Group",
       "headline": "401(k) lockout",
@@ -963,35 +992,6 @@
         {
           "title": "The Next Web",
           "url": "https://thenextweb.com/news/europe-cyberattacks-cgd-ikea-luxembourg-dgt-nukib",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "added": "2026-12-26",
-      "company": "GitHub",
-      "headline": "Fork() and take it",
-      "title": "GitHub says May breach exposed enterprise customer details",
-      "category": "supply-chain",
-      "status": "confirmed",
-      "teaser": "git blame: pending since May.",
-      "details": "GitHub emailed enterprise customers on 10 December to say a breach in May had exposed some of their details. Attackers copied about 4,300 of its internal repositories, roughly 500 more than first reported.",
-      "impact": "Account setup details and some business contact names. Customers' own repositories were not affected. Number of customers not disclosed.",
-      "mitigations": [
-        "Vet the code editor extensions staff install.",
-        "Keep signing keys out of repositories.",
-        "Assume the first count of a breach will grow."
-      ],
-      "references": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-          "type": "press"
-        },
-        {
-          "title": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
           "type": "press"
         }
       ]
@@ -2893,6 +2893,64 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "added": "2026-12-27",
+      "company": "Imperial (Esso and Mobil gift cards)",
+      "headline": "Running on empty",
+      "title": "Esso and Mobil gift cards suspended in Canada",
+      "category": "supply-chain",
+      "status": "confirmed",
+      "teaser": "The gift that won't go the distance.",
+      "details": "Canadian fuel company Imperial switched off Esso and Mobil gift cards after a cyber incident at the supplier that runs them. They were still suspended on 24 December.",
+      "impact": "Some activated cards were compromised. Cards can't be used, checked or refunded for now. No payment or contact details appear to have been taken.",
+      "mitigations": [
+        "Keep the card and the receipt.",
+        "Don't give card numbers to anyone who calls.",
+        "Check gift card balances before giving them."
+      ],
+      "references": [
+        {
+          "title": "CBC News",
+          "url": "https://www.cbc.ca/news/business/imperial-esso-mobil-giftcards-cybersecurity-incident-9.7465996",
+          "type": "press"
+        },
+        {
+          "title": "Imperial",
+          "url": "https://www.imperialoil.ca/what-we-do/products-and-services/esso-and-mobil-stations/important-update-regarding-esso-and-mobil-gift-cards",
+          "type": "primary"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-27",
+      "company": "Rocky View County",
+      "headline": "Rocky road",
+      "title": "Alberta county can't take payments after cyber incident",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "The view is fine. The systems are rocky.",
+      "details": "Rocky View County, near Calgary, said a cyber incident was behind IT problems that began on 13 December. A group calling itself Barracuda claims to have taken about 1.45 million files, which the county has not confirmed.",
+      "impact": "No payments and no new building permits. January's public hearings are cancelled. The county is checking whether personal data was taken, and will waive late fees.",
+      "mitigations": [
+        "Waive late fees during an outage, as they did.",
+        "Ignore emails asking you to pay another way.",
+        "Have a way to take payments offline."
+      ],
+      "references": [
+        {
+          "title": "Rocky View County",
+          "url": "https://www.rockyview.ca/alerts/cybersecurity-incident-update",
+          "type": "primary"
+        },
+        {
+          "title": "CochraneNow",
+          "url": "https://cochranenow.com/articles/rocky-view-county-confirms-cybersecurity-incident-behind-service-disruptions",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "company": "US Department of Justice",
       "headline": "Justice served (to hackers)",
@@ -4158,6 +4216,35 @@
         {
           "title": "Help Net Security",
           "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "added": "2026-12-27",
+      "company": "bpost",
+      "headline": "Return to sender",
+      "title": "Belgian post office attack hits labels and ID data",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Santa had to print his own labels.",
+      "details": "A cyber attack found on 18 December stopped many Belgian online shops printing bpost parcel labels in the last week before Christmas. The post office restored its systems by 22 December, then confirmed that data had been taken.",
+      "impact": "Identity card data of 292,000 people who used Sign4Me to receive registered letters, plus about 100,000 business contacts.",
+      "mitigations": [
+        "Watch for fraud if you used Sign4Me.",
+        "Don't keep ID card data after checking it.",
+        "Give online shops a second carrier."
+      ],
+      "references": [
+        {
+          "title": "ForeThreat",
+          "url": "https://forethreat.com/news/bpost-cyberattack-shipping-manager-disrupted-dec-2026/",
+          "type": "article"
+        },
+        {
+          "title": "RetailDetail",
+          "url": "https://www.retaildetail.eu/news/general/bpost-resumes-package-delivery-after-cyberattack-christmas-deliveries-seem-to-be-saved/",
           "type": "press"
         }
       ]
@@ -5529,6 +5616,59 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "added": "2026-12-27",
+      "company": "Canadian Blood Services",
+      "headline": "Donor centres stay open",
+      "title": "Canadian Blood Services network breached",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Online booking is down. Donors are still needed.",
+      "details": "Canadian Blood Services found on 21 December that someone had accessed its network, and took some systems offline. Donor centres stayed open, and booked appointments went ahead.",
+      "impact": "Online services and new bookings were unavailable. It says blood supplies are not affected, and there is no evidence of information being misused so far.",
+      "mitigations": [
+        "Keep your appointment if you have one.",
+        "Be wary of messages asking for donor details.",
+        "Plan for how to take bookings by phone."
+      ],
+      "references": [
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/22/canada-canadian-blood-services-cyber-incident-donor-booking-december-2026",
+          "type": "article"
+        },
+        {
+          "title": "Canada News Media",
+          "url": "https://canadanewsmedia.ca/canadian-blood-services-cybersecurity-incident/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-27",
+      "company": "Dye & Durham Australia",
+      "headline": "Settlement not reached",
+      "title": "Property settlement tools go offline in Australia",
+      "category": "outage",
+      "status": "reported",
+      "teaser": "Exchange of contracts: pending. Exchange of data: unclear.",
+      "details": "Legal software company Dye & Durham took its Australian Search Manager offline after telling banks it had found suspicious activity, Banking Day reported.",
+      "impact": "Banks lost tools used for property settlements. Nothing has been confirmed about customer data.",
+      "mitigations": [
+        "Confirm payment details by phone before settling.",
+        "Have a second way to run property searches.",
+        "Tell customers directly, not only the banks."
+      ],
+      "references": [
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/22/canada-dye-durham-australia-search-manager-security-incident-december-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "added": "2026-12-23",
       "company": "itch.io",
@@ -6075,6 +6215,35 @@
       ]
     },
     {
+      "date": "2026-12-23",
+      "added": "2026-12-27",
+      "company": "DIAS (Greek interbank payments)",
+      "headline": "Beware of geeks bearing IBANs",
+      "title": "Greek payments operator DIAS leaks personal data",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "They came with AI, not a horse.",
+      "details": "DIAS, which processes payments between Greek banks, said attackers using AI tools had hit it on 21 December. The attack was stopped, but some personal data leaked. Payments kept running.",
+      "impact": "Names, mobile numbers, tax numbers and bank account numbers. DIAS calls the leak limited but has not given a number. No money was taken.",
+      "mitigations": [
+        "Be wary of texts quoting your IBAN.",
+        "Never approve a payment you didn't start.",
+        "Say how many people 'limited' means."
+      ],
+      "references": [
+        {
+          "title": "Athens News",
+          "url": "https://en.rua.gr/2026/12/24/cyberattack-on-dias-in-greece-tax-numbers-iban-and-telephone-numbers-leaked/",
+          "type": "press"
+        },
+        {
+          "title": "Greek City Times",
+          "url": "https://greekcitytimes.com/2026/12/25/dias-cyberattack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "added": "2026-12-24",
       "company": "NHG Health",
@@ -6418,14 +6587,14 @@
     },
     {
       "date": "2026-12-24",
-      "added": "2026-12-26",
+      "added": "2026-12-27",
       "company": "Government of Rajasthan",
       "headline": "Out of office, statewide",
       "title": "Rajasthan takes 121 government sites offline",
       "category": "outage",
       "status": "investigating",
       "teaser": "Have you tried turning the state off and on again?",
-      "details": "The Indian state of Rajasthan shut down 121 government websites after its data centre spotted signs of a possible ransomware attack. Officials say the attempt failed and sites are being restored in phases, with many still offline on 26 December.",
+      "details": "The Indian state of Rajasthan shut down 121 government websites after its data centre spotted signs of a possible ransomware attack. Officials say the attempt failed and sites are being restored in phases. More than 60% of digital services were back by 26 December.",
       "impact": "Public services disrupted, including land and property registration. The state says no data was stolen.",
       "mitigations": [
         "Isolate early, as Rajasthan did.",
@@ -6447,20 +6616,25 @@
           "title": "The Week – 26 December",
           "url": "https://theweek.in/news/sci-tech/2026/12/26/rajasthan-government-websites-offline-microsoft.html",
           "type": "press"
+        },
+        {
+          "title": "Elets eGov",
+          "url": "https://egov.eletsonline.com/2026/12/rajasthan-ransomware-govt-websites/",
+          "type": "press"
         }
       ]
     },
     {
       "date": "2026-12-24",
-      "added": "2026-12-25",
+      "added": "2026-12-27",
       "company": "City of Kraków",
       "headline": "App-solutely offline",
-      "title": "Kraków limits city services after cyber incident",
+      "title": "Cyber attack takes most of Kraków's online services down",
       "category": "outage",
       "status": "investigating",
       "teaser": "Next tram: ask someone.",
-      "details": "Kraków City Hall found a security incident in its IT systems on 24 December and restricted parts of its mKraków app. It has not said what caused it.",
-      "impact": "City cards, season tickets and timetables in the app were affected, along with the open data portal. The city is checking whether personal data was taken.",
+      "details": "Kraków City Hall disconnected its systems from the internet after a cyber attack on 23 and 24 December. Most online services were still down on 27 December, with no return date. Police are investigating.",
+      "impact": "Online services, city cards and parts of the mKraków app are affected. Season tickets are still valid, but can't be shown in the app. The city has found no encryption, and is checking whether personal data was taken.",
       "mitigations": [
         "Give ticket inspectors a plan for app outages.",
         "Screenshot or print long-term tickets.",
@@ -6475,6 +6649,11 @@
         {
           "title": "Interia",
           "url": "https://wydarzenia.interia.pl/malopolskie/news-cyberatak-na-systemy-magistratu-krakowa-czesc-uslug-nie-dzia,nId,23592671",
+          "type": "press"
+        },
+        {
+          "title": "RMF24",
+          "url": "https://www.rmf24.pl/regiony/krakow/news-cyberatak-w-krakowie-urzad-miasta-zostal-odlaczony-od-intern,nIdn,1031854",
           "type": "press"
         }
       ]
@@ -6697,6 +6876,93 @@
       ]
     },
     {
+      "date": "2026-12-24",
+      "added": "2026-12-27",
+      "company": "PaperCut",
+      "headline": "Paper jam",
+      "title": "PaperCut print servers attacked before a fix is ready",
+      "category": "vulnerability",
+      "status": "confirmed",
+      "teaser": "PC LOAD EXPLOIT.",
+      "details": "PaperCut warned on Christmas Eve that attackers were targeting its NG and MF print servers where they can be reached from the internet. Fixes, versions 26.0.8 and 25.0.15, are due late on 28 December.",
+      "impact": "Affects versions 26.0.7, 25.0.14 and earlier. Version 24 and older will not get a fix. Number of victims not disclosed.",
+      "mitigations": [
+        "Block internet access to the server now.",
+        "Install the fix as soon as it's out.",
+        "Check for signs of a break-in, even after patching."
+      ],
+      "references": [
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/24/papercut-ng-mf-attacks-december-28-security-update/",
+          "type": "article"
+        },
+        {
+          "title": "ForeThreat",
+          "url": "https://forethreat.com/news/papercut-ng-mf-ai-exploit-chains-dec-2026/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-27",
+      "company": "A2A",
+      "headline": "Lights on, nobody's home page",
+      "title": "Italian energy firm A2A's website and app go down",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Power: on. Portal: off.",
+      "details": "Italian energy company A2A told customers that an attempted cyber attack had taken down its website, customer area and app on Christmas Eve. The website was still offline on 27 December.",
+      "impact": "Customers can't see bills or submit meter readings. No data theft or effect on electricity and gas has been confirmed.",
+      "mitigations": [
+        "Type the address yourself, not from a text.",
+        "Write down your meter reading for later.",
+        "Extend payment deadlines while it's down."
+      ],
+      "references": [
+        {
+          "title": "QuiBrescia",
+          "url": "https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/",
+          "type": "press"
+        },
+        {
+          "title": "Cybersecurity360",
+          "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-27",
+      "company": "adesso",
+      "headline": "Ticket raised",
+      "title": "German IT firm adesso's project tools attacked",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Priority: high. Assignee: unknown. Reporter: also unknown.",
+      "details": "German IT services company adesso said attackers had reached the project tools of its Mobile Solutions team, including Jira and Confluence. It found the attack on 21 December and shut the tools down.",
+      "impact": "Which data was affected is still being checked. Clients and staff involved are being told. Other parts of adesso were not affected.",
+      "mitigations": [
+        "Don't paste passwords into tickets.",
+        "Ask suppliers what they hold about your projects.",
+        "Close project spaces when the work ends."
+      ],
+      "references": [
+        {
+          "title": "MarketScreener",
+          "url": "https://www.marketscreener.com/news/adesso-reports-cyberattack-on-project-tools-used-by-its-mobile-solutions-business-unit-ce7959dbd88ef521",
+          "type": "press"
+        },
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/25/adesso-mobile-solutions-jira-confluence-aurum-incident-december-2026/",
+          "type": "article"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "added": "2026-12-25",
       "company": "Coastguard New Zealand",
@@ -6775,15 +7041,15 @@
     },
     {
       "date": "2026-12-25",
-      "added": "2026-12-25",
+      "added": "2026-12-27",
       "company": "Yonsei University",
       "headline": "Extra homework",
-      "title": "Yonsei University hit by suspected ransomware",
+      "title": "Yonsei University breach exposes ID numbers and bank details",
       "category": "ransomware",
-      "status": "investigating",
+      "status": "confirmed",
       "teaser": "Second sitting in two months.",
-      "details": "Seoul's Yonsei University reported a server breach to police after discovering it on 24 December, and reportedly received an email demanding money. It was also breached in October.",
-      "impact": "The university website was disrupted. Whether personal information was taken is being checked.",
+      "details": "Seoul's Yonsei University said someone had broken into its website and portal for about two hours on 24 December. It reportedly received an email demanding money, and has asked police to investigate. It was also breached in October.",
+      "impact": "Resident registration numbers, contact details, addresses, bank account numbers and military service records of some students and staff. Number affected not disclosed.",
       "mitigations": [
         "After one breach, assume they'll be back.",
         "Keep public websites away from student records.",
@@ -6793,6 +7059,11 @@
         {
           "title": "SBS News",
           "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909670",
+          "type": "press"
+        },
+        {
+          "title": "Kyunghyang Shinmun",
+          "url": "https://www.khan.co.kr/en/article/202612271505017/",
           "type": "press"
         }
       ]
@@ -7064,6 +7335,291 @@
         {
           "title": "Japan Cyber Watch",
           "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Springer Nature",
+      "headline": "Peer review: major revisions",
+      "title": "Nature and SpringerLink offline after cyber incident",
+      "category": "outage",
+      "status": "investigating",
+      "teaser": "Reviewer 2 has taken the site down.",
+      "details": "Academic publisher Springer Nature said it had suspended some systems while it investigated a cyber incident. Nature, SpringerLink and BMC were still offline on 27 December.",
+      "impact": "Researchers can't read articles or submit papers, and more than 1,000 journals use the affected submission system. The publisher says there is no evidence that customer data was affected.",
+      "mitigations": [
+        "Keep a copy of the papers you rely on.",
+        "Extend submission deadlines.",
+        "Try your library or a preprint server."
+      ],
+      "references": [
+        {
+          "title": "Forbes",
+          "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+          "type": "press"
+        },
+        {
+          "title": "CASRAI",
+          "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Japan Post Bank",
+      "headline": "Transfer of data complete",
+      "title": "Japan Post Bank stops online overseas transfers",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "Recipient: unknown.",
+      "details": "Japan Post Bank suspended its online international transfer service after finding a break-in on 24 December. The intruder had been in on 20 and 21 December.",
+      "impact": "379 senders and 360 recipients confirmed so far; about 45,000 customers could be affected. Names, addresses, account numbers and transfer details. No unauthorised transfers found.",
+      "mitigations": [
+        "Check your account for transfers you didn't make.",
+        "Be wary of calls about an overseas payment.",
+        "Warn recipients as well as senders."
+      ],
+      "references": [
+        {
+          "title": "ceoeconomy",
+          "url": "https://ceoeconomy.com/article/japan-post-bank-says-remittance-system-breach-may-have-exposed-data-on",
+          "type": "press"
+        },
+        {
+          "title": "SmartScope",
+          "url": "https://smartscope.blog/en/blog/japan-post-bank-international-remittance-data-breach-379-2026/",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Eclipse Adoptium (Temurin)",
+      "headline": "Total eclipse of the CI",
+      "title": "Leaked key used to alter a Java download listing",
+      "category": "supply-chain",
+      "status": "investigating",
+      "teaser": "Write once, sign anywhere.",
+      "details": "Eclipse Adoptium, which publishes the Temurin version of Java, is investigating after its bots printed a signing key in public logs. Researchers say it was used to point one Temurin 17 Linux download at another site for about four minutes.",
+      "impact": "No Java release files were changed. Adoptium says the altered listing was never served to users. It has replaced the keys.",
+      "mitigations": [
+        "Check the checksum if you downloaded that day.",
+        "Scan build logs for leaked secrets.",
+        "Give signing keys to as few bots as possible."
+      ],
+      "references": [
+        {
+          "title": "IPCRIME",
+          "url": "https://ipcrime.com/2026/12/25/eclipse-adoptium-temurin-supply-chain-marketplace-signing-key-incident-december-2026",
+          "type": "article"
+        },
+        {
+          "title": "Atlabyte",
+          "url": "https://atlabyte.com/en/news/leaked-eclipse-adoptium-key-used-to-sign-altered-temurin-17-marketplace-listing",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Chinese universities",
+      "headline": "The dog encrypted my homework",
+      "title": "Ransomware destroys research at Chinese universities",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "Backup or it didn't happen.",
+      "details": "Nanjing University of Information Science and Technology told staff and students that ransomware had recently hit several universities in China. It did not name them, and has not said it was hit itself.",
+      "impact": "Papers, course materials and experimental data were encrypted and could not be recovered.",
+      "mitigations": [
+        "Keep one backup offline and off site.",
+        "Unplug the backup drive when it's finished.",
+        "Test that you can restore your files."
+      ],
+      "references": [
+        {
+          "title": "CASRAI",
+          "url": "https://casrai.org/news/chinese-universities-ransomware-research-data-lost-2026",
+          "type": "article"
+        },
+        {
+          "title": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Blackboard",
+      "headline": "Class dismissed",
+      "title": "Blackboard shuts down worldwide after break-in",
+      "category": "outage",
+      "status": "confirmed",
+      "reported": "2026-12-26",
+      "teaser": "Someone wiped the board.",
+      "details": "Blackboard took its learning platform offline for every customer on 26 December, then confirmed that someone had gained access. It expected most universities to be back within 24 to 36 hours of starting to restore them.",
+      "impact": "Universities worldwide lost access, some while marking final grades. Blackboard says a limited number of customers were directly affected, and has not said whether student data was seen.",
+      "mitigations": [
+        "Keep a copy of grades somewhere else.",
+        "Extend deadlines without waiting to be asked.",
+        "Check whether you need to change settings first."
+      ],
+      "references": [
+        {
+          "title": "The Daily Orange",
+          "url": "https://dailyorange.com/2026/12/su-blackboard-down-after-likely-cyber-incident/",
+          "type": "press"
+        },
+        {
+          "title": "CASRAI",
+          "url": "https://casrai.org/news/blackboard-unauthorised-access-restoration-24-36-hours-2026",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Rogers",
+      "headline": "Roger that. Over. And out.",
+      "title": "Rogers warns internet and TV customers of data breach",
+      "category": "data-breach",
+      "status": "confirmed",
+      "reported": "2026-12-26",
+      "teaser": "Can you hear me now? So could they.",
+      "details": "Canadian telecoms company Rogers said someone had reached an internal system used by staff who serve customers in Ontario, New Brunswick, and Newfoundland and Labrador. It found the break-in on 20 December.",
+      "impact": "Names, addresses, email addresses, phone numbers and account numbers may be affected. No card details, dates of birth or passwords. Number affected not disclosed.",
+      "mitigations": [
+        "Be wary of calls quoting your account number.",
+        "Add a PIN to your account.",
+        "Limit which staff systems show every customer."
+      ],
+      "references": [
+        {
+          "title": "Global News",
+          "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+          "type": "press"
+        },
+        {
+          "title": "CP24",
+          "url": "https://www.cp24.com/news/canada/2026/12/26/rogers-reports-cybersecurity-incident-warns-customer-data-may-have-been-accessed/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Vodafone UK",
+      "headline": "Bad reception",
+      "title": "Vodafone breach affects up to 25,000 UK customers",
+      "category": "data-breach",
+      "status": "confirmed",
+      "reported": "2026-12-27",
+      "teaser": "Five bars. No doors.",
+      "details": "Vodafone said someone had accessed parts of its digital systems on 22 December. It took them offline and emailed affected customers on 27 December. Calls, texts and data kept working.",
+      "impact": "Fewer than 25,000 UK customers. Emails to customers mention contact details, bank account numbers, sort codes and partial card details. No PINs, passwords or online banking logins.",
+      "mitigations": [
+        "Watch your bank account for odd direct debits.",
+        "Change your Vodafone PIN and password.",
+        "Hang up on anyone asking for a one-time code."
+      ],
+      "references": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "type": "press"
+        },
+        {
+          "title": "ABC News",
+          "url": "https://abcnews.com/Business/wireStory/uks-biggest-cellphone-company-vodafone-digital-business-hit-139195316",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Bank of Cyprus",
+      "headline": "Bank holiday",
+      "title": "Bank of Cyprus shuts online banking as a precaution",
+      "category": "outage",
+      "status": "investigating",
+      "reported": "2026-12-27",
+      "teaser": "Closed for Christmas, slightly late.",
+      "details": "Bank of Cyprus switched off online banking and several apps after its systems spotted activity that could be a cyber attack. It says the incident was contained.",
+      "impact": "Online banking and the Joey and insurance apps are down, with no return date. Cards and the main mobile app still work. No sign of lost data or unauthorised payments so far.",
+      "mitigations": [
+        "Use the mobile app or a card for now.",
+        "Ignore messages offering to 'restore' your access.",
+        "Say what still works, as well as what doesn't."
+      ],
+      "references": [
+        {
+          "title": "dpa via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/bank-cyprus-shuts-digital-services-204823258.html",
+          "type": "press"
+        },
+        {
+          "title": "Greek City Times",
+          "url": "https://greekcitytimes.com/2026/12/27/bank-of-cyprus-suspends-services-suspected-cyberattack/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "Axis Bank",
+      "headline": "Off its axis",
+      "title": "India's Axis Bank reports a cyber incident",
+      "category": "other",
+      "status": "investigating",
+      "reported": "2026-12-27",
+      "teaser": "The filing was brief. So is this joke.",
+      "details": "Axis Bank told the stock exchange that it had found a cyber incident and taken precautions. It did not say what had happened.",
+      "impact": "The bank says all services are running normally. It has not said whether any data was affected.",
+      "mitigations": [
+        "Check your account as usual.",
+        "Be wary of calls claiming to be your bank.",
+        "Say whether data was involved, even if unsure."
+      ],
+      "references": [
+        {
+          "title": "Reuters via KFGO",
+          "url": "https://kfgo.com/2026/12/27/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "added": "2026-12-27",
+      "company": "TOTO",
+      "headline": "Flushed out",
+      "title": "Toilet maker TOTO leaks 4,493 delivery records",
+      "category": "data-breach",
+      "status": "confirmed",
+      "teaser": "A small leak. They've handled worse.",
+      "details": "Japanese bathroom company TOTO said an intruder had used a software flaw to reach a delivery server at one of its subsidiaries on 10 December. The records run from 2017 to 2024.",
+      "impact": "4,493 delivery recipients: names, addresses and phone numbers. No card details or email addresses.",
+      "mitigations": [
+        "Delete delivery records once it's installed.",
+        "Be wary of calls about an old delivery.",
+        "Patch the servers in the subsidiaries too."
+      ],
+      "references": [
+        {
+          "title": "IPCRIME",
+          "url": "https://www.ipcrime.com/2026/12/26/toto-high-living-delivery-data-breach-december-2026/",
           "type": "article"
         }
       ]
