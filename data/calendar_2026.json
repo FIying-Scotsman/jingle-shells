@@ -7067,6 +7067,455 @@
           "type": "article"
         }
       ]
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 27 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "type": "press"
+        },
+        {
+          "title": "Mastodon #databreach – 27 December 2026",
+          "url": "https://infosec.exchange/@cyberworldops/117859694523886632",
+          "type": "press"
+        },
+        {
+          "title": "The Guardian – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3l6aGlzanFBMG1jellUMkg3SzczOXp5YWg5R05RM1hnZDdoU3c1VXdteGF0cGdyczdKM2tFU2NDdFdQbWMwRWFHdW5fbm5vcWF4ZGRYaUdXZ3kwbEs0UlJ6OEdtQm1WeDlKb1Z6VXVpRVhyRFN4Z28xRC10YzVQcTFRWUZubG1Qc3FLdElHSUYyVjBiLVJlVWlsVjZfaUNndlRTb0FEUVZ6YUp0QzdEdXBWUmdOcDlpRXlDbHMzaEdoV1Z3Y0RF?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Sky News – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVE9xRkE3MU5mS29JeFpTbTBNT2ZvZmlSSmdvWXVralhEUGxXa2FUdmpOemRoR3hpT1NxbTlNVzd6ZFN1OUFrdEJPNUhIQUU2NVRtU0Z5Y1VVRnRJSHRSQlVoS1JfWUItTzdGekJGTERLYjk4SndZYTQ0V1FkQXk5MXdxQXh0Q3N3RXhPdTdGUmN1Sk1kTzBVMzJHWW9YVWNJNjJ6R1lVeUttUkZ5cGlheDZXX1Q5dWpu?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Telegraph – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3FfRFVRaUUtR19XVWFLTkREWjFERVNEZXgzcl9MNzZaSEY2WWFUQzhvSENndGR6UUY0RmVTSG1PTG1WNlVka1lSelBIeENkeU03RUV2cXM2MTNoNDQzUWtJT0lhWGZxNWlzdWRscFE1QlN0NW9rQnJZOUZzdXFVUnNVTQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Bank of Cyprus shuts some digital services after possible cyber attack",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Bank of Cyprus shuts some digital services after possible cyber attack Yahoo Finance",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Yahoo Finance – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWVnNUtfbklseXRDaGg4Q3dLYnEtWmtCNEdGenJHY3VuaXozYUFYcE83YW5EZTFOdGxGMXFYNC1tWWNCeTZ2d2VEdG5sbmFHeWJTRlEyMVRrUl9MRUpYbzVNTmpqeHpBV0F3c0RsTTltWVVVMEtUTFc4NjF5dUhVUFVJOXBpRW0zVkRnbEZsU2xiMG9FZ0MyUGJldUVKbDA?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "BigGo Finance – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nOXcwZld6Nml5MFlpRngzNXFtZWFTcWwxbXhLbG5zUGhFUmY0VnhINThzUVpnRmxlRDB2dFhCLW1Qb3diZmdhTUJpWllsUWF3eWpBaTk3Rjd0UElmRUJlcjB1WjhSVEpDc3Z0ZnlsTnFXaGZib3c?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Financial Afrik – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdThFcjUzR1V3Z0RiWW9QWXBjV3ZmM1laN2FRSnp5dGJvU2lDeWF0UmozaHNVam50TzR0QTlwRVlEbU1MbzFoUkI4WVpvWkRmN2RlTjFFcnlNcVhZM09xWFFFNkNOMGZCdDRlOTVsTGM1SU80b29WdUxYWnNUeng0MHNOLWZCUlltMzNVWmNkdHhsSXNVU1pTZw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Socialnetlink – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtRGVSX1VhMVNDaXRxRG5RR0dkSU9RVkxqUmhPR25yZXVGRk1TWWpkMjluc2dKc3dCQ2hKSUVwNXdhc3BSM21FNUpSV0VaaUF4cEVWbUhkTzNOSm44bjJ3UjlvWGVrX2lybkx4REczTkZSb1BXVUNqUnlMWDV6QmM?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Business Standard – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU3NfQlVQaENGQ2xWYXBfOHBoY3JYNnB6dW43eUtBenN2ZjluYlJzRThKQkktNjFxUGYwYk9QN1B4QUR6T0lSSFhjcU1wbkwyeHNxaFNFbEF3WldCNHpLLUxzNHVaTUx1aDhvNGs3SllaT2VmUkZWaWZtMFM2S1ZBOXE3Z0poZnZlWXAxUXRMY2VDOFBXVXl1ckJkYXFOWDJCRzJqUVlFS09yQmhfVHV1VlI4ZUJ4V2pTVUZpY3ItSGZtbDVTemt4UDg4Sm9vMnhobkxDYjBwb3rSAd4BQVVfeXFMTmd4UVhNanBWM3hJcGZ2bzV3bEI4emJwWEwxbHhnb3JudTNFYVRiYXFOMzhqdnNmbnAwTlJKV0pMQ0NIWlc3TmNVcjhndkg5WHBKZ3N5Y09HY0VmMktOM2RRSnRMMDgwX08wNXNpMlNvSXkwSmMyTGhrR3hWUmZlVnliNGpIeGY1T3ZuTEhsNjdkRXdKTHpPN3Jxc1JnVktidTFPcHJCZUpjTXBZNDVNaFZSSWUxWkEybzNrTVhkSW5YNGdhZ19YSEY5dktKZF9mRFhqcTZBbmFHYzlqTWh3?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "BleepingComputer – 27 December 2026",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "type": "press"
+        },
+        {
+          "title": "BleepingComputer – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUYySm1vODFKZk9Qa3ZfSUxEWFdJMmJFZ3gxMjhyTVpjd0E4eFk3anRqRngtWVZKM1ZpaXV1ZFNmdHJONGlDYTRWWDNVV0ZKWUlQWFluaERfZ2VySXpOb19SWjd0YUZYN0Jhdkd4bF9weDh4cGJyQngzQTduZ1MxaEdXOHVqSkdIUW40QjZNRlQ5bnVmZlQxWGlITXE4ektEYUhjZUoyaGJQRjMwb0Fvdw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Reuters – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Arageek – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1hsbUFoWFV2cDdtZ2R3amxFYTJnc2htdF9WWnRGMmxuZ2NYbEtWbUM0aHF3NWFSMUp2Tko0Mkx0d2FvM0VjRWtiWm5HNDBWZjJxNU9WajRURm91Ukk3amN0eXBwcXJjOUFqTEtoNHhGNTg2eTVmM3I3cHpKblB4ODdFalI2ZENXanpOVXowVDBUMzBVRzRfQ0NnV3kwdw?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Neowin – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTExzUnZKRnpDWHAyY2NVQWtiT0hlMS1zNzhad3NKb05EQi0zXzk1TXZDbV9VeUNCYldqb0VNNkQ0Qjloa0w1UEJWaURRdmgwYUVkb25mWURjbzFKdDlWVk9VMEtRRnFiTmkzLTNCYlZnVGlMaEFXdFNwNDN3bTE2MENjUHcxX0RXNU9pXzUxTGxZdEZEeGFYWkZXZmkwLWI5?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "The Range cyber attack: What to do if your personal data is stolen by hackers",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "The Range cyber attack: What to do if your personal data is stolen by hackers The Independent",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Independent – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEtiTTNHdTV3QVFtY2REc29USzFzT2h0Vk5OX1phX3dBMWd5TDRfWi0tVy1OVERtaTBPLTFxdVJMUG9PQVRiM2NaeURkSXdtMXowRnVNQXo3UGJraVhaTVFCakVrbVNmZld5LWZoYU1Va2dQRWM0aDdrSERFc2xkYlVvX25ISTFSaWt6N3lSYVo4UQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "The Guardian – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa3JiN2tJUVJaUlptanBmY1dRMUhocFFsMHhINHJ0Y2FFQ3lTOC05U1hqR3lLRTVHODdaS1lZQ1RzMjhQWldxUmVBY0FLLWVUSDhoR1d2bGN2S1RhRkpKSzYwaGQ4VVQxWHhkak54a1AxYzRDTmVGT3BhcDM3ZUJWeWUyUXlsaHFqOHIzRnEtZTRmMjBTMnltM3BpYnlUSkh3d0tKZFlkOVd2Q3lyM0RLWUZadmRLT1F5UnF4aDlxYUNBMFg2M0RPaG1OckFxVjNNN01faQ?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "NAKIVO Backup & Replication v11.3 Introduces Ransomware Detection, Proxmox VE Disaster Recovery and Expanded Platform Support",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "NAKIVO Backup & Replication v11.3 Introduces Ransomware Detection, Proxmox VE Disaster Recovery and Expanded Platform Support Cybersecurity Insiders",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Cybersecurity Insiders – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSHk5ampSZFFTajdHUGpLTk9adGlaa3dvTnNEdWdKSHJ0ZUdnTkZqdkxaUk5FTzdqai1wbDRudHcteXh4RWxFSnNBWmRTTGxxZEV3cU9QRXVzS3REVEoycG5ZLUFmS0lNS1A2bmJzbVN3ZUxOdWFNYnRSS1VrZGhyZHZ5U0R6WGRWeTBibVNGSVJFMnRYV0lBcU1EWUtvZl9MOFB3dnN4c0wtRUY3Y3ZSRWpqTGVHMmQ4RWhyNDVENFlFdGR3NWtELVVPVVBHN3ZLbUNKMWJmUWJkdHNRZkg1TUZENjE3TnVnSnlSc0sxbWtWVXFo?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "Computer Crime Research Center – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0xjalNpM1lZOUViSmx4cV9kWnZnVUJXb2MtTUNJYXRpS3E4bzJOTTdiQWVaTEhtZ0xrODZuLWpvZzYxd2ZQdGtQOHhMN0l6aF9OdUVZYjRlSVJOTGl0d0M4LU5aWEdsNmNscnpZWGdIbzVkbjRpc2Jva1phbkFoVVJaY1poZEE?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Springer Nature takes Nature and SpringerLink offline after cyber incident",
+      "category": "outage",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Springer Nature takes Nature and SpringerLink offline after cyber incident Pasquale Pillitteri",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Pasquale Pillitteri – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT1k4dDNnS09iZENJT0NsR0RiY0E3b0x5SjJPSC04aG45ek8xYnZld2FyTXU0ZG5Vbkh3WmI2SHFpQVJJYjVLTVMtSXNGN1VrdjZoVXJjcjZ3SjUyQzFLWW5pS0hFR1FYeWZsTWdQRzI3MDk5WjlLUDRRVk43UkVFU2hlbWxCYkRRN1FJaGY2RnljSDZxWlhWOUxvb0dNY1ZqU1FTSQ?oc=5",
+          "type": "press"
+        },
+        {
+          "title": "UA.NEWS – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEtCZWdSNWc0Zjdpckp4U19HY09BVEc0cmNNeGZqTmRNUnFUU1BlT0wtTS1MTzhWa3AyWHlHX2dqQUw5ODhFZnNpU2ZxVW1tVUUwQURlNHJja1l6RjJ6aTlTalZoNFIzVG9pdy12UFZDRElCQWo2ckVjbWEwQmZDc1pmYlVLR1U4Z0dZUkFCdEhCZ2wyNmZPYnhOWFBOOExDbVdBWHNucWgxWllsXzl0SThuekhWdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Telecoms giant warns customer data breached in cyber attack",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Telecoms giant warns customer data breached in cyber attack The Independent",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Independent – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZVdKVE5sOFNQRk5nMEhuY2RTc3AxcnFycU5qRE42bnpHcDl5ckRldlAzZkJPUVBSdnFPVHBOeXNJbEpHYmt1N3pha1h5YUpsMndZRHk2WDV3VjNqQWVRRUppaVlSXzdaRExUMjZXUnBNZXZaYmdqdnV3QUQzQjNuZDQ4cHFaNlVvdm9lbF9RX1NqcnNPVjFENjFBWkNtOHp1RWJuck9xU0hDZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Major phone company latest to be hit by cyber attack with 25,000 users affected",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Major phone company latest to be hit by cyber attack with 25,000 users affected The Northern Echo",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Northern Echo – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1pmSlh2azJCdGIzY0ZwanRvTnlKMjVxRGRBSWp5Z1BYYzIxMDBDbGQ2M0RzcW9FdEJTR2I4bDlveXpndnNQLUlsMUk0V3dWZVRxN0d1UUVfa09EWGQzcWE1TTZadHVNVXpBTERidXl6QWYtRFY3d2dNdE5hTWxKd3drd0wweDhzTEx6UkJBSExuNEtrVS1IR3JwZk9CVFMzLTJpMWVkVTdFbER2Tzc4Z3YtcHFBQ2tYUllJ?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Cyber attack concerns over delayed £4m+ solar farm for Torbay Hospital",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Cyber attack concerns over delayed £4m+ solar farm for Torbay Hospital Devon Live",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Devon Live – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHlzQ3F3UXB2Wlk2cU94Y244Mzl0YXFLb05uT0JoeEVVMExnZDR5bllmM3hJZTNvN2dSdmdEOHdONFFPSUpRQnY2TG1ZcTVvdWtwVUNMWjdVdFluampFZkxNTy0tUVlLRHkyQWt0UU1KWmUtbGQxNmJHQWhNRWYyNWxVdEtOakN5eHJlWkhR?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "UK's biggest phone network hit by cyber attack with customer data stolen",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "UK's biggest phone network hit by cyber attack with customer data stolen The Sun",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Sun – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQW5JZ2tjR0dwV3ZwQk5kYlhTVGZQX1U0bWNEQUlXbXhPWks2blJqUXB1ZldOQVJQZVl6b19ac0FhUlp2Qy1OcXdtcFVVQThCRkdrSFp6TUt2cFlCeHctUFNyVVEtQ0dGUkNJM2wxRGpMS2hXdC1PS0kydmNCY3plY3RuZTUyZFBDaXJJ?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Ransomware hits research data in China",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Ransomware hits research data in China CASRAI",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "CASRAI – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZnc2VTNWUEtmbFFYU2M5ZVMxTllsX0h1LW1YMTBDcUNWVmZ5OVZHbDZ4MW5WLV9JMEUtMUtRT3VJaG9HTXFmS1RJd19VTGV0WEEtMGRKRllYT1k5ZjVZVTFSbGR1OXE0QnN3RkxYU25ULU1CR2YyaHIya3FhUmd2YUd1Yi0wdw?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "SU learning management system Blackboard down after ‘likely cyber incident’",
+      "category": "other",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "SU learning management system Blackboard down after ‘likely cyber incident’ The Daily Orange",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Daily Orange – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0RwR1BfQUkzODNFMlIzNTBKUFJXNWxFU1BWQ0gzMDZvMWVDWXVMVHdjTmMxa2d2WjV2N1dneDdqMzFicndRQnQ1a3YzM1hiNU5Sdk9PSENtRVdEcm5GZHl6UlZHQkdHMWNoRmhpWmNlb0IxT3NxYVVNd3k0U0FwUE5xcTZwZw?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027",
+      "category": "ransomware",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Cybercrime cases double in India; AI attacks, deepfakes and ransomware pose fresh challenges in 2027 The Economic Times",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "The Economic Times – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ3QxZWFEZTViMldOWE8tLTM0ZVlNYXRTZ0pVazBaVEhBT1BXeXN0YTZMUi16OVphdDNzY0VEWldFTXhnbU9YYmJNQXUyS01DYlloX0hhQ2ZDU21fckxMTm5aU0NxZl9QTktnaEJBZzNMenJJTU1LcVY5WDZLNjZWMk9iRzVvekJpY1pWWWhobDV6WmtlRWtBQThpcVdEVDBxYmpXSTdKemZuSjZjMzFQcnl6dFJzUUZUQ0MtYU9VYzVfbUJVdnV0d05QbV9WZTVGU0JpTE5yMXV3aXJLLVhBRmtJd0J2a21ERnJIZXpoZ0hteE9RX1HSAfsBQVVfeXFMUE9iak00c0ZBRHo2NGIzNmIyU3VqVzhycnE5OGFyQzhGYWF6SGhJbU9xdHl4T3AtTG9xbkVEQk02LXBWamgwSTlJRHAxWE5rZUptMjBKd0U3QmxYZ2R0d3ZJY1AzTExmWGpaRi1HODFNeDhpVDE4bXJINVFKRnd3Yy0yYmRaY0lRR21PYi1sVjhhWE9XeDFwZ2NIeEg1YjExOXpsdGhheXIxNzhWblBhdHFTR3ByckVkSmMyZFpkNkpySVI4ZklXd0tQSHBNa3lQdkRVaGtpNUU3UEZLZUZCUjU4OE9pNlMzNFhNMnlqbWlPV24yOEoxY0J2R2s?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Singapore healthcare data breach: Personal information of 1.1 million people exposed",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Singapore healthcare data breach: Personal information of 1.1 million people exposed Indiablooms",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Indiablooms – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjJLS0pZZ2ZOWEEyQmNmZEdzY1ZKX010TGVjc2F5LUxBOENqemtQTnRUMEpDNGdBZDZiQkJEYmg5TGE1SHdXNkRUTEp1c1RpS2RMdE9HSkVZXzlWLThnRjYtbDFsSWpWRVZPY3c4SThoQUZBQUdIckhWN1REOWEyN2hpQm1Qd1E0b1hWdm01b2o1NGtxazlvankzVktHS3V6X0hCSDFMZFBvVzZzUGk4UGlVc2w2ZXlNSG95a0pWVXAzemM?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Blood test giant's data breach exposes 2.45 million patients",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Blood test giant's data breach exposes 2.45 million patients Fox News",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Fox News – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUZRZ3VNRHdQNXJ1eXZ1TGhWd0xCQ3lIR3k4MUFRS095ZHVXUU9LZG5FbzlwQlNSUzlFX1dldlNMR3Vjb2lCVTZhTlFuaTZFTzNCVDhVeV82czlNU19wQjNyZ2V6ZjB4VUlPUVBvVjNIclJaUDVDeDFQemlPRm4xOTZkLWVpU2pQTDUtdHEySE3SAZYBQVVfeXFMUGJVTExaVklkOTZaLThqUWZ3dHFKbE5NYWtaeERUbHdnM2Z1ZXFIV0VVRzNsUHZfN2xreXdyNjFpdklUZkNGSldxY1l6eGFoQTlqUkhCdlN6R21fMUxNR1BBT0JPc1AwMlZ4VTRpQjVWcWpsa1hES01aRUpydWxHSGZLaHd4YzBvOWJvYVdtQkQ1T1BFT3h3?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Data Breach Hits 31,000 Swiss Railway Customers",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Data Breach Hits 31,000 Swiss Railway Customers Mena FN",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Mena FN – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeThSb3c5RWRJV2xEQ1VBQTkxdEdSQUNjbTc3ZnpkUjlBc1pfcGFXNVNhT1VWZFQzdXZUb2psQktwZkNiMGM2bVhQTFlma2lfZy1oVmNrQTlEaERDRVl6T19IUmtZU0M3RVpCaUJWNFB3aEZmR0k0cG9RV0N1bmVxN0xR?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "draft": true,
+      "date": "2026-12-25",
+      "company": "TODO",
+      "headline": "TODO",
+      "title": "Data breach at South Korea university exposes military service records | University has asked police to investigate | Inshorts",
+      "category": "data-breach",
+      "status": "reported",
+      "teaser": "TODO",
+      "details": "Data breach at South Korea university exposes military service records | University has asked police to investigate | Inshorts Inshorts",
+      "impact": "TODO",
+      "mitigations": [],
+      "references": [
+        {
+          "title": "Inshorts – 27 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWxhd2QtT0o4RWhJb3UwZEUxZnFLajVzdmhoOWdHSDd5SDlmMmN2RGF1WUZDOWpjd3kxWUc5U1NYejZCc0owNFh3QVMyYUVrN1JsSUwxOXJnT2Rvcl9WdXNLdTN6a2RYODZoVzNhS3hkendGdnZnY25xNUFlWUItcFVDcHpLR0VqTi1qWVRFNm9TeWVOQi13TVh4WTc0Y0h1cFVWa29kR0xPYlBKaDZvYTBNZV84ZTg30gG4AUFVX3lxTE1JbGF3ZC1PSjhFaElvdTBkRTFmcUtqNXN2aGg5Z0dIN3lIOWYyY3ZEYXVZRkM5amN3eTFZRzlTU1h6NkJzSjA0WHdBUzJhRWs3UmxJTDE5cmdPZG9yX1Z1c0t1M3prZFg4NmhXM2FLeGR6d0Z2dmdjbnE1QWVZQi1wVUNwektHRWpOLWpZVEU2b1N5ZU5CLXdNWHhZNzRjSHVwVVZrb2RHTE9iUEpoNm9hME1lXzhlODc?oc=5",
+          "type": "press"
+        }
+      ],
+      "reported": "2026-12-27",
+      "added": "2026-12-27"
     }
   ]
 }
