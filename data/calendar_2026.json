@@ -999,35 +999,6 @@
     {
       "date": "2026-12-10",
       "added": "2026-12-26",
-      "company": "GitHub",
-      "headline": "Fork() and take it",
-      "title": "GitHub says May breach exposed enterprise customer details",
-      "category": "supply-chain",
-      "status": "confirmed",
-      "teaser": "git blame: pending since May.",
-      "details": "GitHub emailed enterprise customers on 10 December to say a breach in May had exposed some of their details. Attackers copied about 4,300 of its internal repositories, roughly 500 more than first reported.",
-      "impact": "Account setup details and some business contact names. Customers' own repositories were not affected. Number of customers not disclosed.",
-      "mitigations": [
-        "Vet the code editor extensions staff install.",
-        "Keep signing keys out of repositories.",
-        "Assume the first count of a breach will grow."
-      ],
-      "references": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-          "type": "press"
-        },
-        {
-          "title": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-          "type": "press"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "added": "2026-12-26",
       "company": "DHL Group",
       "headline": "Signed for by someone else",
       "title": "DHL internal files downloaded through staff accounts",
