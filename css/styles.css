@@ -262,9 +262,9 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
   outline: none;
 }
 
-.ticket__top { display: flex; align-items: center; gap: 0.35rem; }
+.ticket__top { display: flex; align-items: center; gap: clamp(0.15rem, 4cqi, 0.35rem); }
 .ticket__top .door__num,
-.ticket__top .door__glyph { font-size: clamp(1.1rem, 14cqi, 1.6rem); }
+.ticket__top .door__glyph { font-size: clamp(0.9rem, 14cqi, 1.6rem); }
 .ticket__top .door__glyph { margin-left: auto; }
 .ticket__count {
   margin-left: auto;
@@ -277,6 +277,9 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 .ticket__count + .door__glyph { margin-left: 0; }
 
 .ticket__status {
+  display: flex;
+  flex-wrap: wrap; /* narrow doors: badge drops to its own line */
+  gap: 0.15rem 0.4em;
   margin-top: 0.5rem;
   color: var(--red);
   font-size: clamp(0.5rem, 6.5cqi, 0.65rem);
@@ -285,7 +288,6 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
   text-transform: uppercase;
 }
 .ticket__updated {
-  margin-left: 0.4em;
   padding: 0 0.3em;
   border: 1px solid var(--gold);
   color: var(--gold);
@@ -307,7 +309,7 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
   line-clamp: 3;
   overflow: hidden;
   overflow-wrap: anywhere;
-  margin-top: 0.15rem;
+  margin-block: 0.15rem 0.25rem;
   font-size: clamp(0.6rem, 8.5cqi, 0.85rem);
   font-weight: 700;
   line-height: 1.25;
@@ -344,6 +346,7 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 .wrap__title { grid-area: title; color: var(--fg); font-size: clamp(1rem, 3.5cqi, 1.6rem); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
 .wrap__line { grid-area: line; color: var(--dim); font-size: clamp(0.65rem, 2cqi, 0.8rem); }
 .door--wrap.door--locked .wrap__title { color: var(--dim); }
+.wrap__title .ticket__updated { font-size: 0.5em; letter-spacing: 0; vertical-align: middle; }
 
 .tally { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
 .tally th, .tally td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--gold-dim); text-align: left; }
