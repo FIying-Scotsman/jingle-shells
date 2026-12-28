@@ -50,7 +50,7 @@ function wrapDoor(summary, cal, onOpen) {
     el("span", { class: "wrap__title", text: "Happy holidays" }),
     el("span", { class: "wrap__line", text: open
       ? [`${summary.total} incidents`, `${summary.doors}/${DOORS} doors`, `top: ${summary.top?.label ?? "n/a"}`,
-        summary.late.length && `${summary.late.length} late deliveries`].filter(Boolean).join(" · ")
+        summary.after && `${summary.after} late deliveries`].filter(Boolean).join(" · ")
       : `Month in review unlocks T-${cal.daysUntil(WRAP_DAY)}d` }),
   ];
   return open

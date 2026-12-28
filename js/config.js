@@ -70,7 +70,8 @@ export const WRAP = {
     "Patch Tuesday: missed. Boxing Day sales: not missed.",
     "Uptime: questionable. Relatives' politics: also questionable.",
   ],
-  // {n} incidents, {doors} doors with incidents, {top} top category, {topN} its count
+  // {n} incidents, {doors} doors with incidents, {top} top category, {topN} its count,
+  // {late} incidents reported after the 25th (not in the other numbers)
   desk: "This month the CISO aged roughly a year. {n} incidents across {doors} doors, with {top} out in front on {topN}. The board asked for a one-slide summary; this is it. Next year's budget pitch writes itself.",
   sendoff: "Happy holidays, and a merry Christmas to those celebrating. Thanks for opening the doors with us. Check back next December: here's hoping it's a quieter one. Until then, the basics below still beat any New Year's resolution.",
   guidance: [

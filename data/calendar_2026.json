@@ -2,9 +2,10 @@
   "year": 2026,
   "review": {
     "desk": [
-      "{n} incidents across all 24 doors. We planned for one a day. The biggest category was {top}, with {topN}. Day 1 looked like the only quiet door until Boxing Day, when we found out it wasn't.",
-      "The lesson of the month is that your security is only as good as your suppliers'. One reviews platform took a shopping centre's worth of brands with it. Travellers were caught out by a payment company, airline staff by a uniform shop, and DigiCert, which sells trust on the internet, by a translation tool.",
+      "{n} incidents across 24 doors and Christmas Day itself. We planned for one a day. The biggest category was {top}, with {topN}. Day 1 looked like the only quiet door until Boxing Day, when we found out it wasn't.",
+      "The lesson of the month is that your security is only as good as your suppliers'. One reviews platform took a shopping centre's worth of brands with it. Seven US states had to work out how to pay people when CGI's payroll software went offline. Airline staff were caught out by a uniform shop, and DigiCert, which sells trust on the internet, by a translation tool.",
       "The unglamorous advice held up. Coastguard New Zealand kept its rescue systems separate and kept answering the radio on Christmas Day. Kernel's customers with two-factor authentication kept the hackers out. Next year's budget request is therefore the same as last year's, in a larger font.",
+      "Then it kept going. Another {late} incidents were reported from Boxing Day onwards, including Vodafone, Spark and a state of emergency in Wyoming. They're behind this door too, but not in the numbers here. We had already done the slide.",
       "Behind the numbers are patients, jobseekers, families and staff who didn't ask to be in a calendar. And if you spent December on call: thank you. Please go and eat something that isn't from a vending machine."
     ],
     "list": [
@@ -25,8 +26,12 @@
         "text": "It sells the padlock. Someone skimmed the till."
       },
       {
-        "title": "Worst timing: KFC Japan (Day 23)",
-        "text": "Fried chicken is a Christmas tradition in Japan. So, now, is changing your PIN."
+        "title": "Worst timing: Coinbase (Christmas Day)",
+        "text": "It says a 'small amount' was taken. Blockchain analysts counted about $84 million. KFC Japan, whose breach came out two days before Christmas, is a close second."
+      },
+      {
+        "title": "Most on brand: Chaos Computer Club (Christmas Day)",
+        "text": "Hackers hacked the hackers' conference. The conference went ahead."
       },
       {
         "title": "Nice list: the police (Day 14)",
@@ -7571,6 +7576,7 @@
       "title": "Ransomware destroys research at Chinese universities",
       "category": "ransomware",
       "status": "reported",
+      "reported": "2026-12-27",
       "teaser": "Backup or it didn't happen.",
       "details": "Nanjing University of Information Science and Technology told staff and students that ransomware had recently hit several universities in China. It did not name them, and has not said it was hit itself.",
       "impact": "Papers, course materials and experimental data were encrypted and could not be recovered.",
@@ -7755,6 +7761,7 @@
       "title": "Toilet maker TOTO leaks 4,493 delivery records",
       "category": "data-breach",
       "status": "confirmed",
+      "reported": "2026-12-26",
       "teaser": "A small leak. They've handled worse.",
       "details": "Japanese bathroom company TOTO said an intruder had used a software flaw to reach a delivery server at one of its subsidiaries on 10 December. The records run from 2017 to 2024.",
       "impact": "4,493 delivery recipients: names, addresses and phone numbers. No card details or email addresses.",

@@ -63,7 +63,7 @@ function incidentView(incident) {
 const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
 const pick = list => list[Math.floor(Math.random() * list.length)];
 
-// summary: { year, total, doors, busiest, top, rows: [{ label, icon, count, confirmed }], late, review }
+// summary: { year, total, after, doors, busiest, top, rows: [{ label, icon, count, confirmed }], late, review }
 // review (from the calendar file): { desk: [paragraph], list: [{ title, text }] }
 function summaryView(s) {
   const refs = WRAP.guidance.map(ref => ({ ...ref, href: safeUrl(ref.url) })).filter(ref => ref.href);
@@ -80,7 +80,7 @@ function summaryView(s) {
       [["Incidents", s.total], ["Doors hit", `${s.doors}/${DOORS}`], ["Busiest", busiest]]
         .map(([k, v]) => el("div", {}, el("dt", { text: k }), el("dd", { text: String(v) })))),
     section("From the CISO's desk", ...(s.review?.desk ?? [WRAP.desk]).map(text => el("p", { text: fill(text, {
-      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0 }) }))),
+      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0, late: s.after }) }))),
     s.review?.list?.length && section("Naughty and nice list", el("dl", { class: "awards" },
       s.review.list.map(a => el("div", {}, el("dt", { text: a.title }), el("dd", { text: a.text }))))),
     section("Breakdown",
