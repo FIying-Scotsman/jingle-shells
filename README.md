@@ -70,7 +70,8 @@ GitHub settings (manual):
 index.html          markup shell, <dialog> modal
 css/styles.css      tokens, frame, lights, doors, modal
 data/calendar_<year>.json  incidents per year (draft: true = hidden, pending review);
-                           optional "review" = that year's day 25 commentary
+                           optional "review" = that year's day 25 commentary; its numbers cover
+                           1-25 December, {late} counts anything reported afterwards
 data/years.json           years with a calendar; drives the year-in-review picker
 scripts/
   fetch_candidates.py  daily feed → draft entries
