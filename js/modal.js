@@ -1,5 +1,5 @@
 import { el, icon, pad2 } from "./dom.js";
-import { STATUSES, REF_TYPES, WRAP, WRAP_DAY, DOORS, category, statusKey } from "./config.js";
+import { STATUSES, REF_TYPES, WRAP, WRAP_DAY, REST_DAY, DOORS, category, statusKey } from "./config.js";
 
 // http(s) only
 function safeUrl(raw) {
@@ -63,7 +63,7 @@ function incidentView(incident) {
 const fill = (text, vars) => text.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
 const pick = list => list[Math.floor(Math.random() * list.length)];
 
-// summary: { year, total, after, doors, busiest, top, rows: [{ label, icon, count, confirmed }], late, review }
+// summary: { year, total, doors, busiest, top, rows: [{ label, icon, count, confirmed }], late, rest, review }
 // review (from the calendar file): { desk: [paragraph], list: [{ title, text }] }
 function summaryView(s) {
   const refs = WRAP.guidance.map(ref => ({ ...ref, href: safeUrl(ref.url) })).filter(ref => ref.href);
@@ -80,7 +80,7 @@ function summaryView(s) {
       [["Incidents", s.total], ["Doors hit", `${s.doors}/${DOORS}`], ["Busiest", busiest]]
         .map(([k, v]) => el("div", {}, el("dt", { text: k }), el("dd", { text: String(v) })))),
     section("From the CISO's desk", ...(s.review?.desk ?? [WRAP.desk]).map(text => el("p", { text: fill(text, {
-      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0, late: s.after }) }))),
+      n: s.total, doors: s.doors, top: s.top?.label.toLowerCase() ?? "nothing", topN: s.top?.count ?? 0, late: s.rest.length }) }))),
     s.review?.list?.length && section("Naughty and nice list", el("dl", { class: "awards" },
       s.review.list.map(a => el("div", {}, el("dt", { text: a.title }), el("dd", { text: a.text }))))),
     section("Breakdown",
@@ -112,7 +112,7 @@ export function createModal(dialog, year, isUpdate = () => false) {
   function select(index, focus = false) {
     const inc = incidents[index - (summaryData ? 1 : 0)]; // undefined = the wrap-up tab
     bar.textContent = inc
-      ? `✦ JS-${year}-12${pad2(day)}-${incidents.indexOf(inc) + 1} · TLP:CLEAR · DAY ${pad2(day)}`
+      ? `✦ JS-${year}-12${pad2(day)}-${incidents.indexOf(inc) + 1} · TLP:CLEAR · ${day === REST_DAY ? "AFTER CHRISTMAS" : `DAY ${pad2(day)}`}`
       : `✦ JS-${year}-12${WRAP_DAY} · TLP:CLEAR · MONTH IN REVIEW`;
     [...tabs.children].forEach((tab, i) => {
       tab.setAttribute("aria-selected", String(i === index));

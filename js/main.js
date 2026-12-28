@@ -1,4 +1,4 @@
-import { YEARS_URL, dataUrl, DOORS, WRAP_DAY, UPDATED_DAYS, REVIEW_QUIPS, CATEGORIES, category, statusKey } from "./config.js";
+import { YEARS_URL, dataUrl, DOORS, WRAP_DAY, REST_DAY, UPDATED_DAYS, REVIEW_QUIPS, CATEGORIES, category, statusKey } from "./config.js";
 import { el, pad2 } from "./dom.js";
 import { loadCalendar } from "./data.js";
 import { renderGrid, renderLegend } from "./calendar.js";
@@ -13,28 +13,27 @@ document.querySelectorAll(".lights").forEach(stringLights);
 renderLegend($("#legend"));
 
 function renderStats(byDay, current) {
-  const logged = [...byDay].reduce((n, [day, list]) => n + (day <= current ? list.length : 0), 0);
+  const logged = [...byDay].reduce((n, [day, list]) => n + (day <= current || current >= WRAP_DAY ? list.length : 0), 0);
   $("#stat-incidents").textContent = pad2(logged);
   $("#stat-doors").textContent = `${pad2(Math.min(current, DOORS))}/${DOORS}`;
 }
 
 // day 25 numbers: totals, busiest door, tally by category (most first)
-// they cover 1-25 December; anything reported afterwards is only counted in `after`
+// they cover 1-25 December; `rest` holds anything reported afterwards
 function summarise(year, byDay, review) {
-  const cutoff = `${year}-12-${WRAP_DAY}`;
-  const onTime = i => (i.reported ?? i.date) <= cutoff;
-  const every = [...byDay.values()].flat();
-  const all = every.filter(onTime);
+  const days = [...byDay].filter(([day]) => day <= WRAP_DAY);
+  const all = days.flatMap(([, list]) => list);
   const rows = Object.keys(CATEGORIES).map(key => {
     const list = all.filter(i => category(i.category) === category(key));
     return { ...category(key), label: key === "other" ? "Other" : category(key).label, count: list.length,
       confirmed: list.filter(i => statusKey(i.status) === "confirmed").length };
   }).filter(r => r.count).sort((a, b) => b.count - a.count);
-  const [busiest] = [...byDay].map(([day, list]) => ({ day, count: list.filter(onTime).length }))
+  const [busiest] = days.map(([day, list]) => ({ day, count: list.length }))
     .sort((a, b) => b.count - a.count || a.day - b.day);
-  const late = byDay.get(WRAP_DAY) ?? []; // day 25 and later: shown inside the wrap-up
+  const late = byDay.get(WRAP_DAY) ?? []; // reported on day 25: shown inside the wrap-up
+  const rest = byDay.get(REST_DAY) ?? [];
   const doors = [...byDay.keys()].filter(day => day <= DOORS).length;
-  return { year, total: all.length, after: every.length - all.length, doors, busiest, top: rows[0], rows, late, review };
+  return { year, total: all.length, doors, busiest, top: rows[0], rows, late, rest, review };
 }
 
 // ?year=YYYY if listed, else the latest
@@ -88,6 +87,7 @@ try {
   const summary = summarise(year, byDay, review);
   const open = day => {
     if (day === WRAP_DAY) { if (current >= WRAP_DAY) modal.summary(summary); }
+    else if (day === REST_DAY) { if (current >= WRAP_DAY && summary.rest.length) modal.open(day, summary.rest); }
     else if (day <= current && byDay.has(day)) modal.open(day, byDay.get(day));
   };
 

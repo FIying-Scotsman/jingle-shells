@@ -53,6 +53,7 @@ export const festiveIcon = day => FESTIVE_ICONS[(day * 5) % FESTIVE_ICONS.length
 
 // ---------- day 25: month in review ----------
 export const WRAP_DAY = 25;
+export const REST_DAY = 26; // box below day 25: anything reported from the 26th on
 export const WRAP = {
   // modal quip; one picked per open
   quips: [

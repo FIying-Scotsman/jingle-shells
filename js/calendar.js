@@ -1,5 +1,5 @@
 import { el, icon } from "./dom.js";
-import { DOORS, WRAP_DAY, CATEGORIES, STATUSES, category, statusKey, festiveIcon } from "./config.js";
+import { DOORS, WRAP_DAY, REST_DAY, CATEGORIES, STATUSES, category, statusKey, festiveIcon } from "./config.js";
 
 const note = text => el("span", { class: "door__note", text });
 const num = day => el("span", { class: "door__num", text: day });
@@ -49,14 +49,24 @@ function wrapDoor(summary, cal, onOpen) {
     icon("christmas-tree", "door__glyph"),
     el("span", { class: "wrap__title", text: "Happy holidays" }),
     el("span", { class: "wrap__line", text: open
-      ? [`${summary.total} incidents`, `${summary.doors}/${DOORS} doors`, `top: ${summary.top?.label ?? "n/a"}`,
-        summary.after && `${summary.after} late deliveries`].filter(Boolean).join(" · ")
+      ? [`${summary.total} incidents`, `${summary.doors}/${DOORS} doors`, `top: ${summary.top?.label ?? "n/a"}`].join(" · ")
       : `Month in review unlocks T-${cal.daysUntil(WRAP_DAY)}d` }),
   ];
   return open
     ? el("button", { type: "button", class: "door door--ticket door--wrap", "aria-label": `Day ${WRAP_DAY}: month in review`,
         onclick: () => onOpen(WRAP_DAY) }, ...kids)
     : el("div", { class: "door door--wrap door--locked", "aria-label": `Day ${WRAP_DAY}, locked` }, ...kids);
+}
+
+// Below day 25: anything reported from the 26th on
+function restDoor(rest, isUpdate, onOpen) {
+  const updated = rest.some(isUpdate);
+  return el("button", { type: "button", class: "door door--ticket door--wrap door--rest",
+      "aria-label": `Rest of the month${updated ? " (updated)" : ""}: ${rest.length} incidents`, onclick: () => onOpen(REST_DAY) },
+    num(`${REST_DAY}+`),
+    icon("confetti", "door__glyph"),
+    el("span", { class: "wrap__title" }, "Rest of the month ", updated && el("span", { class: "ticket__updated", text: "updated" })),
+    el("span", { class: "wrap__line", text: `${rest.length} late deliveries · latest: ${rest[0].company}` }));
 }
 
 // cal: { byDay, current, daysUntil(day), isUpdate(incident), summary }
@@ -75,6 +85,9 @@ export function renderGrid(grid, cal, onOpen) {
   });
 
   doors.push(el("li", { class: "grid__wrap" }, wrapDoor(cal.summary, cal, onOpen)));
+  if (cal.current >= WRAP_DAY && cal.summary.rest.length) {
+    doors.push(el("li", { class: "grid__wrap" }, restDoor(cal.summary.rest, cal.isUpdate, onOpen)));
+  }
   grid.replaceChildren(...doors);
 }
 

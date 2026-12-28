@@ -344,6 +344,7 @@ a.years__link:hover, a.years__link:focus-visible { color: var(--red); text-decor
 .wrap__title { grid-area: title; color: var(--fg); font-size: clamp(1rem, 3.5cqi, 1.6rem); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
 .wrap__line { grid-area: line; color: var(--dim); font-size: clamp(0.65rem, 2cqi, 0.8rem); }
 .door--wrap.door--locked .wrap__title { color: var(--dim); }
+.wrap__title .ticket__updated { font-size: 0.5em; letter-spacing: 0; vertical-align: middle; }
 
 .tally { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
 .tally th, .tally td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--gold-dim); text-align: left; }
