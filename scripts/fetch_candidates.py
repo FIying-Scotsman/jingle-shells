@@ -25,6 +25,7 @@ SOURCES = ROOT / "scripts" / "sources.json"
 TZ = ZoneInfo("Europe/London")
 USER_AGENT = "jingle-shells-candidates/1.0"
 LAST_DAY = 25  # 24 doors + the wrap-up; later reports are filed here
+JANUARY_UNTIL = 8  # manual runs still add late reports to December's calendar up to this day
 MAX_CANDIDATES = 40  # most-covered first; the rest are dropped
 ATOM = "{http://www.w3.org/2005/Atom}"
 TODO = "TODO"
@@ -109,6 +110,15 @@ def guess_category(title, details=""):
         if key:
             return key
     return "other"
+
+
+def calendar_year(today):
+    """Year of the calendar a run adds to, or None when there is nothing to do."""
+    if today.month == 12:
+        return today.year
+    if today.month == 1 and today.day <= JANUARY_UNTIL:
+        return today.year - 1
+    return None
 
 
 def in_calendar(day, year):
@@ -339,11 +349,12 @@ def main():
     args = ap.parse_args()
 
     today = datetime.now(TZ).date()
-    if today.month != 12:  # the schedule stops on the 24th; manual runs work until the 31st
-        print(f"{today} is outside December; nothing to do.")
+    year = calendar_year(today)
+    if year is None:  # the schedule stops on 24 December; manual runs carry on until early January
+        print(f"{today} is outside 1 December to {JANUARY_UNTIL} January; nothing to do.")
         return 0
-    calendar = DATA / f"calendar_{today.year}.json"
-    cal = json.loads(calendar.read_text()) if calendar.exists() else {"year": today.year, "incidents": []}
+    calendar = DATA / f"calendar_{year}.json"
+    cal = json.loads(calendar.read_text()) if calendar.exists() else {"year": year, "incidents": []}
 
     src = json.loads(SOURCES.read_text())
     since = datetime.now(timezone.utc) - timedelta(hours=args.since_hours)
